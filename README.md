@@ -1,5 +1,45 @@
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
+## Folio
+
+Folio is a private task notebook built with Laravel for Rust, Inertia, and Leptos. Open `/` to sign in or create an account. Each account has its own PostgreSQL-backed list. Add a task with Enter, edit it with the pencil or a double-click, and press Enter or leave the field to save. Escape cancels an edit. Saving an empty title removes the task. The filters, checkboxes, and bulk actions follow TodoMVC conventions.
+
+### Run locally
+
+With the Laravel server configured for PostgreSQL, run the following commands.
+
+```sh
+rustup target add wasm32-unknown-unknown
+npm ci
+cargo run -- migrate
+npm run dev
+```
+
+Vite rebuilds the WebAssembly module when the Leptos source changes. To preview production assets, run `npm run build` and then `cargo run`. The original Laravel welcome screen is available at `/welcome`.
+
+### Where the code lives
+
+| Path | Responsibility |
+| --- | --- |
+| `src/http/handlers/{sessions,registrations}.rs` | Laravel signs users in and out, validates registration, and hashes passwords. |
+| `src/http/handlers/{todos,completed_todos}.rs` | Read and update the signed-in user's list and handle bulk operations. |
+| `resources/leptos/src/pages/auth/` | The login and registration pages each own their props and render function. Both use the form layout in `form.rs`. |
+| `resources/leptos/src/pages/todos.rs` | The task page owns its props, task rows, filters, and Leptos view. |
+| `resources/leptos/src/components.rs` | Shared Rust builder controls. Styling draws on [shadcn/ui](https://github.com/shadcn-ui/ui/tree/main/apps/v4/registry/new-york-v4/ui). |
+| `crates/inertia-leptos/` | A local Rust crate and companion npm package that mount Leptos pages, submit forms through Inertia, and refresh page props. |
+
+The Laravel server imports page names and props from the `app-pages` crate via a local path dependency. The browser compiles that same crate to WebAssembly with its Leptos render functions enabled. On the first visit, `resources/js/leptos.ts` starts Inertia and `resources/leptos/src/lib.rs` maps the page name sent by Laravel to a Rust render function.
+
+### Tests
+
+Run `cargo test --workspace` for the native tests. For Playwright, create a separate PostgreSQL database named `folio_browser_test` on localhost or set `BROWSER_DATABASE_URL` to a dedicated test database. The suite applies migrations there and creates test accounts.
+
+```sh
+npm run build
+npx playwright install --only-shell chromium
+npm run test:browser
+```
+
 ## About Laravel
 
 Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. Laravel gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:

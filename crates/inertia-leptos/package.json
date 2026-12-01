@@ -1,0 +1,10 @@
+{
+    "name": "inertia-leptos",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "exports": "./client.ts",
+    "peerDependencies": {
+        "@inertiajs/core": "^3.8.0"
+    }
+}

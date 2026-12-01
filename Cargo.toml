@@ -5,11 +5,16 @@ edition = "2024"
 rust-version = "1.99"
 publish = false
 
+[workspace]
+members = ["crates/inertia-leptos", "resources/leptos"]
+resolver = "3"
+
 # Keep `app` as the library name when renaming the package.
 [lib]
 name = "app"
 
 [dependencies]
+app-pages = { path = "resources/leptos" }
 laravel-rust = { version = "0.1", features = ["database-postgres", "redis", "sqs"] }
 mimalloc = "0.1"
 serde = { version = "1", features = ["derive"] }

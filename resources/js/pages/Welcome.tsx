@@ -29,6 +29,9 @@ export default function Welcome({ laravelVersion }: Props) {
                     >
                         Documentation
                     </a>
+                    <a href="/todos" className="text-[11px] font-medium underline underline-offset-4">
+                        Open Folio
+                    </a>
                 </footer>
             </div>
         </>
