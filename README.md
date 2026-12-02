@@ -13,6 +13,8 @@ cargo run -- migrate
 npm run dev
 ```
 
+In an Amp orb, start at `cargo run -- migrate`. Orb setup installs the toolchain and locked dependencies; activation prepares `.env`, PostgreSQL, and a separate browser-test database. The first build still compiles the app.
+
 Open [localhost:8000](http://localhost:8000). The development command starts Laravel, Vite, and the queue worker. The default log mailer writes verification, reset, and invitation emails to the worker output. Configure a delivery mailer and keep a queue worker running when hosting the app. WebAuthn uses the domain in `APP_URL`. Use localhost in development and a stable HTTPS domain in production.
 
 ## Structure

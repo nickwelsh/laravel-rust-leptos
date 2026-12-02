@@ -1,0 +1,12 @@
+# Sourced by non-interactive login shells after orb setup.
+for bin in "$HOME/.local/bin" "$HOME/.cargo/bin"; do
+    if [[ :$PATH: != *":$bin:"* ]]; then export PATH="$bin:$PATH"; fi
+done
+unset bin
+export BROWSER_DATABASE_URL="${BROWSER_DATABASE_URL:-postgresql://localhost:55432/starter_browser_test?host=$HOME/.local/share/laravel-rust/postgres}"
+if [[ -z ${CHROMIUM_PATH:-} ]]; then
+    for chrome in "$HOME"/.agent-browser/browsers/chrome-*/chrome; do
+        if [[ -x $chrome ]]; then export CHROMIUM_PATH="$chrome"; break; fi
+    done
+    unset chrome
+fi

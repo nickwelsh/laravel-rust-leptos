@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+. .agents/orb-env
+
+system_packages() {
+    local missing=() pkg
+    for pkg in build-essential pkg-config libssl-dev postgresql; do
+        if [[ $(dpkg-query -W -f='${db:Status-Status}' "$pkg" 2>/dev/null) != installed ]]; then
+            missing+=("$pkg")
+        fi
+    done
+    if ((${#missing[@]})); then
+        sudo apt-get update -qq
+        sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends "${missing[@]}"
+    fi
+}
+
+rust_dependencies() {
+    if ! command -v rustup >/dev/null; then
+        curl --compressed -fsSL https://sh.rustup.rs | sh -s -- -y --no-modify-path --profile minimal --default-toolchain none
+    fi
+    local version bindgen archive
+    version=$(python3 -c 'import tomllib; print(tomllib.load(open("Cargo.toml", "rb"))["package"]["rust-version"])')
+    if [[ $version == *.* && $version != *.*.* ]]; then version+=.0; fi
+    rustup override set "$version"
+    rustup component add rustfmt clippy
+    rustup target add wasm32-unknown-unknown
+    # wasm-pack resolves metadata for the whole lockfile, even on a Linux-only build.
+    cargo fetch --locked
+
+    bindgen=$(python3 -c 'import tomllib; print(next(p["version"] for p in tomllib.load(open("Cargo.lock", "rb"))["package"] if p["name"] == "wasm-bindgen"))')
+    if [[ $(wasm-bindgen --version 2>/dev/null) != "wasm-bindgen $bindgen" ]]; then
+        archive="wasm-bindgen-$bindgen-$(uname -m)-unknown-linux-musl"
+        curl --compressed -fsSL "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/$bindgen/$archive.tar.gz" |
+            tar -xz -C "$HOME/.cargo/bin" --strip-components=1 "$archive/wasm-bindgen" "$archive/wasm-bindgen-test-runner"
+    fi
+}
+
+node_dependencies() {
+    local npm_bin inputs
+    npm_bin=$(dirname "$(realpath "$(command -v npm)")")
+    # Use the orb's Node when it matches package.json; otherwise install the CI major.
+    if ! node "$npm_bin/../node_modules/semver/bin/semver.js" "$(node -v)" -r "$(node -p 'require("./package.json").engines.node')" >/dev/null; then
+        npm install --global --prefix "$HOME/.local" node@24 --no-audit --no-fund
+        hash -r
+    fi
+    inputs=$({ sha256sum package{,-lock}.json crates/inertia-leptos/package.json; node -v; npm -v; } | sha256sum)
+    if [[ ! -x node_modules/.bin/vp || ! -x node_modules/wasm-pack/binary/wasm-pack ||
+          $(cat node_modules/.orb-inputs 2>/dev/null) != "$inputs" ]]; then
+        npm ci --include=dev --prefer-offline --no-audit --no-fund
+        printf '%s\n' "$inputs" > node_modules/.orb-inputs
+    fi
+}
+
+orb_environment() {
+    local data="$HOME/.local/share/laravel-rust/postgres"
+    if [[ ! -f $data/PG_VERSION ]]; then
+        mkdir -p "$(dirname "$data")"
+        "$(pg_config --bindir)/initdb" -D "$data" --auth-local=peer --auth-host=reject --no-sync >/dev/null
+    fi
+    # Login shells used by Amp and its services don't necessarily read ~/.profile.
+    local hook="if [[ \$PWD/ == \"$PWD/\"* && -f \"$PWD/.agents/orb-env\" ]]; then . \"$PWD/.agents/orb-env\"; fi"
+    if ! grep -Fxq "$hook" ~/.bash_profile 2>/dev/null; then
+        printf '\n%s\n' "$hook" >> ~/.bash_profile
+    fi
+    if [[ ! -x ${CHROMIUM_PATH:-} ]]; then
+        node_modules/.bin/playwright install --only-shell chromium
+    fi
+}
+
+for step in system_packages rust_dependencies node_dependencies orb_environment; do
+    echo "==> $step"
+    time "$step"
+done

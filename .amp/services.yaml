@@ -1,0 +1,5 @@
+services:
+    postgres:
+        command: exec "$(pg_config --bindir)/postgres" -D "$HOME/.local/share/laravel-rust/postgres" -k "$HOME/.local/share/laravel-rust/postgres" -h 127.0.0.1 -p "$PORT"
+        port: 55432
+        platforms: [linux]

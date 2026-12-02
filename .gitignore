@@ -16,3 +16,6 @@
 # Local environment
 .env
 /.cargo/config.local.toml
+
+# Orb-generated portal links
+/.amp/portals/
