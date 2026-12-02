@@ -47,6 +47,13 @@ document.addEventListener('click', (event) => {
 
 Object.assign(window, {
     starterKit: {
+        async waitForDialogExit(dialog: HTMLDialogElement) {
+            await Promise.allSettled(dialog.getAnimations().map((animation) => animation.finished));
+        },
+        async renderWelcomeTerrain(canvas: HTMLCanvasElement, signal: AbortSignal) {
+            const { renderTerrain } = await import('./welcome/terrain');
+            await renderTerrain(canvas, signal);
+        },
         appearance,
         setAppearance(mode: string) {
             try {

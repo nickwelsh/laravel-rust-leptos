@@ -11,6 +11,9 @@ interface WasmPages {
 }
 
 const navigation = {
+    get(url: string, replace: boolean) {
+        router.visit(url, { preserveState: true, preserveScroll: true, replace });
+    },
     visit(event: MouseEvent, url: string) {
         if (shouldIntercept(event)) {
             event.preventDefault();

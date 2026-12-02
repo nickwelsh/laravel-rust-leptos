@@ -7,6 +7,10 @@
       <sourceFolder url="file://$MODULE_DIR$/crates/inertia-leptos/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/crates/project-props/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/resources/leptos/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/tailwind-variants-macros/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/tailwind-variants/examples" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/tailwind-variants/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/tailwind-variants/tests" isTestSource="true" />
       <excludeFolder url="file://$MODULE_DIR$/resources/leptos/target" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>

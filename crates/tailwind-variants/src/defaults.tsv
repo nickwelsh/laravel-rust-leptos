@@ -1,0 +1,462 @@
+# Generated from tailwind-variants 4.1.0. See tools/generate-tables.mjs and THIRD-PARTY.
+cacheSize	8192
+theme	animate	spin	ping	pulse	bounce
+theme	aspect	video
+theme	blur	?TshirtSize
+theme	breakpoint	?TshirtSize
+theme	color	?Any
+theme	container	?TshirtSize
+theme	drop-shadow	?TshirtSize
+theme	ease	in	out	in-out
+theme	font	?AnyNonArbitrary
+theme	font-weight	thin	extralight	light	normal	medium	semibold	bold	extrabold	black
+theme	inset-shadow	?TshirtSize
+theme	leading	none	tight	snug	normal	relaxed	loose
+theme	perspective	dramatic	near	normal	midrange	distant	none
+theme	radius	?TshirtSize
+theme	shadow	?TshirtSize
+theme	spacing	px	?Number
+theme	text	?TshirtSize
+theme	text-shadow	?TshirtSize
+theme	tracking	tighter	tight	normal	wide	wider	widest
+classGroups	aspect	aspect-auto	aspect-square	aspect?Fraction	aspect?ArbitraryValue	aspect?ArbitraryVariable	aspect$aspect
+classGroups	container	container
+classGroups	container-type	@container	@container-normal	@container-size	@container?ArbitraryVariable	@container?ArbitraryValue
+classGroups	container-named	?NamedContainerQuery
+classGroups	columns	columns?Number	columns?ArbitraryValue	columns?ArbitraryVariable	columns$container	columns-auto
+classGroups	break-after	break-after-auto	break-after-avoid	break-after-all	break-after-avoid-page	break-after-page	break-after-left	break-after-right	break-after-column
+classGroups	break-before	break-before-auto	break-before-avoid	break-before-all	break-before-avoid-page	break-before-page	break-before-left	break-before-right	break-before-column
+classGroups	break-inside	break-inside-auto	break-inside-avoid	break-inside-avoid-page	break-inside-avoid-column
+classGroups	box-decoration	box-decoration-slice	box-decoration-clone
+classGroups	box	box-border	box-content
+classGroups	display	block	inline-block	inline	flex	inline-flex	table	inline-table	table-caption	table-cell	table-column	table-column-group	table-footer-group	table-header-group	table-row-group	table-row	flow-root	grid	inline-grid	contents	list-item	hidden
+classGroups	sr	sr-only	not-sr-only
+classGroups	float	float-right	float-left	float-none	float-start	float-end
+classGroups	clear	clear-left	clear-right	clear-both	clear-none	clear-start	clear-end
+classGroups	isolation	isolate	isolation-auto
+classGroups	object-fit	object-contain	object-cover	object-fill	object-none	object-scale-down
+classGroups	contain	contain-none	contain-content	contain-strict	contain?ArbitraryVariable	contain?ArbitraryValue
+classGroups	contain-size	contain-size	contain-inline-size
+classGroups	contain-layout	contain-layout
+classGroups	contain-paint	contain-paint
+classGroups	contain-style	contain-style
+classGroups	object-position	object-center	object-top	object-bottom	object-left	object-right	object-top-left	object-left-top	object-top-right	object-right-top	object-bottom-right	object-right-bottom	object-bottom-left	object-left-bottom	object?ArbitraryVariable	object?ArbitraryValue
+classGroups	overflow	overflow-auto	overflow-hidden	overflow-clip	overflow-visible	overflow-scroll
+classGroups	overflow-x	overflow-x-auto	overflow-x-hidden	overflow-x-clip	overflow-x-visible	overflow-x-scroll
+classGroups	overflow-y	overflow-y-auto	overflow-y-hidden	overflow-y-clip	overflow-y-visible	overflow-y-scroll
+classGroups	overscroll	overscroll-auto	overscroll-contain	overscroll-none
+classGroups	overscroll-x	overscroll-x-auto	overscroll-x-contain	overscroll-x-none
+classGroups	overscroll-y	overscroll-y-auto	overscroll-y-contain	overscroll-y-none
+classGroups	position	static	fixed	absolute	relative	sticky
+classGroups	inset	inset?Fraction	inset-full	inset-auto	inset?ArbitraryVariable	inset?ArbitraryValue	inset$spacing
+classGroups	inset-x	inset-x?Fraction	inset-x-full	inset-x-auto	inset-x?ArbitraryVariable	inset-x?ArbitraryValue	inset-x$spacing
+classGroups	inset-y	inset-y?Fraction	inset-y-full	inset-y-auto	inset-y?ArbitraryVariable	inset-y?ArbitraryValue	inset-y$spacing
+classGroups	start	inset-s?Fraction	inset-s-full	inset-s-auto	inset-s?ArbitraryVariable	inset-s?ArbitraryValue	inset-s$spacing	start?Fraction	start-full	start-auto	start?ArbitraryVariable	start?ArbitraryValue	start$spacing
+classGroups	end	inset-e?Fraction	inset-e-full	inset-e-auto	inset-e?ArbitraryVariable	inset-e?ArbitraryValue	inset-e$spacing	end?Fraction	end-full	end-auto	end?ArbitraryVariable	end?ArbitraryValue	end$spacing
+classGroups	inset-bs	inset-bs?Fraction	inset-bs-full	inset-bs-auto	inset-bs?ArbitraryVariable	inset-bs?ArbitraryValue	inset-bs$spacing
+classGroups	inset-be	inset-be?Fraction	inset-be-full	inset-be-auto	inset-be?ArbitraryVariable	inset-be?ArbitraryValue	inset-be$spacing
+classGroups	top	top?Fraction	top-full	top-auto	top?ArbitraryVariable	top?ArbitraryValue	top$spacing
+classGroups	right	right?Fraction	right-full	right-auto	right?ArbitraryVariable	right?ArbitraryValue	right$spacing
+classGroups	bottom	bottom?Fraction	bottom-full	bottom-auto	bottom?ArbitraryVariable	bottom?ArbitraryValue	bottom$spacing
+classGroups	left	left?Fraction	left-full	left-auto	left?ArbitraryVariable	left?ArbitraryValue	left$spacing
+classGroups	visibility	visible	invisible	collapse
+classGroups	z	z?Integer	z-auto	z?ArbitraryVariable	z?ArbitraryValue
+classGroups	basis	basis?Fraction	basis-full	basis-auto	basis$container	basis?ArbitraryVariable	basis?ArbitraryValue	basis$spacing
+classGroups	flex-direction	flex-row	flex-row-reverse	flex-col	flex-col-reverse
+classGroups	flex-wrap	flex-nowrap	flex-wrap	flex-wrap-reverse
+classGroups	flex	flex?Number	flex?Fraction	flex-auto	flex-initial	flex-none	flex?ArbitraryValue
+classGroups	grow	grow	grow?Number	grow?ArbitraryVariable	grow?ArbitraryValue
+classGroups	shrink	shrink	shrink?Number	shrink?ArbitraryVariable	shrink?ArbitraryValue
+classGroups	order	order?Integer	order-first	order-last	order-none	order?ArbitraryVariable	order?ArbitraryValue
+classGroups	grid-cols	grid-cols?Integer	grid-cols-none	grid-cols-subgrid	grid-cols?ArbitraryVariable	grid-cols?ArbitraryValue
+classGroups	col-start-end	col-auto	col-span-full	col-span?Integer	col-span?ArbitraryVariable	col-span?ArbitraryValue	col?Integer	col?ArbitraryVariable	col?ArbitraryValue
+classGroups	col-start	col-start?Integer	col-start-auto	col-start?ArbitraryVariable	col-start?ArbitraryValue
+classGroups	col-end	col-end?Integer	col-end-auto	col-end?ArbitraryVariable	col-end?ArbitraryValue
+classGroups	grid-rows	grid-rows?Integer	grid-rows-none	grid-rows-subgrid	grid-rows?ArbitraryVariable	grid-rows?ArbitraryValue
+classGroups	row-start-end	row-auto	row-span-full	row-span?Integer	row-span?ArbitraryVariable	row-span?ArbitraryValue	row?Integer	row?ArbitraryVariable	row?ArbitraryValue
+classGroups	row-start	row-start?Integer	row-start-auto	row-start?ArbitraryVariable	row-start?ArbitraryValue
+classGroups	row-end	row-end?Integer	row-end-auto	row-end?ArbitraryVariable	row-end?ArbitraryValue
+classGroups	grid-flow	grid-flow-row	grid-flow-col	grid-flow-dense	grid-flow-row-dense	grid-flow-col-dense
+classGroups	auto-cols	auto-cols-auto	auto-cols-min	auto-cols-max	auto-cols-fr	auto-cols?ArbitraryVariable	auto-cols?ArbitraryValue	auto-cols$spacing
+classGroups	auto-rows	auto-rows-auto	auto-rows-min	auto-rows-max	auto-rows-fr	auto-rows?ArbitraryVariable	auto-rows?ArbitraryValue	auto-rows$spacing
+classGroups	gap	gap?ArbitraryVariable	gap?ArbitraryValue	gap$spacing
+classGroups	gap-x	gap-x?ArbitraryVariable	gap-x?ArbitraryValue	gap-x$spacing
+classGroups	gap-y	gap-y?ArbitraryVariable	gap-y?ArbitraryValue	gap-y$spacing
+classGroups	justify-content	justify-start	justify-end	justify-center	justify-between	justify-around	justify-evenly	justify-stretch	justify-baseline	justify-center-safe	justify-end-safe	justify-normal
+classGroups	justify-items	justify-items-start	justify-items-end	justify-items-center	justify-items-stretch	justify-items-center-safe	justify-items-end-safe	justify-items-normal
+classGroups	justify-self	justify-self-auto	justify-self-start	justify-self-end	justify-self-center	justify-self-stretch	justify-self-center-safe	justify-self-end-safe
+classGroups	align-content	content-normal	content-start	content-end	content-center	content-between	content-around	content-evenly	content-stretch	content-baseline	content-center-safe	content-end-safe
+classGroups	align-items	items-start	items-end	items-center	items-stretch	items-center-safe	items-end-safe	items-baseline	items-baseline-last
+classGroups	align-self	self-auto	self-start	self-end	self-center	self-stretch	self-center-safe	self-end-safe	self-baseline	self-baseline-last
+classGroups	place-content	place-content-start	place-content-end	place-content-center	place-content-between	place-content-around	place-content-evenly	place-content-stretch	place-content-baseline	place-content-center-safe	place-content-end-safe
+classGroups	place-items	place-items-start	place-items-end	place-items-center	place-items-stretch	place-items-center-safe	place-items-end-safe	place-items-baseline
+classGroups	place-self	place-self-auto	place-self-start	place-self-end	place-self-center	place-self-stretch	place-self-center-safe	place-self-end-safe
+classGroups	p	p?ArbitraryVariable	p?ArbitraryValue	p$spacing
+classGroups	px	px?ArbitraryVariable	px?ArbitraryValue	px$spacing
+classGroups	py	py?ArbitraryVariable	py?ArbitraryValue	py$spacing
+classGroups	ps	ps?ArbitraryVariable	ps?ArbitraryValue	ps$spacing
+classGroups	pe	pe?ArbitraryVariable	pe?ArbitraryValue	pe$spacing
+classGroups	pbs	pbs?ArbitraryVariable	pbs?ArbitraryValue	pbs$spacing
+classGroups	pbe	pbe?ArbitraryVariable	pbe?ArbitraryValue	pbe$spacing
+classGroups	pt	pt?ArbitraryVariable	pt?ArbitraryValue	pt$spacing
+classGroups	pr	pr?ArbitraryVariable	pr?ArbitraryValue	pr$spacing
+classGroups	pb	pb?ArbitraryVariable	pb?ArbitraryValue	pb$spacing
+classGroups	pl	pl?ArbitraryVariable	pl?ArbitraryValue	pl$spacing
+classGroups	m	m-auto	m?ArbitraryVariable	m?ArbitraryValue	m$spacing
+classGroups	mx	mx-auto	mx?ArbitraryVariable	mx?ArbitraryValue	mx$spacing
+classGroups	my	my-auto	my?ArbitraryVariable	my?ArbitraryValue	my$spacing
+classGroups	ms	ms-auto	ms?ArbitraryVariable	ms?ArbitraryValue	ms$spacing
+classGroups	me	me-auto	me?ArbitraryVariable	me?ArbitraryValue	me$spacing
+classGroups	mbs	mbs-auto	mbs?ArbitraryVariable	mbs?ArbitraryValue	mbs$spacing
+classGroups	mbe	mbe-auto	mbe?ArbitraryVariable	mbe?ArbitraryValue	mbe$spacing
+classGroups	mt	mt-auto	mt?ArbitraryVariable	mt?ArbitraryValue	mt$spacing
+classGroups	mr	mr-auto	mr?ArbitraryVariable	mr?ArbitraryValue	mr$spacing
+classGroups	mb	mb-auto	mb?ArbitraryVariable	mb?ArbitraryValue	mb$spacing
+classGroups	ml	ml-auto	ml?ArbitraryVariable	ml?ArbitraryValue	ml$spacing
+classGroups	space-x	space-x?ArbitraryVariable	space-x?ArbitraryValue	space-x$spacing
+classGroups	space-x-reverse	space-x-reverse
+classGroups	space-y	space-y?ArbitraryVariable	space-y?ArbitraryValue	space-y$spacing
+classGroups	space-y-reverse	space-y-reverse
+classGroups	size	size?Fraction	size-auto	size-full	size-dvw	size-dvh	size-lvw	size-lvh	size-svw	size-svh	size-min	size-max	size-fit	size?ArbitraryVariable	size?ArbitraryValue	size$spacing
+classGroups	inline-size	inline-auto	inline?Fraction	inline-screen	inline-full	inline-dvw	inline-lvw	inline-svw	inline-min	inline-max	inline-fit	inline?ArbitraryVariable	inline?ArbitraryValue	inline$spacing	inline$container
+classGroups	min-inline-size	min-inline-auto	min-inline?Fraction	min-inline-screen	min-inline-full	min-inline-dvw	min-inline-lvw	min-inline-svw	min-inline-min	min-inline-max	min-inline-fit	min-inline?ArbitraryVariable	min-inline?ArbitraryValue	min-inline$spacing	min-inline$container
+classGroups	max-inline-size	max-inline-none	max-inline?Fraction	max-inline-screen	max-inline-full	max-inline-dvw	max-inline-lvw	max-inline-svw	max-inline-min	max-inline-max	max-inline-fit	max-inline?ArbitraryVariable	max-inline?ArbitraryValue	max-inline$spacing	max-inline$container
+classGroups	block-size	block-auto	block?Fraction	block-screen	block-full	block-lh	block-dvh	block-lvh	block-svh	block-min	block-max	block-fit	block?ArbitraryVariable	block?ArbitraryValue	block$spacing
+classGroups	min-block-size	min-block-auto	min-block?Fraction	min-block-screen	min-block-full	min-block-lh	min-block-dvh	min-block-lvh	min-block-svh	min-block-min	min-block-max	min-block-fit	min-block?ArbitraryVariable	min-block?ArbitraryValue	min-block$spacing
+classGroups	max-block-size	max-block-none	max-block?Fraction	max-block-screen	max-block-full	max-block-lh	max-block-dvh	max-block-lvh	max-block-svh	max-block-min	max-block-max	max-block-fit	max-block?ArbitraryVariable	max-block?ArbitraryValue	max-block$spacing
+classGroups	w	w$container	w-screen	w?Fraction	w-auto	w-full	w-dvw	w-dvh	w-lvw	w-lvh	w-svw	w-svh	w-min	w-max	w-fit	w?ArbitraryVariable	w?ArbitraryValue	w$spacing
+classGroups	min-w	min-w$container	min-w-screen	min-w-none	min-w?Fraction	min-w-auto	min-w-full	min-w-dvw	min-w-dvh	min-w-lvw	min-w-lvh	min-w-svw	min-w-svh	min-w-min	min-w-max	min-w-fit	min-w?ArbitraryVariable	min-w?ArbitraryValue	min-w$spacing
+classGroups	max-w	max-w$container	max-w-screen	max-w-none	max-w-prose	max-w-screen$breakpoint	max-w?Fraction	max-w-auto	max-w-full	max-w-dvw	max-w-dvh	max-w-lvw	max-w-lvh	max-w-svw	max-w-svh	max-w-min	max-w-max	max-w-fit	max-w?ArbitraryVariable	max-w?ArbitraryValue	max-w$spacing
+classGroups	h	h-screen	h-lh	h?Fraction	h-auto	h-full	h-dvw	h-dvh	h-lvw	h-lvh	h-svw	h-svh	h-min	h-max	h-fit	h?ArbitraryVariable	h?ArbitraryValue	h$spacing
+classGroups	min-h	min-h-screen	min-h-lh	min-h-none	min-h?Fraction	min-h-auto	min-h-full	min-h-dvw	min-h-dvh	min-h-lvw	min-h-lvh	min-h-svw	min-h-svh	min-h-min	min-h-max	min-h-fit	min-h?ArbitraryVariable	min-h?ArbitraryValue	min-h$spacing
+classGroups	max-h	max-h-screen	max-h-lh	max-h?Fraction	max-h-auto	max-h-full	max-h-dvw	max-h-dvh	max-h-lvw	max-h-lvh	max-h-svw	max-h-svh	max-h-min	max-h-max	max-h-fit	max-h?ArbitraryVariable	max-h?ArbitraryValue	max-h$spacing	max-h-none
+classGroups	font-size	text-base	text$text	text?ArbitraryVariableLength	text?ArbitraryLength
+classGroups	font-smoothing	antialiased	subpixel-antialiased
+classGroups	font-style	italic	not-italic
+classGroups	font-weight	font$font-weight	font?ArbitraryVariableWeight	font?ArbitraryWeight
+classGroups	font-stretch	font-stretch-ultra-condensed	font-stretch-extra-condensed	font-stretch-condensed	font-stretch-semi-condensed	font-stretch-normal	font-stretch-semi-expanded	font-stretch-expanded	font-stretch-extra-expanded	font-stretch-ultra-expanded	font-stretch?Percent	font-stretch?ArbitraryValue
+classGroups	font-family	font?ArbitraryVariableFamilyName	font?ArbitraryFamilyName	font$font
+classGroups	font-features	font-features?ArbitraryValue
+classGroups	fvn-normal	normal-nums
+classGroups	fvn-ordinal	ordinal
+classGroups	fvn-slashed-zero	slashed-zero
+classGroups	fvn-figure	lining-nums	oldstyle-nums
+classGroups	fvn-spacing	proportional-nums	tabular-nums
+classGroups	fvn-fraction	diagonal-fractions	stacked-fractions
+classGroups	tracking	tracking$tracking	tracking?ArbitraryVariable	tracking?ArbitraryValue
+classGroups	line-clamp	line-clamp?Number	line-clamp-none	line-clamp?ArbitraryVariable	line-clamp?ArbitraryNumber
+classGroups	leading	leading-none	leading$leading	leading?ArbitraryVariable	leading?ArbitraryValue	leading$spacing
+classGroups	list-image	list-image-none	list-image?ArbitraryVariable	list-image?ArbitraryValue
+classGroups	list-style-position	list-inside	list-outside
+classGroups	list-style-type	list-disc	list-decimal	list-none	list?ArbitraryVariable	list?ArbitraryValue
+classGroups	text-alignment	text-left	text-center	text-right	text-justify	text-start	text-end
+classGroups	placeholder-color	placeholder$color	placeholder?ArbitraryVariable	placeholder?ArbitraryValue
+classGroups	text-color	text$color	text?ArbitraryVariable	text?ArbitraryValue
+classGroups	text-decoration	underline	overline	line-through	no-underline
+classGroups	text-decoration-style	decoration-solid	decoration-dashed	decoration-dotted	decoration-double	decoration-wavy
+classGroups	text-decoration-thickness	decoration?Number	decoration-from-font	decoration-auto	decoration?ArbitraryVariable	decoration?ArbitraryLength
+classGroups	text-decoration-color	decoration$color	decoration?ArbitraryVariable	decoration?ArbitraryValue
+classGroups	underline-offset	underline-offset?Number	underline-offset-auto	underline-offset?ArbitraryVariable	underline-offset?ArbitraryValue
+classGroups	text-transform	uppercase	lowercase	capitalize	normal-case
+classGroups	text-overflow	truncate	text-ellipsis	text-clip
+classGroups	text-wrap	text-wrap	text-nowrap	text-balance	text-pretty
+classGroups	indent	indent?ArbitraryVariable	indent?ArbitraryValue	indent$spacing
+classGroups	tab-size	tab?Integer	tab?ArbitraryVariable	tab?ArbitraryValue
+classGroups	vertical-align	align-baseline	align-top	align-middle	align-bottom	align-text-top	align-text-bottom	align-sub	align-super	align?ArbitraryVariable	align?ArbitraryValue
+classGroups	whitespace	whitespace-normal	whitespace-nowrap	whitespace-pre	whitespace-pre-line	whitespace-pre-wrap	whitespace-break-spaces
+classGroups	break	break-normal	break-words	break-all	break-keep
+classGroups	wrap	wrap-break-word	wrap-anywhere	wrap-normal
+classGroups	hyphens	hyphens-none	hyphens-manual	hyphens-auto
+classGroups	content	content-none	content?ArbitraryVariable	content?ArbitraryValue
+classGroups	bg-attachment	bg-fixed	bg-local	bg-scroll
+classGroups	bg-clip	bg-clip-border	bg-clip-padding	bg-clip-content	bg-clip-text
+classGroups	bg-origin	bg-origin-border	bg-origin-padding	bg-origin-content
+classGroups	bg-position	bg-center	bg-top	bg-bottom	bg-left	bg-right	bg-top-left	bg-left-top	bg-top-right	bg-right-top	bg-bottom-right	bg-right-bottom	bg-bottom-left	bg-left-bottom	bg?ArbitraryVariablePosition	bg?ArbitraryPosition	bg-position?ArbitraryVariable	bg-position?ArbitraryValue
+classGroups	bg-repeat	bg-no-repeat	bg-repeat	bg-repeat-x	bg-repeat-y	bg-repeat-space	bg-repeat-round
+classGroups	bg-size	bg-auto	bg-cover	bg-contain	bg?ArbitraryVariableSize	bg?ArbitrarySize	bg-size?ArbitraryVariable	bg-size?ArbitraryValue
+classGroups	bg-image	bg-none	bg-linear-to-t	bg-linear-to-tr	bg-linear-to-r	bg-linear-to-br	bg-linear-to-b	bg-linear-to-bl	bg-linear-to-l	bg-linear-to-tl	bg-linear?Integer	bg-linear?ArbitraryVariable	bg-linear?ArbitraryValue	bg-radial	bg-radial?ArbitraryVariable	bg-radial?ArbitraryValue	bg-conic?Integer	bg-conic?ArbitraryVariable	bg-conic?ArbitraryValue	bg?ArbitraryVariableImage	bg?ArbitraryImage	bg-gradient-to-t	bg-gradient-to-tr	bg-gradient-to-r	bg-gradient-to-br	bg-gradient-to-b	bg-gradient-to-bl	bg-gradient-to-l	bg-gradient-to-tl	bg-conic
+classGroups	bg-color	bg$color	bg?ArbitraryVariable	bg?ArbitraryValue
+classGroups	gradient-from-pos	from?Percent	from?ArbitraryVariableLength	from?ArbitraryLength
+classGroups	gradient-via-pos	via?Percent	via?ArbitraryVariableLength	via?ArbitraryLength
+classGroups	gradient-to-pos	to?Percent	to?ArbitraryVariableLength	to?ArbitraryLength
+classGroups	gradient-from	from$color	from?ArbitraryVariable	from?ArbitraryValue
+classGroups	gradient-via	via$color	via?ArbitraryVariable	via?ArbitraryValue
+classGroups	gradient-to	to$color	to?ArbitraryVariable	to?ArbitraryValue
+classGroups	rounded	rounded	rounded-none	rounded-full	rounded$radius	rounded?ArbitraryVariable	rounded?ArbitraryValue
+classGroups	rounded-s	rounded-s	rounded-s-none	rounded-s-full	rounded-s$radius	rounded-s?ArbitraryVariable	rounded-s?ArbitraryValue
+classGroups	rounded-e	rounded-e	rounded-e-none	rounded-e-full	rounded-e$radius	rounded-e?ArbitraryVariable	rounded-e?ArbitraryValue
+classGroups	rounded-t	rounded-t	rounded-t-none	rounded-t-full	rounded-t$radius	rounded-t?ArbitraryVariable	rounded-t?ArbitraryValue
+classGroups	rounded-r	rounded-r	rounded-r-none	rounded-r-full	rounded-r$radius	rounded-r?ArbitraryVariable	rounded-r?ArbitraryValue
+classGroups	rounded-b	rounded-b	rounded-b-none	rounded-b-full	rounded-b$radius	rounded-b?ArbitraryVariable	rounded-b?ArbitraryValue
+classGroups	rounded-l	rounded-l	rounded-l-none	rounded-l-full	rounded-l$radius	rounded-l?ArbitraryVariable	rounded-l?ArbitraryValue
+classGroups	rounded-ss	rounded-ss	rounded-ss-none	rounded-ss-full	rounded-ss$radius	rounded-ss?ArbitraryVariable	rounded-ss?ArbitraryValue
+classGroups	rounded-se	rounded-se	rounded-se-none	rounded-se-full	rounded-se$radius	rounded-se?ArbitraryVariable	rounded-se?ArbitraryValue
+classGroups	rounded-ee	rounded-ee	rounded-ee-none	rounded-ee-full	rounded-ee$radius	rounded-ee?ArbitraryVariable	rounded-ee?ArbitraryValue
+classGroups	rounded-es	rounded-es	rounded-es-none	rounded-es-full	rounded-es$radius	rounded-es?ArbitraryVariable	rounded-es?ArbitraryValue
+classGroups	rounded-tl	rounded-tl	rounded-tl-none	rounded-tl-full	rounded-tl$radius	rounded-tl?ArbitraryVariable	rounded-tl?ArbitraryValue
+classGroups	rounded-tr	rounded-tr	rounded-tr-none	rounded-tr-full	rounded-tr$radius	rounded-tr?ArbitraryVariable	rounded-tr?ArbitraryValue
+classGroups	rounded-br	rounded-br	rounded-br-none	rounded-br-full	rounded-br$radius	rounded-br?ArbitraryVariable	rounded-br?ArbitraryValue
+classGroups	rounded-bl	rounded-bl	rounded-bl-none	rounded-bl-full	rounded-bl$radius	rounded-bl?ArbitraryVariable	rounded-bl?ArbitraryValue
+classGroups	border-w	border	border?Number	border?ArbitraryVariableLength	border?ArbitraryLength
+classGroups	border-w-x	border-x	border-x?Number	border-x?ArbitraryVariableLength	border-x?ArbitraryLength
+classGroups	border-w-y	border-y	border-y?Number	border-y?ArbitraryVariableLength	border-y?ArbitraryLength
+classGroups	border-w-s	border-s	border-s?Number	border-s?ArbitraryVariableLength	border-s?ArbitraryLength
+classGroups	border-w-e	border-e	border-e?Number	border-e?ArbitraryVariableLength	border-e?ArbitraryLength
+classGroups	border-w-bs	border-bs	border-bs?Number	border-bs?ArbitraryVariableLength	border-bs?ArbitraryLength
+classGroups	border-w-be	border-be	border-be?Number	border-be?ArbitraryVariableLength	border-be?ArbitraryLength
+classGroups	border-w-t	border-t	border-t?Number	border-t?ArbitraryVariableLength	border-t?ArbitraryLength
+classGroups	border-w-r	border-r	border-r?Number	border-r?ArbitraryVariableLength	border-r?ArbitraryLength
+classGroups	border-w-b	border-b	border-b?Number	border-b?ArbitraryVariableLength	border-b?ArbitraryLength
+classGroups	border-w-l	border-l	border-l?Number	border-l?ArbitraryVariableLength	border-l?ArbitraryLength
+classGroups	divide-x	divide-x	divide-x?Number	divide-x?ArbitraryVariableLength	divide-x?ArbitraryLength
+classGroups	divide-x-reverse	divide-x-reverse
+classGroups	divide-y	divide-y	divide-y?Number	divide-y?ArbitraryVariableLength	divide-y?ArbitraryLength
+classGroups	divide-y-reverse	divide-y-reverse
+classGroups	border-style	border-solid	border-dashed	border-dotted	border-double	border-hidden	border-none
+classGroups	divide-style	divide-solid	divide-dashed	divide-dotted	divide-double	divide-hidden	divide-none
+classGroups	border-color	border$color	border?ArbitraryVariable	border?ArbitraryValue
+classGroups	border-color-x	border-x$color	border-x?ArbitraryVariable	border-x?ArbitraryValue
+classGroups	border-color-y	border-y$color	border-y?ArbitraryVariable	border-y?ArbitraryValue
+classGroups	border-color-s	border-s$color	border-s?ArbitraryVariable	border-s?ArbitraryValue
+classGroups	border-color-e	border-e$color	border-e?ArbitraryVariable	border-e?ArbitraryValue
+classGroups	border-color-bs	border-bs$color	border-bs?ArbitraryVariable	border-bs?ArbitraryValue
+classGroups	border-color-be	border-be$color	border-be?ArbitraryVariable	border-be?ArbitraryValue
+classGroups	border-color-t	border-t$color	border-t?ArbitraryVariable	border-t?ArbitraryValue
+classGroups	border-color-r	border-r$color	border-r?ArbitraryVariable	border-r?ArbitraryValue
+classGroups	border-color-b	border-b$color	border-b?ArbitraryVariable	border-b?ArbitraryValue
+classGroups	border-color-l	border-l$color	border-l?ArbitraryVariable	border-l?ArbitraryValue
+classGroups	divide-color	divide$color	divide?ArbitraryVariable	divide?ArbitraryValue
+classGroups	outline-style	outline-solid	outline-dashed	outline-dotted	outline-double	outline-none	outline-hidden
+classGroups	outline-offset	outline-offset?Number	outline-offset?ArbitraryVariable	outline-offset?ArbitraryValue
+classGroups	outline-w	outline	outline?Number	outline?ArbitraryVariableLength	outline?ArbitraryLength
+classGroups	outline-color	outline$color	outline?ArbitraryVariable	outline?ArbitraryValue
+classGroups	shadow	shadow	shadow-inner	shadow-none	shadow$shadow	shadow?ArbitraryVariableShadow	shadow?ArbitraryShadow
+classGroups	shadow-color	shadow$color	shadow?ArbitraryVariable	shadow?ArbitraryValue
+classGroups	inset-shadow	inset-shadow-none	inset-shadow$inset-shadow	inset-shadow?ArbitraryVariableShadow	inset-shadow?ArbitraryShadow
+classGroups	inset-shadow-color	inset-shadow$color	inset-shadow?ArbitraryVariable	inset-shadow?ArbitraryValue
+classGroups	ring-w	ring	ring?Number	ring?ArbitraryVariableLength	ring?ArbitraryLength
+classGroups	ring-w-inset	ring-inset
+classGroups	ring-color	ring$color	ring?ArbitraryVariable	ring?ArbitraryValue
+classGroups	ring-offset-w	ring-offset?Number	ring-offset?ArbitraryLength
+classGroups	ring-offset-color	ring-offset$color	ring-offset?ArbitraryVariable	ring-offset?ArbitraryValue
+classGroups	inset-ring-w	inset-ring	inset-ring?Number	inset-ring?ArbitraryVariableLength	inset-ring?ArbitraryLength
+classGroups	inset-ring-color	inset-ring$color	inset-ring?ArbitraryVariable	inset-ring?ArbitraryValue
+classGroups	text-shadow	text-shadow-none	text-shadow$text-shadow	text-shadow?ArbitraryVariableShadow	text-shadow?ArbitraryShadow
+classGroups	text-shadow-color	text-shadow$color	text-shadow?ArbitraryVariable	text-shadow?ArbitraryValue
+classGroups	opacity	opacity?Number	opacity?ArbitraryVariable	opacity?ArbitraryValue
+classGroups	mix-blend	mix-blend-normal	mix-blend-multiply	mix-blend-screen	mix-blend-overlay	mix-blend-darken	mix-blend-lighten	mix-blend-color-dodge	mix-blend-color-burn	mix-blend-hard-light	mix-blend-soft-light	mix-blend-difference	mix-blend-exclusion	mix-blend-hue	mix-blend-saturation	mix-blend-color	mix-blend-luminosity	mix-blend-plus-darker	mix-blend-plus-lighter
+classGroups	bg-blend	bg-blend-normal	bg-blend-multiply	bg-blend-screen	bg-blend-overlay	bg-blend-darken	bg-blend-lighten	bg-blend-color-dodge	bg-blend-color-burn	bg-blend-hard-light	bg-blend-soft-light	bg-blend-difference	bg-blend-exclusion	bg-blend-hue	bg-blend-saturation	bg-blend-color	bg-blend-luminosity
+classGroups	mask-clip	mask-clip-border	mask-clip-padding	mask-clip-content	mask-clip-fill	mask-clip-stroke	mask-clip-view	mask-no-clip
+classGroups	mask-composite	mask-add	mask-subtract	mask-intersect	mask-exclude
+classGroups	mask-image-linear-pos	mask-linear?Number
+classGroups	mask-image-linear-from-pos	mask-linear-from?Number	mask-linear-from?Percent	mask-linear-from?ArbitraryVariablePosition	mask-linear-from?ArbitraryPosition
+classGroups	mask-image-linear-to-pos	mask-linear-to?Number	mask-linear-to?Percent	mask-linear-to?ArbitraryVariablePosition	mask-linear-to?ArbitraryPosition
+classGroups	mask-image-linear-from-color	mask-linear-from$color	mask-linear-from?ArbitraryVariable	mask-linear-from?ArbitraryValue
+classGroups	mask-image-linear-to-color	mask-linear-to$color	mask-linear-to?ArbitraryVariable	mask-linear-to?ArbitraryValue
+classGroups	mask-image-t-from-pos	mask-t-from?Number	mask-t-from?Percent	mask-t-from?ArbitraryVariablePosition	mask-t-from?ArbitraryPosition
+classGroups	mask-image-t-to-pos	mask-t-to?Number	mask-t-to?Percent	mask-t-to?ArbitraryVariablePosition	mask-t-to?ArbitraryPosition
+classGroups	mask-image-t-from-color	mask-t-from$color	mask-t-from?ArbitraryVariable	mask-t-from?ArbitraryValue
+classGroups	mask-image-t-to-color	mask-t-to$color	mask-t-to?ArbitraryVariable	mask-t-to?ArbitraryValue
+classGroups	mask-image-r-from-pos	mask-r-from?Number	mask-r-from?Percent	mask-r-from?ArbitraryVariablePosition	mask-r-from?ArbitraryPosition
+classGroups	mask-image-r-to-pos	mask-r-to?Number	mask-r-to?Percent	mask-r-to?ArbitraryVariablePosition	mask-r-to?ArbitraryPosition
+classGroups	mask-image-r-from-color	mask-r-from$color	mask-r-from?ArbitraryVariable	mask-r-from?ArbitraryValue
+classGroups	mask-image-r-to-color	mask-r-to$color	mask-r-to?ArbitraryVariable	mask-r-to?ArbitraryValue
+classGroups	mask-image-b-from-pos	mask-b-from?Number	mask-b-from?Percent	mask-b-from?ArbitraryVariablePosition	mask-b-from?ArbitraryPosition
+classGroups	mask-image-b-to-pos	mask-b-to?Number	mask-b-to?Percent	mask-b-to?ArbitraryVariablePosition	mask-b-to?ArbitraryPosition
+classGroups	mask-image-b-from-color	mask-b-from$color	mask-b-from?ArbitraryVariable	mask-b-from?ArbitraryValue
+classGroups	mask-image-b-to-color	mask-b-to$color	mask-b-to?ArbitraryVariable	mask-b-to?ArbitraryValue
+classGroups	mask-image-l-from-pos	mask-l-from?Number	mask-l-from?Percent	mask-l-from?ArbitraryVariablePosition	mask-l-from?ArbitraryPosition
+classGroups	mask-image-l-to-pos	mask-l-to?Number	mask-l-to?Percent	mask-l-to?ArbitraryVariablePosition	mask-l-to?ArbitraryPosition
+classGroups	mask-image-l-from-color	mask-l-from$color	mask-l-from?ArbitraryVariable	mask-l-from?ArbitraryValue
+classGroups	mask-image-l-to-color	mask-l-to$color	mask-l-to?ArbitraryVariable	mask-l-to?ArbitraryValue
+classGroups	mask-image-x-from-pos	mask-x-from?Number	mask-x-from?Percent	mask-x-from?ArbitraryVariablePosition	mask-x-from?ArbitraryPosition
+classGroups	mask-image-x-to-pos	mask-x-to?Number	mask-x-to?Percent	mask-x-to?ArbitraryVariablePosition	mask-x-to?ArbitraryPosition
+classGroups	mask-image-x-from-color	mask-x-from$color	mask-x-from?ArbitraryVariable	mask-x-from?ArbitraryValue
+classGroups	mask-image-x-to-color	mask-x-to$color	mask-x-to?ArbitraryVariable	mask-x-to?ArbitraryValue
+classGroups	mask-image-y-from-pos	mask-y-from?Number	mask-y-from?Percent	mask-y-from?ArbitraryVariablePosition	mask-y-from?ArbitraryPosition
+classGroups	mask-image-y-to-pos	mask-y-to?Number	mask-y-to?Percent	mask-y-to?ArbitraryVariablePosition	mask-y-to?ArbitraryPosition
+classGroups	mask-image-y-from-color	mask-y-from$color	mask-y-from?ArbitraryVariable	mask-y-from?ArbitraryValue
+classGroups	mask-image-y-to-color	mask-y-to$color	mask-y-to?ArbitraryVariable	mask-y-to?ArbitraryValue
+classGroups	mask-image-radial	mask-radial?ArbitraryVariable	mask-radial?ArbitraryValue
+classGroups	mask-image-radial-from-pos	mask-radial-from?Number	mask-radial-from?Percent	mask-radial-from?ArbitraryVariablePosition	mask-radial-from?ArbitraryPosition
+classGroups	mask-image-radial-to-pos	mask-radial-to?Number	mask-radial-to?Percent	mask-radial-to?ArbitraryVariablePosition	mask-radial-to?ArbitraryPosition
+classGroups	mask-image-radial-from-color	mask-radial-from$color	mask-radial-from?ArbitraryVariable	mask-radial-from?ArbitraryValue
+classGroups	mask-image-radial-to-color	mask-radial-to$color	mask-radial-to?ArbitraryVariable	mask-radial-to?ArbitraryValue
+classGroups	mask-image-radial-shape	mask-radial-circle	mask-radial-ellipse
+classGroups	mask-image-radial-size	mask-radial-closest-side	mask-radial-closest-corner	mask-radial-farthest-side	mask-radial-farthest-corner
+classGroups	mask-image-radial-pos	mask-radial-at-center	mask-radial-at-top	mask-radial-at-bottom	mask-radial-at-left	mask-radial-at-right	mask-radial-at-top-left	mask-radial-at-left-top	mask-radial-at-top-right	mask-radial-at-right-top	mask-radial-at-bottom-right	mask-radial-at-right-bottom	mask-radial-at-bottom-left	mask-radial-at-left-bottom
+classGroups	mask-image-conic-pos	mask-conic?Number
+classGroups	mask-image-conic-from-pos	mask-conic-from?Number	mask-conic-from?Percent	mask-conic-from?ArbitraryVariablePosition	mask-conic-from?ArbitraryPosition
+classGroups	mask-image-conic-to-pos	mask-conic-to?Number	mask-conic-to?Percent	mask-conic-to?ArbitraryVariablePosition	mask-conic-to?ArbitraryPosition
+classGroups	mask-image-conic-from-color	mask-conic-from$color	mask-conic-from?ArbitraryVariable	mask-conic-from?ArbitraryValue
+classGroups	mask-image-conic-to-color	mask-conic-to$color	mask-conic-to?ArbitraryVariable	mask-conic-to?ArbitraryValue
+classGroups	mask-mode	mask-alpha	mask-luminance	mask-match
+classGroups	mask-origin	mask-origin-border	mask-origin-padding	mask-origin-content	mask-origin-fill	mask-origin-stroke	mask-origin-view
+classGroups	mask-position	mask-center	mask-top	mask-bottom	mask-left	mask-right	mask-top-left	mask-left-top	mask-top-right	mask-right-top	mask-bottom-right	mask-right-bottom	mask-bottom-left	mask-left-bottom	mask?ArbitraryVariablePosition	mask?ArbitraryPosition	mask-position?ArbitraryVariable	mask-position?ArbitraryValue
+classGroups	mask-repeat	mask-no-repeat	mask-repeat	mask-repeat-x	mask-repeat-y	mask-repeat-space	mask-repeat-round
+classGroups	mask-size	mask-auto	mask-cover	mask-contain	mask?ArbitraryVariableSize	mask?ArbitrarySize	mask-size?ArbitraryVariable	mask-size?ArbitraryValue
+classGroups	mask-type	mask-type-alpha	mask-type-luminance
+classGroups	mask-image	mask-none	mask?ArbitraryVariable	mask?ArbitraryValue
+classGroups	filter	filter	filter-none	filter?ArbitraryVariable	filter?ArbitraryValue
+classGroups	blur	blur	blur-none	blur$blur	blur?ArbitraryVariable	blur?ArbitraryValue
+classGroups	brightness	brightness?Number	brightness?ArbitraryVariable	brightness?ArbitraryValue
+classGroups	contrast	contrast?Number	contrast?ArbitraryVariable	contrast?ArbitraryValue
+classGroups	drop-shadow	drop-shadow	drop-shadow-none	drop-shadow$drop-shadow	drop-shadow?ArbitraryVariableShadow	drop-shadow?ArbitraryShadow
+classGroups	drop-shadow-color	drop-shadow$color	drop-shadow?ArbitraryVariable	drop-shadow?ArbitraryValue
+classGroups	grayscale	grayscale	grayscale?Number	grayscale?ArbitraryVariable	grayscale?ArbitraryValue
+classGroups	hue-rotate	hue-rotate?Number	hue-rotate?ArbitraryVariable	hue-rotate?ArbitraryValue
+classGroups	invert	invert	invert?Number	invert?ArbitraryVariable	invert?ArbitraryValue
+classGroups	saturate	saturate?Number	saturate?ArbitraryVariable	saturate?ArbitraryValue
+classGroups	sepia	sepia	sepia?Number	sepia?ArbitraryVariable	sepia?ArbitraryValue
+classGroups	backdrop-filter	backdrop-filter	backdrop-filter-none	backdrop-filter?ArbitraryVariable	backdrop-filter?ArbitraryValue
+classGroups	backdrop-blur	backdrop-blur	backdrop-blur-none	backdrop-blur$blur	backdrop-blur?ArbitraryVariable	backdrop-blur?ArbitraryValue
+classGroups	backdrop-brightness	backdrop-brightness?Number	backdrop-brightness?ArbitraryVariable	backdrop-brightness?ArbitraryValue
+classGroups	backdrop-contrast	backdrop-contrast?Number	backdrop-contrast?ArbitraryVariable	backdrop-contrast?ArbitraryValue
+classGroups	backdrop-grayscale	backdrop-grayscale	backdrop-grayscale?Number	backdrop-grayscale?ArbitraryVariable	backdrop-grayscale?ArbitraryValue
+classGroups	backdrop-hue-rotate	backdrop-hue-rotate?Number	backdrop-hue-rotate?ArbitraryVariable	backdrop-hue-rotate?ArbitraryValue
+classGroups	backdrop-invert	backdrop-invert	backdrop-invert?Number	backdrop-invert?ArbitraryVariable	backdrop-invert?ArbitraryValue
+classGroups	backdrop-opacity	backdrop-opacity?Number	backdrop-opacity?ArbitraryVariable	backdrop-opacity?ArbitraryValue
+classGroups	backdrop-saturate	backdrop-saturate?Number	backdrop-saturate?ArbitraryVariable	backdrop-saturate?ArbitraryValue
+classGroups	backdrop-sepia	backdrop-sepia	backdrop-sepia?Number	backdrop-sepia?ArbitraryVariable	backdrop-sepia?ArbitraryValue
+classGroups	border-collapse	border-collapse	border-separate
+classGroups	border-spacing	border-spacing?ArbitraryVariable	border-spacing?ArbitraryValue	border-spacing$spacing
+classGroups	border-spacing-x	border-spacing-x?ArbitraryVariable	border-spacing-x?ArbitraryValue	border-spacing-x$spacing
+classGroups	border-spacing-y	border-spacing-y?ArbitraryVariable	border-spacing-y?ArbitraryValue	border-spacing-y$spacing
+classGroups	table-layout	table-auto	table-fixed
+classGroups	caption	caption-top	caption-bottom
+classGroups	transition	transition	transition-all	transition-colors	transition-opacity	transition-shadow	transition-transform	transition-none	transition?ArbitraryVariable	transition?ArbitraryValue
+classGroups	transition-behavior	transition-normal	transition-discrete
+classGroups	duration	duration?Number	duration-initial	duration?ArbitraryVariable	duration?ArbitraryValue
+classGroups	ease	ease-linear	ease-initial	ease$ease	ease?ArbitraryVariable	ease?ArbitraryValue
+classGroups	delay	delay?Number	delay?ArbitraryVariable	delay?ArbitraryValue
+classGroups	animate	animate-none	animate$animate	animate?ArbitraryVariable	animate?ArbitraryValue
+classGroups	backface	backface-hidden	backface-visible
+classGroups	perspective	perspective$perspective	perspective?ArbitraryVariable	perspective?ArbitraryValue
+classGroups	perspective-origin	perspective-origin-center	perspective-origin-top	perspective-origin-bottom	perspective-origin-left	perspective-origin-right	perspective-origin-top-left	perspective-origin-left-top	perspective-origin-top-right	perspective-origin-right-top	perspective-origin-bottom-right	perspective-origin-right-bottom	perspective-origin-bottom-left	perspective-origin-left-bottom	perspective-origin?ArbitraryVariable	perspective-origin?ArbitraryValue
+classGroups	rotate	rotate-none	rotate?Number	rotate?ArbitraryVariable	rotate?ArbitraryValue
+classGroups	rotate-x	rotate-x-none	rotate-x?Number	rotate-x?ArbitraryVariable	rotate-x?ArbitraryValue
+classGroups	rotate-y	rotate-y-none	rotate-y?Number	rotate-y?ArbitraryVariable	rotate-y?ArbitraryValue
+classGroups	rotate-z	rotate-z-none	rotate-z?Number	rotate-z?ArbitraryVariable	rotate-z?ArbitraryValue
+classGroups	scale	scale-none	scale?Number	scale?ArbitraryVariable	scale?ArbitraryValue
+classGroups	scale-x	scale-x-none	scale-x?Number	scale-x?ArbitraryVariable	scale-x?ArbitraryValue
+classGroups	scale-y	scale-y-none	scale-y?Number	scale-y?ArbitraryVariable	scale-y?ArbitraryValue
+classGroups	scale-z	scale-z-none	scale-z?Number	scale-z?ArbitraryVariable	scale-z?ArbitraryValue
+classGroups	scale-3d	scale-3d
+classGroups	skew	skew?Number	skew?ArbitraryVariable	skew?ArbitraryValue
+classGroups	skew-x	skew-x?Number	skew-x?ArbitraryVariable	skew-x?ArbitraryValue
+classGroups	skew-y	skew-y?Number	skew-y?ArbitraryVariable	skew-y?ArbitraryValue
+classGroups	transform	transform?ArbitraryVariable	transform?ArbitraryValue	transform	transform-none	transform-gpu	transform-cpu
+classGroups	transform-origin	origin-center	origin-top	origin-bottom	origin-left	origin-right	origin-top-left	origin-left-top	origin-top-right	origin-right-top	origin-bottom-right	origin-right-bottom	origin-bottom-left	origin-left-bottom	origin?ArbitraryVariable	origin?ArbitraryValue
+classGroups	transform-style	transform-3d	transform-flat
+classGroups	translate	translate?Fraction	translate-full	translate?ArbitraryVariable	translate?ArbitraryValue	translate$spacing
+classGroups	translate-x	translate-x?Fraction	translate-x-full	translate-x?ArbitraryVariable	translate-x?ArbitraryValue	translate-x$spacing
+classGroups	translate-y	translate-y?Fraction	translate-y-full	translate-y?ArbitraryVariable	translate-y?ArbitraryValue	translate-y$spacing
+classGroups	translate-z	translate-z?Fraction	translate-z-full	translate-z?ArbitraryVariable	translate-z?ArbitraryValue	translate-z$spacing
+classGroups	translate-none	translate-none
+classGroups	zoom	zoom?Integer	zoom?ArbitraryVariable	zoom?ArbitraryValue
+classGroups	accent	accent$color	accent?ArbitraryVariable	accent?ArbitraryValue
+classGroups	appearance	appearance-none	appearance-auto
+classGroups	caret-color	caret$color	caret?ArbitraryVariable	caret?ArbitraryValue
+classGroups	color-scheme	scheme-normal	scheme-dark	scheme-light	scheme-light-dark	scheme-only-dark	scheme-only-light
+classGroups	cursor	cursor-auto	cursor-default	cursor-pointer	cursor-wait	cursor-text	cursor-move	cursor-help	cursor-not-allowed	cursor-none	cursor-context-menu	cursor-progress	cursor-cell	cursor-crosshair	cursor-vertical-text	cursor-alias	cursor-copy	cursor-no-drop	cursor-grab	cursor-grabbing	cursor-all-scroll	cursor-col-resize	cursor-row-resize	cursor-n-resize	cursor-e-resize	cursor-s-resize	cursor-w-resize	cursor-ne-resize	cursor-nw-resize	cursor-se-resize	cursor-sw-resize	cursor-ew-resize	cursor-ns-resize	cursor-nesw-resize	cursor-nwse-resize	cursor-zoom-in	cursor-zoom-out	cursor?ArbitraryVariable	cursor?ArbitraryValue
+classGroups	field-sizing	field-sizing-fixed	field-sizing-content
+classGroups	pointer-events	pointer-events-auto	pointer-events-none
+classGroups	resize	resize-none	resize	resize-y	resize-x
+classGroups	scroll-behavior	scroll-auto	scroll-smooth
+classGroups	scrollbar-thumb-color	scrollbar-thumb$color	scrollbar-thumb?ArbitraryVariable	scrollbar-thumb?ArbitraryValue
+classGroups	scrollbar-track-color	scrollbar-track$color	scrollbar-track?ArbitraryVariable	scrollbar-track?ArbitraryValue
+classGroups	scrollbar-gutter	scrollbar-gutter-auto	scrollbar-gutter-stable	scrollbar-gutter-both
+classGroups	scrollbar-w	scrollbar-auto	scrollbar-thin	scrollbar-none
+classGroups	scroll-m	scroll-m?ArbitraryVariable	scroll-m?ArbitraryValue	scroll-m$spacing
+classGroups	scroll-mx	scroll-mx?ArbitraryVariable	scroll-mx?ArbitraryValue	scroll-mx$spacing
+classGroups	scroll-my	scroll-my?ArbitraryVariable	scroll-my?ArbitraryValue	scroll-my$spacing
+classGroups	scroll-ms	scroll-ms?ArbitraryVariable	scroll-ms?ArbitraryValue	scroll-ms$spacing
+classGroups	scroll-me	scroll-me?ArbitraryVariable	scroll-me?ArbitraryValue	scroll-me$spacing
+classGroups	scroll-mbs	scroll-mbs?ArbitraryVariable	scroll-mbs?ArbitraryValue	scroll-mbs$spacing
+classGroups	scroll-mbe	scroll-mbe?ArbitraryVariable	scroll-mbe?ArbitraryValue	scroll-mbe$spacing
+classGroups	scroll-mt	scroll-mt?ArbitraryVariable	scroll-mt?ArbitraryValue	scroll-mt$spacing
+classGroups	scroll-mr	scroll-mr?ArbitraryVariable	scroll-mr?ArbitraryValue	scroll-mr$spacing
+classGroups	scroll-mb	scroll-mb?ArbitraryVariable	scroll-mb?ArbitraryValue	scroll-mb$spacing
+classGroups	scroll-ml	scroll-ml?ArbitraryVariable	scroll-ml?ArbitraryValue	scroll-ml$spacing
+classGroups	scroll-p	scroll-p?ArbitraryVariable	scroll-p?ArbitraryValue	scroll-p$spacing
+classGroups	scroll-px	scroll-px?ArbitraryVariable	scroll-px?ArbitraryValue	scroll-px$spacing
+classGroups	scroll-py	scroll-py?ArbitraryVariable	scroll-py?ArbitraryValue	scroll-py$spacing
+classGroups	scroll-ps	scroll-ps?ArbitraryVariable	scroll-ps?ArbitraryValue	scroll-ps$spacing
+classGroups	scroll-pe	scroll-pe?ArbitraryVariable	scroll-pe?ArbitraryValue	scroll-pe$spacing
+classGroups	scroll-pbs	scroll-pbs?ArbitraryVariable	scroll-pbs?ArbitraryValue	scroll-pbs$spacing
+classGroups	scroll-pbe	scroll-pbe?ArbitraryVariable	scroll-pbe?ArbitraryValue	scroll-pbe$spacing
+classGroups	scroll-pt	scroll-pt?ArbitraryVariable	scroll-pt?ArbitraryValue	scroll-pt$spacing
+classGroups	scroll-pr	scroll-pr?ArbitraryVariable	scroll-pr?ArbitraryValue	scroll-pr$spacing
+classGroups	scroll-pb	scroll-pb?ArbitraryVariable	scroll-pb?ArbitraryValue	scroll-pb$spacing
+classGroups	scroll-pl	scroll-pl?ArbitraryVariable	scroll-pl?ArbitraryValue	scroll-pl$spacing
+classGroups	snap-align	snap-start	snap-end	snap-center	snap-align-none
+classGroups	snap-stop	snap-normal	snap-always
+classGroups	snap-type	snap-none	snap-x	snap-y	snap-both
+classGroups	snap-strictness	snap-mandatory	snap-proximity
+classGroups	touch	touch-auto	touch-none	touch-manipulation
+classGroups	touch-x	touch-pan-x	touch-pan-left	touch-pan-right
+classGroups	touch-y	touch-pan-y	touch-pan-up	touch-pan-down
+classGroups	touch-pz	touch-pinch-zoom
+classGroups	select	select-none	select-text	select-all	select-auto
+classGroups	will-change	will-change-auto	will-change-scroll	will-change-contents	will-change-transform	will-change?ArbitraryVariable	will-change?ArbitraryValue
+classGroups	fill	fill-none	fill$color	fill?ArbitraryVariable	fill?ArbitraryValue
+classGroups	stroke-w	stroke?Number	stroke?ArbitraryVariableLength	stroke?ArbitraryLength	stroke?ArbitraryNumber
+classGroups	stroke	stroke-none	stroke$color	stroke?ArbitraryVariable	stroke?ArbitraryValue
+classGroups	forced-color-adjust	forced-color-adjust-auto	forced-color-adjust-none
+conflictingClassGroups	container-named	container-type
+conflictingClassGroups	contain	contain-size	contain-layout	contain-paint	contain-style
+conflictingClassGroups	contain-size	contain
+conflictingClassGroups	contain-layout	contain
+conflictingClassGroups	contain-paint	contain
+conflictingClassGroups	contain-style	contain
+conflictingClassGroups	overflow	overflow-x	overflow-y
+conflictingClassGroups	overscroll	overscroll-x	overscroll-y
+conflictingClassGroups	inset	inset-x	inset-y	inset-bs	inset-be	start	end	top	right	bottom	left
+conflictingClassGroups	inset-x	start	end	right	left
+conflictingClassGroups	inset-y	inset-bs	inset-be	top	bottom
+conflictingClassGroups	flex	basis	grow	shrink
+conflictingClassGroups	gap	gap-x	gap-y
+conflictingClassGroups	p	px	py	ps	pe	pbs	pbe	pt	pr	pb	pl
+conflictingClassGroups	px	ps	pe	pr	pl
+conflictingClassGroups	py	pbs	pbe	pt	pb
+conflictingClassGroups	m	mx	my	ms	me	mbs	mbe	mt	mr	mb	ml
+conflictingClassGroups	mx	ms	me	mr	ml
+conflictingClassGroups	my	mbs	mbe	mt	mb
+conflictingClassGroups	size	w	h
+conflictingClassGroups	font-size	leading
+conflictingClassGroups	fvn-normal	fvn-ordinal	fvn-slashed-zero	fvn-figure	fvn-spacing	fvn-fraction
+conflictingClassGroups	fvn-ordinal	fvn-normal
+conflictingClassGroups	fvn-slashed-zero	fvn-normal
+conflictingClassGroups	fvn-figure	fvn-normal
+conflictingClassGroups	fvn-spacing	fvn-normal
+conflictingClassGroups	fvn-fraction	fvn-normal
+conflictingClassGroups	line-clamp	display	overflow
+conflictingClassGroups	rounded	rounded-s	rounded-e	rounded-t	rounded-r	rounded-b	rounded-l	rounded-ss	rounded-se	rounded-ee	rounded-es	rounded-tl	rounded-tr	rounded-br	rounded-bl
+conflictingClassGroups	rounded-s	rounded-ss	rounded-es
+conflictingClassGroups	rounded-e	rounded-se	rounded-ee
+conflictingClassGroups	rounded-t	rounded-tl	rounded-tr
+conflictingClassGroups	rounded-r	rounded-tr	rounded-br
+conflictingClassGroups	rounded-b	rounded-br	rounded-bl
+conflictingClassGroups	rounded-l	rounded-tl	rounded-bl
+conflictingClassGroups	border-spacing	border-spacing-x	border-spacing-y
+conflictingClassGroups	border-w	border-w-x	border-w-y	border-w-s	border-w-e	border-w-bs	border-w-be	border-w-t	border-w-r	border-w-b	border-w-l
+conflictingClassGroups	border-w-x	border-w-s	border-w-e	border-w-r	border-w-l
+conflictingClassGroups	border-w-y	border-w-bs	border-w-be	border-w-t	border-w-b
+conflictingClassGroups	border-color	border-color-x	border-color-y	border-color-s	border-color-e	border-color-bs	border-color-be	border-color-t	border-color-r	border-color-b	border-color-l
+conflictingClassGroups	border-color-x	border-color-s	border-color-e	border-color-r	border-color-l
+conflictingClassGroups	border-color-y	border-color-bs	border-color-be	border-color-t	border-color-b
+conflictingClassGroups	translate	translate-x	translate-y	translate-none
+conflictingClassGroups	translate-none	translate	translate-x	translate-y	translate-z
+conflictingClassGroups	scroll-m	scroll-mx	scroll-my	scroll-ms	scroll-me	scroll-mbs	scroll-mbe	scroll-mt	scroll-mr	scroll-mb	scroll-ml
+conflictingClassGroups	scroll-mx	scroll-ms	scroll-me	scroll-mr	scroll-ml
+conflictingClassGroups	scroll-my	scroll-mbs	scroll-mbe	scroll-mt	scroll-mb
+conflictingClassGroups	scroll-p	scroll-px	scroll-py	scroll-ps	scroll-pe	scroll-pbs	scroll-pbe	scroll-pt	scroll-pr	scroll-pb	scroll-pl
+conflictingClassGroups	scroll-px	scroll-ps	scroll-pe	scroll-pr	scroll-pl
+conflictingClassGroups	scroll-py	scroll-pbs	scroll-pbe	scroll-pt	scroll-pb
+conflictingClassGroups	touch	touch-x	touch-y	touch-pz
+conflictingClassGroups	touch-x	touch
+conflictingClassGroups	touch-y	touch
+conflictingClassGroups	touch-pz	touch
+conflictingClassGroupModifiers	font-size	leading
+postfixLookupClassGroups	container-type
+orderSensitiveModifiers	*	**	after	backdrop	before	details-content	file	first-letter	first-line	marker	placeholder	selection

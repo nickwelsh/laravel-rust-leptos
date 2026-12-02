@@ -1,15 +1,16 @@
+use super::dialogs::{AuthSwitch, PRIMARY};
+use crate::components::ui::dialog::DialogHeader;
 use crate::components::{
     prelude::*,
     team_invitation::{AuthProps, InvitationAlert},
 };
-pub fn render(props: Signal<AuthProps>) -> impl IntoView {
+pub fn form(props: Signal<AuthProps>) -> impl IntoView {
     view! {
-        <AuthLayout
-            title="Log in to your account"
-            description="Enter your email and password below to log in"
-        >
-            <crate::components::passkey::SignIn />
-            <Form action="/login">
+        <DialogHeader id=PRIMARY.to_owned() title="Log in to your account" description="Enter your email and password below to log in" />
+        <Form action="/login" class="contents" close_on_success=false reset=true>
+            <DialogBody>
+                <crate::components::passkey::SignIn />
+                {status()}
                 <InvitationAlert invitation=props.get_untracked().invitation />
                 <Field
                     name="email"
@@ -24,14 +25,11 @@ pub fn render(props: Signal<AuthProps>) -> impl IntoView {
                     kind="password"
                     placeholder="Password"
                     autocomplete="current-password"
-                    extra=Box::new(|| {
+                    extra=Box::new(move || {
                         view! {
-                            <Link
-                                href="/forgot-password"
-                                class="text-sm underline underline-offset-4"
-                            >
+                            <AuthSwitch href=props.get_untracked().link("/forgot-password") nested=true>
                                 "Forgot your password?"
-                            </Link>
+                            </AuthSwitch>
                         }
                             .into_any()
                     })
@@ -39,12 +37,11 @@ pub fn render(props: Signal<AuthProps>) -> impl IntoView {
                 <crate::components::ui::checkbox::Checkbox name="remember">
                     "Remember me"
                 </crate::components::ui::checkbox::Checkbox>
-                <Button class="mt-4 w-full">"Log in"</Button>
-                <p class="text-center text-sm text-muted-foreground">
-                    "Don't have an account? "
-                    <Link href=props.get_untracked().link("/register")>"Sign up"</Link>
+                <p class="text-sm text-muted-foreground">
+                    "Don't have an account? "<AuthSwitch href=props.get_untracked().link("/register")>"Sign up"</AuthSwitch>
                 </p>
-            </Form>
-        </AuthLayout>
+            </DialogBody>
+            <DialogFooter><Button>"Log in"</Button></DialogFooter>
+        </Form>
     }
 }

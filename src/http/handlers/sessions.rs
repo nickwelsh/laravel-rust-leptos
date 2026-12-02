@@ -11,9 +11,9 @@ use serde_json::json;
 
 #[laravel::auth::page(login)]
 pub async fn create(Query(query): Query<teams::InvitationQuery>) -> laravel::Result<Page> {
-    Ok(page(
-        "Login",
-        json!({"invitation":teams::invitation_context(query).await?}),
+    Ok(super::accounts::welcome_page(
+        Some("login"),
+        teams::invitation_context(query).await?,
     ))
 }
 #[laravel::input]

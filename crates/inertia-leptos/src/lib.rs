@@ -12,6 +12,9 @@ extern "C" {
     #[wasm_bindgen(method)]
     pub fn visit(this: &Navigation, event: MouseEvent, url: &str);
 
+    #[wasm_bindgen(method)]
+    pub fn get(this: &Navigation, url: &str, replace: bool);
+
     #[wasm_bindgen(method, js_name = submit)]
     fn send(this: &Navigation, method: &str, url: &str, data: &FormData, finished: JsValue);
 }

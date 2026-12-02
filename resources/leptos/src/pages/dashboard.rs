@@ -19,31 +19,37 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                     title="Team invitations"
                                     description="You have been invited to join the following teams."
                                     initially_open=true
+                                    list=true
                                 >
-                                    {invitations
-                                        .into_iter()
-                                        .map(|i| {
-                                            view! {
-                                                <div class="flex flex-wrap items-center justify-between gap-2 border-b py-3">
-                                                    <span>{i.team_name}</span>
-                                                    <div class="flex gap-2">
-                                                        <Action
-                                                            action=format!("/invitations/{}/accept", i.id)
-                                                            variant="primary"
-                                                        >
-                                                            "Accept"
-                                                        </Action>
-                                                        <Action
-                                                            action=format!("/invitations/{}", i.id)
-                                                            method=Method::Delete
-                                                        >
-                                                            "Decline"
-                                                        </Action>
-                                                    </div>
-                                                </div>
-                                            }
-                                        })
-                                        .collect_view()}
+                                    <DialogBody>
+                                        <div class="divide-y">
+                                            {invitations
+                                                .into_iter()
+                                                .map(|i| {
+                                                    view! {
+                                                        <div class="flex flex-wrap items-center justify-between gap-2 py-3">
+                                                            <span>{i.team_name}</span>
+                                                            <div class="flex gap-2">
+                                                                <Action
+                                                                    action=format!("/invitations/{}/accept", i.id)
+                                                                    variant="primary"
+                                                                >
+                                                                    "Accept"
+                                                                </Action>
+                                                                <Action
+                                                                    action=format!("/invitations/{}", i.id)
+                                                                    method=Method::Delete
+                                                                >
+                                                                    "Decline"
+                                                                </Action>
+                                                            </div>
+                                                        </div>
+                                                    }
+                                                })
+                                                .collect_view()}
+                                        </div>
+                                    </DialogBody>
+                                    <DialogFooter dismiss="Done" />
                                 </Dialog>
                             </div>
                         }

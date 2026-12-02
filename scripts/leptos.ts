@@ -5,7 +5,7 @@ import type { Plugin } from 'vite';
 
 const require = createRequire(import.meta.url);
 const crate = 'resources/leptos';
-const rustCrates = [crate, 'crates/inertia-leptos'];
+const rustCrates = [crate, 'crates/inertia-leptos', 'crates/tailwind-variants', 'crates/tailwind-variants-macros'];
 const sourceDirs = rustCrates.map((dir) => resolve(dir, 'src'));
 const manifests = [
     ...rustCrates.map((dir) => resolve(dir, 'Cargo.toml')),

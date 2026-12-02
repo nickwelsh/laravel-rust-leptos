@@ -9,7 +9,7 @@
         "esModuleInterop": true,
         "skipLibCheck": true,
         "forceConsistentCasingInFileNames": true,
-        "types": ["vite/client", "node"],
+        "types": ["vite/client", "vgpu/client", "node"],
         "paths": {
             "@/*": ["./resources/js/*"]
         }

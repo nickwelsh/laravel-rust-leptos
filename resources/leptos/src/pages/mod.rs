@@ -29,31 +29,24 @@ where
         view(Signal::derive(move || p.with(|v| v.data.clone())))
     })
 }
+fn set_page_title(title: &str) {
+    document().set_title(&format!("{title} - Laravel Starter Kit"));
+}
 #[wasm_bindgen]
 pub fn mount(root: web_sys::HtmlElement, name: &str, props: JsValue, nav: Navigation) -> Result<MountedPage, JsError> {
     let page = Page::new(root, props, nav);
-    document().set_title(&format!(
-        "{} - Laravel Starter Kit",
-        match name {
-            "Login" => "Log in",
-            "ForgotPassword" => "Forgot password",
-            "ResetPassword" => "Reset password",
-            "VerifyEmail" => "Email verification",
-            "ConfirmPassword" => "Confirm password",
-            "TwoFactorChallenge" => "Two-factor authentication",
-            other => other,
-        }
-    ));
+    set_page_title(match name {
+        "ResetPassword" => "Reset password",
+        "VerifyEmail" => "Email verification",
+        "ConfirmPassword" => "Confirm password",
+        other => other,
+    });
     match name {
         "Welcome" => render(page, welcome::render),
         "Dashboard" => render(page, dashboard::render),
-        "Login" => render(page, auth::login::render),
-        "Register" => render(page, auth::register::render),
-        "ForgotPassword" => render(page, auth::forgot_password::render),
         "ResetPassword" => render(page, auth::reset_password::render),
         "VerifyEmail" => render(page, auth::verify_email::render),
         "ConfirmPassword" => render(page, auth::confirm_password::render),
-        "TwoFactorChallenge" => render(page, auth::two_factor_challenge::render),
         "Profile" => render(page, settings::profile::render),
         "Security" => render(page, settings::security::render),
         "Appearance" => render(page, settings::appearance::render),

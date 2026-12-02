@@ -1,6 +1,6 @@
 use leptos::prelude::*;
 #[component]
-pub fn Icon(name: &'static str, #[prop(default = "size-4")] class: &'static str) -> impl IntoView {
+pub fn Icon(name: &'static str, #[prop(into, default = "size-4".into())] class: String) -> impl IntoView {
     let svg = match name {
         "layout-grid" => include_str!("../../../../node_modules/lucide-static/icons/layout-grid.svg"),
         "panel-left" => include_str!("../../../../node_modules/lucide-static/icons/panel-left.svg"),
@@ -17,6 +17,8 @@ pub fn Icon(name: &'static str, #[prop(default = "size-4")] class: &'static str)
         "pencil" => include_str!("../../../../node_modules/lucide-static/icons/pencil.svg"),
         "plus" => include_str!("../../../../node_modules/lucide-static/icons/plus.svg"),
         "chevrons-up-down" => include_str!("../../../../node_modules/lucide-static/icons/chevrons-up-down.svg"),
+        "chevron-down" => include_str!("../../../../node_modules/lucide-static/icons/chevron-down.svg"),
+        "x" => include_str!("../../../../node_modules/lucide-static/icons/x.svg"),
         "check" => include_str!("../../../../node_modules/lucide-static/icons/check.svg"),
         "trash-2" => include_str!("../../../../node_modules/lucide-static/icons/trash-2.svg"),
         "shield" => include_str!("../../../../node_modules/lucide-static/icons/shield.svg"),

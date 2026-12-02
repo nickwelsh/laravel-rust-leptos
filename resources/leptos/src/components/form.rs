@@ -14,6 +14,7 @@ pub fn Form(
     #[prop(default=Method::Post)] method: Method,
     #[prop(default = "grid gap-6")] class: &'static str,
     #[prop(optional)] reset: bool,
+    #[prop(default = true)] close_on_success: bool,
     children: Children,
 ) -> impl IntoView {
     let busy = RwSignal::new(false);
@@ -42,7 +43,7 @@ pub fn Form(
                                 if reset {
                                     form.reset();
                                 }
-                                if let Ok(Some(dialog)) = form.closest("dialog")
+                                if close_on_success && let Ok(Some(dialog)) = form.closest("dialog")
                                     && let Ok(dialog) = dialog
                                         .dyn_into::<web_sys::HtmlDialogElement>()
                                 {

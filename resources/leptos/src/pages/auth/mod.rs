@@ -1,4 +1,5 @@
 pub mod confirm_password;
+pub mod dialogs;
 pub mod forgot_password;
 pub mod login;
 pub mod register;

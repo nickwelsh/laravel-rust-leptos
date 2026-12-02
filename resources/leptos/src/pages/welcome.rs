@@ -1,44 +1,79 @@
-use crate::{components::prelude::*, pages::Empty};
-pub fn render(_: Signal<Empty>) -> impl IntoView {
-    let signed = shared().get_untracked().user.is_some();
-    view! {
-        <div class="flex min-h-screen flex-col items-center bg-[#FDFDFC] p-6 text-[#1b1b18] lg:justify-center lg:p-8 dark:bg-[#0a0a0a]">
-            <header class="mb-6 w-full max-w-[335px] text-sm lg:max-w-4xl">
-                <nav class="flex items-center justify-end gap-4">
-                    {if signed {
-                        view! {
-                            <Link
-                                href="/dashboard"
-                                class="rounded-sm border px-5 py-1.5 dark:text-white"
-                            >
-                                Dashboard
-                            </Link>
-                        }
-                            .into_any()
-                    } else {
-                        view! {
-                            <Link
-                                href="/login"
-                                class="rounded-sm border border-transparent px-5 py-1.5 hover:border-border dark:text-white"
-                            >
-                                "Log in"
-                            </Link>
-                            <Link
-                                href="/register"
-                                class="rounded-sm border px-5 py-1.5 dark:text-white"
-                            >
-                                Register
-                            </Link>
-                        }
-                            .into_any()
-                    }}
-                </nav>
-            </header>
-            <div
-                class="flex w-full items-center justify-center lg:grow"
-                inner_html=include_str!("welcome-panel.html")
-            ></div>
-            <div class="hidden h-14.5 lg:block"></div>
-        </div>
-    }
+use super::auth::dialogs::{AuthDialogs, AuthDialogsProps, Screen};
+use crate::components::{form::navigation, team_invitation::AuthProps};
+use leptos::ev;
+use leptos::{html, prelude::*};
+use serde::Deserialize;
+use wasm_bindgen::prelude::*;
+use web_sys::{AbortController, AbortSignal, HtmlCanvasElement};
+
+#[derive(Clone, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Props {
+    laravel_version: String,
+    pub(super) dialog: Option<Screen>,
+    #[serde(flatten)]
+    pub(super) auth: AuthProps,
+}
+
+#[wasm_bindgen]
+extern "C" {
+    #[wasm_bindgen(catch, js_namespace = starterKit, js_name = renderWelcomeTerrain)]
+    async fn render_terrain(canvas: &HtmlCanvasElement, signal: &AbortSignal) -> Result<(), JsValue>;
+}
+
+pub fn render(props: Signal<Props>) -> impl IntoView {
+    let canvas = NodeRef::<html::Canvas>::new();
+    let rendering = RwSignal::new(false);
+    canvas.on_load(move |canvas| {
+        let Ok(controller) = AbortController::new() else { return };
+        let signal = controller.signal();
+        let controller = StoredValue::new_local(controller);
+        on_cleanup(move || controller.with_value(AbortController::abort));
+        wasm_bindgen_futures::spawn_local(async move {
+            if render_terrain(&canvas, &signal).await.is_ok() {
+                rendering.try_set(true);
+            }
+        });
+    });
+
+    let nav = navigation();
+    html::main()
+        .class("relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]")
+        .child(
+            html::img()
+                .src("/images/sky.webp")
+                .alt("")
+                .class("absolute inset-0 size-full object-cover object-top opacity-20")
+                .hidden(move || rendering.get()),
+        )
+        .child(
+            html::canvas()
+                .node_ref(canvas)
+                .attr("aria-hidden", "true")
+                .class("pointer-events-none absolute inset-0 size-full"),
+        )
+        .child(
+            html::footer()
+                .class("absolute inset-x-0 bottom-6 flex items-center justify-center gap-4")
+                .child(
+                    html::img()
+                        .src("/images/laravel.svg")
+                        .alt("Laravel")
+                        .title(move || props.with(|p| format!("Laravel for Rust v{}", p.laravel_version)))
+                        .class("h-6 w-auto opacity-65"),
+                )
+                .child(
+                    [("/login", "Log in"), ("/register", "Register")]
+                        .into_iter()
+                        .map(|(href, label)| html::button()
+                            .r#type("button")
+                            .attr("aria-haspopup", "dialog")
+                            .attr("aria-controls", "welcome-auth")
+                            .class("cursor-pointer text-[11px] font-medium underline decoration-zinc-500/30 underline-offset-4 transition hover:decoration-zinc-500")
+                            .on(ev::click, move |_| nav.with_value(|n| n.get(href, false)))
+                            .child(label))
+                        .collect_view(),
+                ),
+        )
+        .child(AuthDialogs(AuthDialogsProps::builder().props(props).build()))
 }

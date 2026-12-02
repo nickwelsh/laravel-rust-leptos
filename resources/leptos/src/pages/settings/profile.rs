@@ -47,14 +47,18 @@ pub fn render(_: Signal<Empty>) -> impl IntoView {
                         title="Are you sure you want to delete your account?"
                         description="Enter your password to confirm you would like to permanently delete your account."
                     >
-                        <Form action="/settings/profile" method=Method::Delete>
-                            <Field
-                                name="password"
-                                label="Password"
-                                kind="password"
-                                autocomplete="current-password"
-                            />
-                            <Button variant="destructive">"Delete account"</Button>
+                        <Form action="/settings/profile" method=Method::Delete class="contents">
+                            <DialogBody>
+                                <Field
+                                    name="password"
+                                    label="Password"
+                                    kind="password"
+                                    autocomplete="current-password"
+                                />
+                            </DialogBody>
+                            <DialogFooter dismiss="Cancel">
+                                <Button variant="destructive">"Delete account"</Button>
+                            </DialogFooter>
                         </Form>
                     </Dialog>
                 </crate::components::ui::alert::DestructiveAction>

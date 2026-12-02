@@ -1,5 +1,8 @@
 use super::Invitation;
-use crate::components::{prelude::*, ui::badge::Badge};
+use crate::components::{
+    prelude::*,
+    ui::badge::{Badge, BadgeVariant},
+};
 use serde::Deserialize;
 #[derive(Clone, Deserialize)]
 pub struct Props {
@@ -20,9 +23,13 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                         title="Create team"
                         description="Create a new team to collaborate with others."
                     >
-                        <Form action="/settings/teams">
-                            <Field name="name" label="Team name" placeholder="Team name" />
-                            <Button>"Create team"</Button>
+                        <Form action="/settings/teams" class="contents">
+                            <DialogBody>
+                                <Field name="name" label="Team name" placeholder="Team name" />
+                            </DialogBody>
+                            <DialogFooter>
+                                <Button>"Create team"</Button>
+                            </DialogFooter>
                         </Form>
                     </Dialog>
                 </div>
@@ -41,7 +48,7 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                 <Link href=url.clone() class="font-medium hover:underline">
                                                     {t.name}
                                                 </Link>
-                                                {t.personal.then(|| view! { <Badge>Personal</Badge> })}
+                                                {t.personal.then(|| view! { <Badge variant=BadgeVariant::Secondary>Personal</Badge> })}
                                             </div>
                                             <span class="text-sm capitalize text-muted-foreground">
                                                 {t.role.clone()}
@@ -56,13 +63,15 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                             title="Leave team?"
                                                             description="You will lose access to this team."
                                                         >
-                                                            <Action
-                                                                action=format!("{url}/leave")
-                                                                method=Method::Delete
-                                                                variant="destructive"
-                                                            >
-                                                                "Leave team"
-                                                            </Action>
+                                                            <DialogFooter dismiss="Cancel">
+                                                                <Action
+                                                                    action=format!("{url}/leave")
+                                                                    method=Method::Delete
+                                                                    variant="destructive"
+                                                                >
+                                                                    "Leave team"
+                                                                </Action>
+                                                            </DialogFooter>
                                                         </Dialog>
                                                     }
                                                 })}

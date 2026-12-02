@@ -3,8 +3,8 @@ use leptos::prelude::*;
 #[component]
 pub fn Link(
     #[prop(into)] href: String,
-    #[prop(default = "underline underline-offset-4 decoration-neutral-300 hover:decoration-current")]
-    class: &'static str,
+    #[prop(into, default = "underline underline-offset-4 decoration-neutral-300 hover:decoration-current".into())]
+    class: String,
     children: Children,
 ) -> impl IntoView {
     let nav = navigation();

@@ -1,0 +1,2171 @@
+aspect-auto aspect-auto	aspect-auto
+aspect-auto aspect-[450]	aspect-[450]
+aspect-[450] aspect-auto	aspect-auto
+aspect-auto aspect-video	aspect-video
+aspect-video aspect-auto	aspect-auto
+container container	container
+@container @container	@container
+@container @container-(--token)	@container-(--token)
+@container-(--token) @container	@container
+@container @container-[url(x)]	@container-[url(x)]
+@container-[url(x)] @container	@container
+@container/sidebar @container/sidebar	@container/sidebar
+@container/sidebar @container	@container/sidebar @container
+@container @container/sidebar	@container/sidebar
+columns-2 columns-2	columns-2
+columns-2 columns-[url(x)]	columns-[url(x)]
+columns-[url(x)] columns-2	columns-2
+columns-2 columns-auto	columns-auto
+columns-auto columns-2	columns-2
+break-after-auto break-after-auto	break-after-auto
+break-after-auto break-after-page	break-after-page
+break-after-page break-after-auto	break-after-auto
+break-after-auto break-after-column	break-after-column
+break-after-column break-after-auto	break-after-auto
+break-before-auto break-before-auto	break-before-auto
+break-before-auto break-before-page	break-before-page
+break-before-page break-before-auto	break-before-auto
+break-before-auto break-before-column	break-before-column
+break-before-column break-before-auto	break-before-auto
+break-inside-auto break-inside-auto	break-inside-auto
+break-inside-auto break-inside-avoid-page	break-inside-avoid-page
+break-inside-avoid-page break-inside-auto	break-inside-auto
+break-inside-auto break-inside-avoid-column	break-inside-avoid-column
+break-inside-avoid-column break-inside-auto	break-inside-auto
+box-decoration-slice box-decoration-slice	box-decoration-slice
+box-decoration-slice box-decoration-clone	box-decoration-clone
+box-decoration-clone box-decoration-slice	box-decoration-slice
+box-border box-border	box-border
+box-border box-content	box-content
+box-content box-border	box-border
+block block	block
+block table-column-group	table-column-group
+table-column-group block	block
+block hidden	hidden
+hidden block	block
+sr-only sr-only	sr-only
+sr-only not-sr-only	not-sr-only
+not-sr-only sr-only	sr-only
+float-right float-right	float-right
+float-right float-none	float-none
+float-none float-right	float-right
+float-right float-end	float-end
+float-end float-right	float-right
+clear-left clear-left	clear-left
+clear-left clear-none	clear-none
+clear-none clear-left	clear-left
+clear-left clear-end	clear-end
+clear-end clear-left	clear-left
+isolate isolate	isolate
+isolate isolation-auto	isolation-auto
+isolation-auto isolate	isolate
+object-contain object-contain	object-contain
+object-contain object-fill	object-fill
+object-fill object-contain	object-contain
+object-contain object-scale-down	object-scale-down
+object-scale-down object-contain	object-contain
+contain-none contain-none	contain-none
+contain-none contain-(--token)	contain-(--token)
+contain-(--token) contain-none	contain-none
+contain-none contain-[url(x)]	contain-[url(x)]
+contain-[url(x)] contain-none	contain-none
+contain-none contain-size	contain-size
+contain-size contain-none	contain-none
+contain-none contain-layout	contain-layout
+contain-layout contain-none	contain-none
+contain-none contain-paint	contain-paint
+contain-paint contain-none	contain-none
+contain-none contain-style	contain-style
+contain-style contain-none	contain-none
+contain-size contain-size	contain-size
+contain-size contain-inline-size	contain-inline-size
+contain-inline-size contain-size	contain-size
+contain-layout contain-layout	contain-layout
+contain-paint contain-paint	contain-paint
+contain-style contain-style	contain-style
+object-center object-center	object-center
+object-center object-right-top	object-right-top
+object-right-top object-center	object-center
+object-center object-[url(x)]	object-[url(x)]
+object-[url(x)] object-center	object-center
+overflow-auto overflow-auto	overflow-auto
+overflow-auto overflow-clip	overflow-clip
+overflow-clip overflow-auto	overflow-auto
+overflow-auto overflow-scroll	overflow-scroll
+overflow-scroll overflow-auto	overflow-auto
+overflow-auto overflow-x-auto	overflow-auto overflow-x-auto
+overflow-x-auto overflow-auto	overflow-auto
+overflow-auto overflow-y-auto	overflow-auto overflow-y-auto
+overflow-y-auto overflow-auto	overflow-auto
+overflow-x-auto overflow-x-auto	overflow-x-auto
+overflow-x-auto overflow-x-clip	overflow-x-clip
+overflow-x-clip overflow-x-auto	overflow-x-auto
+overflow-x-auto overflow-x-scroll	overflow-x-scroll
+overflow-x-scroll overflow-x-auto	overflow-x-auto
+overflow-y-auto overflow-y-auto	overflow-y-auto
+overflow-y-auto overflow-y-clip	overflow-y-clip
+overflow-y-clip overflow-y-auto	overflow-y-auto
+overflow-y-auto overflow-y-scroll	overflow-y-scroll
+overflow-y-scroll overflow-y-auto	overflow-y-auto
+overscroll-auto overscroll-auto	overscroll-auto
+overscroll-auto overscroll-contain	overscroll-contain
+overscroll-contain overscroll-auto	overscroll-auto
+overscroll-auto overscroll-none	overscroll-none
+overscroll-none overscroll-auto	overscroll-auto
+overscroll-auto overscroll-x-auto	overscroll-auto overscroll-x-auto
+overscroll-x-auto overscroll-auto	overscroll-auto
+overscroll-auto overscroll-y-auto	overscroll-auto overscroll-y-auto
+overscroll-y-auto overscroll-auto	overscroll-auto
+overscroll-x-auto overscroll-x-auto	overscroll-x-auto
+overscroll-x-auto overscroll-x-contain	overscroll-x-contain
+overscroll-x-contain overscroll-x-auto	overscroll-x-auto
+overscroll-x-auto overscroll-x-none	overscroll-x-none
+overscroll-x-none overscroll-x-auto	overscroll-x-auto
+overscroll-y-auto overscroll-y-auto	overscroll-y-auto
+overscroll-y-auto overscroll-y-contain	overscroll-y-contain
+overscroll-y-contain overscroll-y-auto	overscroll-y-auto
+overscroll-y-auto overscroll-y-none	overscroll-y-none
+overscroll-y-none overscroll-y-auto	overscroll-y-auto
+static static	static
+static absolute	absolute
+absolute static	static
+static sticky	sticky
+sticky static	static
+inset-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-[450]	inset-[450]
+inset-[450] inset-2/3	inset-2/3
+inset-2/3 inset-3	inset-3
+inset-3 inset-2/3	inset-2/3
+inset-2/3 inset-x-2/3	inset-2/3 inset-x-2/3
+inset-x-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-y-2/3	inset-2/3 inset-y-2/3
+inset-y-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-bs-2/3	inset-2/3 inset-bs-2/3
+inset-bs-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-be-2/3	inset-2/3 inset-be-2/3
+inset-be-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-s-2/3	inset-2/3 inset-s-2/3
+inset-s-2/3 inset-2/3	inset-2/3
+inset-2/3 inset-e-2/3	inset-2/3 inset-e-2/3
+inset-e-2/3 inset-2/3	inset-2/3
+inset-2/3 top-2/3	inset-2/3 top-2/3
+top-2/3 inset-2/3	inset-2/3
+inset-2/3 right-2/3	inset-2/3 right-2/3
+right-2/3 inset-2/3	inset-2/3
+inset-2/3 bottom-2/3	inset-2/3 bottom-2/3
+bottom-2/3 inset-2/3	inset-2/3
+inset-2/3 left-2/3	inset-2/3 left-2/3
+left-2/3 inset-2/3	inset-2/3
+inset-x-2/3 inset-x-2/3	inset-x-2/3
+inset-x-2/3 inset-x-[450]	inset-x-[450]
+inset-x-[450] inset-x-2/3	inset-x-2/3
+inset-x-2/3 inset-x-3	inset-x-3
+inset-x-3 inset-x-2/3	inset-x-2/3
+inset-x-2/3 inset-s-2/3	inset-x-2/3 inset-s-2/3
+inset-s-2/3 inset-x-2/3	inset-x-2/3
+inset-x-2/3 inset-e-2/3	inset-x-2/3 inset-e-2/3
+inset-e-2/3 inset-x-2/3	inset-x-2/3
+inset-x-2/3 right-2/3	inset-x-2/3 right-2/3
+right-2/3 inset-x-2/3	inset-x-2/3
+inset-x-2/3 left-2/3	inset-x-2/3 left-2/3
+left-2/3 inset-x-2/3	inset-x-2/3
+inset-y-2/3 inset-y-2/3	inset-y-2/3
+inset-y-2/3 inset-y-[450]	inset-y-[450]
+inset-y-[450] inset-y-2/3	inset-y-2/3
+inset-y-2/3 inset-y-3	inset-y-3
+inset-y-3 inset-y-2/3	inset-y-2/3
+inset-y-2/3 inset-bs-2/3	inset-y-2/3 inset-bs-2/3
+inset-bs-2/3 inset-y-2/3	inset-y-2/3
+inset-y-2/3 inset-be-2/3	inset-y-2/3 inset-be-2/3
+inset-be-2/3 inset-y-2/3	inset-y-2/3
+inset-y-2/3 top-2/3	inset-y-2/3 top-2/3
+top-2/3 inset-y-2/3	inset-y-2/3
+inset-y-2/3 bottom-2/3	inset-y-2/3 bottom-2/3
+bottom-2/3 inset-y-2/3	inset-y-2/3
+inset-s-2/3 inset-s-2/3	inset-s-2/3
+inset-s-2/3 start-2/3	start-2/3
+start-2/3 inset-s-2/3	inset-s-2/3
+inset-s-2/3 start-3	start-3
+start-3 inset-s-2/3	inset-s-2/3
+inset-e-2/3 inset-e-2/3	inset-e-2/3
+inset-e-2/3 end-2/3	end-2/3
+end-2/3 inset-e-2/3	inset-e-2/3
+inset-e-2/3 end-3	end-3
+end-3 inset-e-2/3	inset-e-2/3
+inset-bs-2/3 inset-bs-2/3	inset-bs-2/3
+inset-bs-2/3 inset-bs-[450]	inset-bs-[450]
+inset-bs-[450] inset-bs-2/3	inset-bs-2/3
+inset-bs-2/3 inset-bs-3	inset-bs-3
+inset-bs-3 inset-bs-2/3	inset-bs-2/3
+inset-be-2/3 inset-be-2/3	inset-be-2/3
+inset-be-2/3 inset-be-[450]	inset-be-[450]
+inset-be-[450] inset-be-2/3	inset-be-2/3
+inset-be-2/3 inset-be-3	inset-be-3
+inset-be-3 inset-be-2/3	inset-be-2/3
+top-2/3 top-2/3	top-2/3
+top-2/3 top-[450]	top-[450]
+top-[450] top-2/3	top-2/3
+top-2/3 top-3	top-3
+top-3 top-2/3	top-2/3
+right-2/3 right-2/3	right-2/3
+right-2/3 right-[450]	right-[450]
+right-[450] right-2/3	right-2/3
+right-2/3 right-3	right-3
+right-3 right-2/3	right-2/3
+bottom-2/3 bottom-2/3	bottom-2/3
+bottom-2/3 bottom-[450]	bottom-[450]
+bottom-[450] bottom-2/3	bottom-2/3
+bottom-2/3 bottom-3	bottom-3
+bottom-3 bottom-2/3	bottom-2/3
+left-2/3 left-2/3	left-2/3
+left-2/3 left-[450]	left-[450]
+left-[450] left-2/3	left-2/3
+left-2/3 left-3	left-3
+left-3 left-2/3	left-2/3
+visible visible	visible
+visible invisible	invisible
+invisible visible	visible
+visible collapse	collapse
+collapse visible	visible
+z-2 z-2	z-2
+z-2 z-(--token)	z-(--token)
+z-(--token) z-2	z-2
+z-2 z-[url(x)]	z-[url(x)]
+z-[url(x)] z-2	z-2
+basis-2/3 basis-2/3	basis-2/3
+basis-2/3 basis-[17px]	basis-[17px]
+basis-[17px] basis-2/3	basis-2/3
+basis-2/3 basis-3	basis-3
+basis-3 basis-2/3	basis-2/3
+flex-row flex-row	flex-row
+flex-row flex-col	flex-col
+flex-col flex-row	flex-row
+flex-row flex-col-reverse	flex-col-reverse
+flex-col-reverse flex-row	flex-row
+flex-nowrap flex-nowrap	flex-nowrap
+flex-nowrap flex-wrap	flex-wrap
+flex-wrap flex-nowrap	flex-nowrap
+flex-nowrap flex-wrap-reverse	flex-wrap-reverse
+flex-wrap-reverse flex-nowrap	flex-nowrap
+flex-2 flex-2	flex-2
+flex-2 flex-initial	flex-initial
+flex-initial flex-2	flex-2
+flex-2 flex-[url(x)]	flex-[url(x)]
+flex-[url(x)] flex-2	flex-2
+flex-2 basis-2/3	flex-2 basis-2/3
+basis-2/3 flex-2	flex-2
+flex-2 grow	flex-2 grow
+grow flex-2	flex-2
+flex-2 shrink	flex-2 shrink
+shrink flex-2	flex-2
+grow grow	grow
+grow grow-(--token)	grow-(--token)
+grow-(--token) grow	grow
+grow grow-[url(x)]	grow-[url(x)]
+grow-[url(x)] grow	grow
+shrink shrink	shrink
+shrink shrink-(--token)	shrink-(--token)
+shrink-(--token) shrink	shrink
+shrink shrink-[url(x)]	shrink-[url(x)]
+shrink-[url(x)] shrink	shrink
+order-2 order-2	order-2
+order-2 order-none	order-none
+order-none order-2	order-2
+order-2 order-[url(x)]	order-[url(x)]
+order-[url(x)] order-2	order-2
+grid-cols-2 grid-cols-2	grid-cols-2
+grid-cols-2 grid-cols-(--token)	grid-cols-(--token)
+grid-cols-(--token) grid-cols-2	grid-cols-2
+grid-cols-2 grid-cols-[url(x)]	grid-cols-[url(x)]
+grid-cols-[url(x)] grid-cols-2	grid-cols-2
+col-auto col-auto	col-auto
+col-auto col-span-[url(x)]	col-span-[url(x)]
+col-span-[url(x)] col-auto	col-auto
+col-auto col-[url(x)]	col-[url(x)]
+col-[url(x)] col-auto	col-auto
+col-start-2 col-start-2	col-start-2
+col-start-2 col-start-(--token)	col-start-(--token)
+col-start-(--token) col-start-2	col-start-2
+col-start-2 col-start-[url(x)]	col-start-[url(x)]
+col-start-[url(x)] col-start-2	col-start-2
+col-end-2 col-end-2	col-end-2
+col-end-2 col-end-(--token)	col-end-(--token)
+col-end-(--token) col-end-2	col-end-2
+col-end-2 col-end-[url(x)]	col-end-[url(x)]
+col-end-[url(x)] col-end-2	col-end-2
+grid-rows-2 grid-rows-2	grid-rows-2
+grid-rows-2 grid-rows-(--token)	grid-rows-(--token)
+grid-rows-(--token) grid-rows-2	grid-rows-2
+grid-rows-2 grid-rows-[url(x)]	grid-rows-[url(x)]
+grid-rows-[url(x)] grid-rows-2	grid-rows-2
+row-auto row-auto	row-auto
+row-auto row-span-[url(x)]	row-span-[url(x)]
+row-span-[url(x)] row-auto	row-auto
+row-auto row-[url(x)]	row-[url(x)]
+row-[url(x)] row-auto	row-auto
+row-start-2 row-start-2	row-start-2
+row-start-2 row-start-(--token)	row-start-(--token)
+row-start-(--token) row-start-2	row-start-2
+row-start-2 row-start-[url(x)]	row-start-[url(x)]
+row-start-[url(x)] row-start-2	row-start-2
+row-end-2 row-end-2	row-end-2
+row-end-2 row-end-(--token)	row-end-(--token)
+row-end-(--token) row-end-2	row-end-2
+row-end-2 row-end-[url(x)]	row-end-[url(x)]
+row-end-[url(x)] row-end-2	row-end-2
+grid-flow-row grid-flow-row	grid-flow-row
+grid-flow-row grid-flow-dense	grid-flow-dense
+grid-flow-dense grid-flow-row	grid-flow-row
+grid-flow-row grid-flow-col-dense	grid-flow-col-dense
+grid-flow-col-dense grid-flow-row	grid-flow-row
+auto-cols-auto auto-cols-auto	auto-cols-auto
+auto-cols-auto auto-cols-[17px]	auto-cols-[17px]
+auto-cols-[17px] auto-cols-auto	auto-cols-auto
+auto-cols-auto auto-cols-3	auto-cols-3
+auto-cols-3 auto-cols-auto	auto-cols-auto
+auto-rows-auto auto-rows-auto	auto-rows-auto
+auto-rows-auto auto-rows-[17px]	auto-rows-[17px]
+auto-rows-[17px] auto-rows-auto	auto-rows-auto
+auto-rows-auto auto-rows-3	auto-rows-3
+auto-rows-3 auto-rows-auto	auto-rows-auto
+gap-(--token) gap-(--token)	gap-(--token)
+gap-(--token) gap-[url(x)]	gap-[url(x)]
+gap-[url(x)] gap-(--token)	gap-(--token)
+gap-(--token) gap-3	gap-3
+gap-3 gap-(--token)	gap-(--token)
+gap-(--token) gap-x-(--token)	gap-(--token) gap-x-(--token)
+gap-x-(--token) gap-(--token)	gap-(--token)
+gap-(--token) gap-y-(--token)	gap-(--token) gap-y-(--token)
+gap-y-(--token) gap-(--token)	gap-(--token)
+gap-x-(--token) gap-x-(--token)	gap-x-(--token)
+gap-x-(--token) gap-x-[url(x)]	gap-x-[url(x)]
+gap-x-[url(x)] gap-x-(--token)	gap-x-(--token)
+gap-x-(--token) gap-x-3	gap-x-3
+gap-x-3 gap-x-(--token)	gap-x-(--token)
+gap-y-(--token) gap-y-(--token)	gap-y-(--token)
+gap-y-(--token) gap-y-[url(x)]	gap-y-[url(x)]
+gap-y-[url(x)] gap-y-(--token)	gap-y-(--token)
+gap-y-(--token) gap-y-3	gap-y-3
+gap-y-3 gap-y-(--token)	gap-y-(--token)
+justify-start justify-start	justify-start
+justify-start justify-evenly	justify-evenly
+justify-evenly justify-start	justify-start
+justify-start justify-normal	justify-normal
+justify-normal justify-start	justify-start
+justify-items-start justify-items-start	justify-items-start
+justify-items-start justify-items-stretch	justify-items-stretch
+justify-items-stretch justify-items-start	justify-items-start
+justify-items-start justify-items-normal	justify-items-normal
+justify-items-normal justify-items-start	justify-items-start
+justify-self-auto justify-self-auto	justify-self-auto
+justify-self-auto justify-self-center	justify-self-center
+justify-self-center justify-self-auto	justify-self-auto
+justify-self-auto justify-self-end-safe	justify-self-end-safe
+justify-self-end-safe justify-self-auto	justify-self-auto
+content-normal content-normal	content-normal
+content-normal content-around	content-around
+content-around content-normal	content-normal
+content-normal content-end-safe	content-end-safe
+content-end-safe content-normal	content-normal
+items-start items-start	items-start
+items-start items-center-safe	items-center-safe
+items-center-safe items-start	items-start
+items-start items-baseline-last	items-baseline-last
+items-baseline-last items-start	items-start
+self-auto self-auto	self-auto
+self-auto self-stretch	self-stretch
+self-stretch self-auto	self-auto
+self-auto self-baseline-last	self-baseline-last
+self-baseline-last self-auto	self-auto
+place-content-start place-content-start	place-content-start
+place-content-start place-content-evenly	place-content-evenly
+place-content-evenly place-content-start	place-content-start
+place-content-start place-content-end-safe	place-content-end-safe
+place-content-end-safe place-content-start	place-content-start
+place-items-start place-items-start	place-items-start
+place-items-start place-items-stretch	place-items-stretch
+place-items-stretch place-items-start	place-items-start
+place-items-start place-items-baseline	place-items-baseline
+place-items-baseline place-items-start	place-items-start
+place-self-auto place-self-auto	place-self-auto
+place-self-auto place-self-center	place-self-center
+place-self-center place-self-auto	place-self-auto
+place-self-auto place-self-end-safe	place-self-end-safe
+place-self-end-safe place-self-auto	place-self-auto
+p-(--token) p-(--token)	p-(--token)
+p-(--token) p-[url(x)]	p-[url(x)]
+p-[url(x)] p-(--token)	p-(--token)
+p-(--token) p-3	p-3
+p-3 p-(--token)	p-(--token)
+p-(--token) px-(--token)	p-(--token) px-(--token)
+px-(--token) p-(--token)	p-(--token)
+p-(--token) py-(--token)	p-(--token) py-(--token)
+py-(--token) p-(--token)	p-(--token)
+p-(--token) ps-(--token)	p-(--token) ps-(--token)
+ps-(--token) p-(--token)	p-(--token)
+p-(--token) pe-(--token)	p-(--token) pe-(--token)
+pe-(--token) p-(--token)	p-(--token)
+p-(--token) pbs-(--token)	p-(--token) pbs-(--token)
+pbs-(--token) p-(--token)	p-(--token)
+p-(--token) pbe-(--token)	p-(--token) pbe-(--token)
+pbe-(--token) p-(--token)	p-(--token)
+p-(--token) pt-(--token)	p-(--token) pt-(--token)
+pt-(--token) p-(--token)	p-(--token)
+p-(--token) pr-(--token)	p-(--token) pr-(--token)
+pr-(--token) p-(--token)	p-(--token)
+p-(--token) pb-(--token)	p-(--token) pb-(--token)
+pb-(--token) p-(--token)	p-(--token)
+p-(--token) pl-(--token)	p-(--token) pl-(--token)
+pl-(--token) p-(--token)	p-(--token)
+px-(--token) px-(--token)	px-(--token)
+px-(--token) px-[url(x)]	px-[url(x)]
+px-[url(x)] px-(--token)	px-(--token)
+px-(--token) px-3	px-3
+px-3 px-(--token)	px-(--token)
+px-(--token) ps-(--token)	px-(--token) ps-(--token)
+ps-(--token) px-(--token)	px-(--token)
+px-(--token) pe-(--token)	px-(--token) pe-(--token)
+pe-(--token) px-(--token)	px-(--token)
+px-(--token) pr-(--token)	px-(--token) pr-(--token)
+pr-(--token) px-(--token)	px-(--token)
+px-(--token) pl-(--token)	px-(--token) pl-(--token)
+pl-(--token) px-(--token)	px-(--token)
+py-(--token) py-(--token)	py-(--token)
+py-(--token) py-[url(x)]	py-[url(x)]
+py-[url(x)] py-(--token)	py-(--token)
+py-(--token) py-3	py-3
+py-3 py-(--token)	py-(--token)
+py-(--token) pbs-(--token)	py-(--token) pbs-(--token)
+pbs-(--token) py-(--token)	py-(--token)
+py-(--token) pbe-(--token)	py-(--token) pbe-(--token)
+pbe-(--token) py-(--token)	py-(--token)
+py-(--token) pt-(--token)	py-(--token) pt-(--token)
+pt-(--token) py-(--token)	py-(--token)
+py-(--token) pb-(--token)	py-(--token) pb-(--token)
+pb-(--token) py-(--token)	py-(--token)
+ps-(--token) ps-(--token)	ps-(--token)
+ps-(--token) ps-[url(x)]	ps-[url(x)]
+ps-[url(x)] ps-(--token)	ps-(--token)
+ps-(--token) ps-3	ps-3
+ps-3 ps-(--token)	ps-(--token)
+pe-(--token) pe-(--token)	pe-(--token)
+pe-(--token) pe-[url(x)]	pe-[url(x)]
+pe-[url(x)] pe-(--token)	pe-(--token)
+pe-(--token) pe-3	pe-3
+pe-3 pe-(--token)	pe-(--token)
+pbs-(--token) pbs-(--token)	pbs-(--token)
+pbs-(--token) pbs-[url(x)]	pbs-[url(x)]
+pbs-[url(x)] pbs-(--token)	pbs-(--token)
+pbs-(--token) pbs-3	pbs-3
+pbs-3 pbs-(--token)	pbs-(--token)
+pbe-(--token) pbe-(--token)	pbe-(--token)
+pbe-(--token) pbe-[url(x)]	pbe-[url(x)]
+pbe-[url(x)] pbe-(--token)	pbe-(--token)
+pbe-(--token) pbe-3	pbe-3
+pbe-3 pbe-(--token)	pbe-(--token)
+pt-(--token) pt-(--token)	pt-(--token)
+pt-(--token) pt-[url(x)]	pt-[url(x)]
+pt-[url(x)] pt-(--token)	pt-(--token)
+pt-(--token) pt-3	pt-3
+pt-3 pt-(--token)	pt-(--token)
+pr-(--token) pr-(--token)	pr-(--token)
+pr-(--token) pr-[url(x)]	pr-[url(x)]
+pr-[url(x)] pr-(--token)	pr-(--token)
+pr-(--token) pr-3	pr-3
+pr-3 pr-(--token)	pr-(--token)
+pb-(--token) pb-(--token)	pb-(--token)
+pb-(--token) pb-[url(x)]	pb-[url(x)]
+pb-[url(x)] pb-(--token)	pb-(--token)
+pb-(--token) pb-3	pb-3
+pb-3 pb-(--token)	pb-(--token)
+pl-(--token) pl-(--token)	pl-(--token)
+pl-(--token) pl-[url(x)]	pl-[url(x)]
+pl-[url(x)] pl-(--token)	pl-(--token)
+pl-(--token) pl-3	pl-3
+pl-3 pl-(--token)	pl-(--token)
+m-auto m-auto	m-auto
+m-auto m-[url(x)]	m-[url(x)]
+m-[url(x)] m-auto	m-auto
+m-auto m-3	m-3
+m-3 m-auto	m-auto
+m-auto mx-auto	m-auto mx-auto
+mx-auto m-auto	m-auto
+m-auto my-auto	m-auto my-auto
+my-auto m-auto	m-auto
+m-auto ms-auto	m-auto ms-auto
+ms-auto m-auto	m-auto
+m-auto me-auto	m-auto me-auto
+me-auto m-auto	m-auto
+m-auto mbs-auto	m-auto mbs-auto
+mbs-auto m-auto	m-auto
+m-auto mbe-auto	m-auto mbe-auto
+mbe-auto m-auto	m-auto
+m-auto mt-auto	m-auto mt-auto
+mt-auto m-auto	m-auto
+m-auto mr-auto	m-auto mr-auto
+mr-auto m-auto	m-auto
+m-auto mb-auto	m-auto mb-auto
+mb-auto m-auto	m-auto
+m-auto ml-auto	m-auto ml-auto
+ml-auto m-auto	m-auto
+mx-auto mx-auto	mx-auto
+mx-auto mx-[url(x)]	mx-[url(x)]
+mx-[url(x)] mx-auto	mx-auto
+mx-auto mx-3	mx-3
+mx-3 mx-auto	mx-auto
+mx-auto ms-auto	mx-auto ms-auto
+ms-auto mx-auto	mx-auto
+mx-auto me-auto	mx-auto me-auto
+me-auto mx-auto	mx-auto
+mx-auto mr-auto	mx-auto mr-auto
+mr-auto mx-auto	mx-auto
+mx-auto ml-auto	mx-auto ml-auto
+ml-auto mx-auto	mx-auto
+my-auto my-auto	my-auto
+my-auto my-[url(x)]	my-[url(x)]
+my-[url(x)] my-auto	my-auto
+my-auto my-3	my-3
+my-3 my-auto	my-auto
+my-auto mbs-auto	my-auto mbs-auto
+mbs-auto my-auto	my-auto
+my-auto mbe-auto	my-auto mbe-auto
+mbe-auto my-auto	my-auto
+my-auto mt-auto	my-auto mt-auto
+mt-auto my-auto	my-auto
+my-auto mb-auto	my-auto mb-auto
+mb-auto my-auto	my-auto
+ms-auto ms-auto	ms-auto
+ms-auto ms-[url(x)]	ms-[url(x)]
+ms-[url(x)] ms-auto	ms-auto
+ms-auto ms-3	ms-3
+ms-3 ms-auto	ms-auto
+me-auto me-auto	me-auto
+me-auto me-[url(x)]	me-[url(x)]
+me-[url(x)] me-auto	me-auto
+me-auto me-3	me-3
+me-3 me-auto	me-auto
+mbs-auto mbs-auto	mbs-auto
+mbs-auto mbs-[url(x)]	mbs-[url(x)]
+mbs-[url(x)] mbs-auto	mbs-auto
+mbs-auto mbs-3	mbs-3
+mbs-3 mbs-auto	mbs-auto
+mbe-auto mbe-auto	mbe-auto
+mbe-auto mbe-[url(x)]	mbe-[url(x)]
+mbe-[url(x)] mbe-auto	mbe-auto
+mbe-auto mbe-3	mbe-3
+mbe-3 mbe-auto	mbe-auto
+mt-auto mt-auto	mt-auto
+mt-auto mt-[url(x)]	mt-[url(x)]
+mt-[url(x)] mt-auto	mt-auto
+mt-auto mt-3	mt-3
+mt-3 mt-auto	mt-auto
+mr-auto mr-auto	mr-auto
+mr-auto mr-[url(x)]	mr-[url(x)]
+mr-[url(x)] mr-auto	mr-auto
+mr-auto mr-3	mr-3
+mr-3 mr-auto	mr-auto
+mb-auto mb-auto	mb-auto
+mb-auto mb-[url(x)]	mb-[url(x)]
+mb-[url(x)] mb-auto	mb-auto
+mb-auto mb-3	mb-3
+mb-3 mb-auto	mb-auto
+ml-auto ml-auto	ml-auto
+ml-auto ml-[url(x)]	ml-[url(x)]
+ml-[url(x)] ml-auto	ml-auto
+ml-auto ml-3	ml-3
+ml-3 ml-auto	ml-auto
+space-x-(--token) space-x-(--token)	space-x-(--token)
+space-x-(--token) space-x-[url(x)]	space-x-[url(x)]
+space-x-[url(x)] space-x-(--token)	space-x-(--token)
+space-x-(--token) space-x-3	space-x-3
+space-x-3 space-x-(--token)	space-x-(--token)
+space-x-reverse space-x-reverse	space-x-reverse
+space-y-(--token) space-y-(--token)	space-y-(--token)
+space-y-(--token) space-y-[url(x)]	space-y-[url(x)]
+space-y-[url(x)] space-y-(--token)	space-y-(--token)
+space-y-(--token) space-y-3	space-y-3
+space-y-3 space-y-(--token)	space-y-(--token)
+space-y-reverse space-y-reverse	space-y-reverse
+size-2/3 size-2/3	size-2/3
+size-2/3 size-min	size-min
+size-min size-2/3	size-2/3
+size-2/3 size-3	size-3
+size-3 size-2/3	size-2/3
+size-2/3 w-sm	size-2/3 w-sm
+w-sm size-2/3	size-2/3
+size-2/3 h-screen	size-2/3 h-screen
+h-screen size-2/3	size-2/3
+inline-auto inline-auto	inline-auto
+inline-auto inline-fit	inline-fit
+inline-fit inline-auto	inline-auto
+inline-auto inline-2xl	inline-2xl
+inline-2xl inline-auto	inline-auto
+min-inline-auto min-inline-auto	min-inline-auto
+min-inline-auto min-inline-fit	min-inline-fit
+min-inline-fit min-inline-auto	min-inline-auto
+min-inline-auto min-inline-2xl	min-inline-2xl
+min-inline-2xl min-inline-auto	min-inline-auto
+max-inline-none max-inline-none	max-inline-none
+max-inline-none max-inline-fit	max-inline-fit
+max-inline-fit max-inline-none	max-inline-none
+max-inline-none max-inline-2xl	max-inline-2xl
+max-inline-2xl max-inline-none	max-inline-none
+block-auto block-auto	block-auto
+block-auto block-max	block-max
+block-max block-auto	block-auto
+block-auto block-3	block-3
+block-3 block-auto	block-auto
+min-block-auto min-block-auto	min-block-auto
+min-block-auto min-block-max	min-block-max
+min-block-max min-block-auto	min-block-auto
+min-block-auto min-block-3	min-block-3
+min-block-3 min-block-auto	min-block-auto
+max-block-none max-block-none	max-block-none
+max-block-none max-block-max	max-block-max
+max-block-max max-block-none	max-block-none
+max-block-none max-block-3	max-block-3
+max-block-3 max-block-none	max-block-none
+w-sm w-sm	w-sm
+w-sm w-svh	w-svh
+w-svh w-sm	w-sm
+w-sm w-3	w-3
+w-3 w-sm	w-sm
+min-w-sm min-w-sm	min-w-sm
+min-w-sm min-w-svw	min-w-svw
+min-w-svw min-w-sm	min-w-sm
+min-w-sm min-w-3	min-w-3
+min-w-3 min-w-sm	min-w-sm
+max-w-sm max-w-sm	max-w-sm
+max-w-sm max-w-lvh	max-w-lvh
+max-w-lvh max-w-sm	max-w-sm
+max-w-sm max-w-3	max-w-3
+max-w-3 max-w-sm	max-w-sm
+h-screen h-screen	h-screen
+h-screen h-svh	h-svh
+h-svh h-screen	h-screen
+h-screen h-3	h-3
+h-3 h-screen	h-screen
+min-h-screen min-h-screen	min-h-screen
+min-h-screen min-h-svh	min-h-svh
+min-h-svh min-h-screen	min-h-screen
+min-h-screen min-h-3	min-h-3
+min-h-3 min-h-screen	min-h-screen
+max-h-screen max-h-screen	max-h-screen
+max-h-screen max-h-min	max-h-min
+max-h-min max-h-screen	max-h-screen
+max-h-screen max-h-none	max-h-none
+max-h-none max-h-screen	max-h-screen
+text-base text-base	text-base
+text-base text-2xl	text-2xl
+text-2xl text-base	text-base
+text-base text-[17px]	text-[17px]
+text-[17px] text-base	text-base
+text-base leading-none	text-base leading-none
+leading-none text-base	text-base
+antialiased antialiased	antialiased
+antialiased subpixel-antialiased	subpixel-antialiased
+subpixel-antialiased antialiased	antialiased
+italic italic	italic
+italic not-italic	not-italic
+not-italic italic	italic
+font-thin font-thin	font-thin
+font-thin font-semibold	font-semibold
+font-semibold font-thin	font-thin
+font-thin font-[450]	font-[450]
+font-[450] font-thin	font-thin
+font-stretch-ultra-condensed font-stretch-ultra-condensed	font-stretch-ultra-condensed
+font-stretch-ultra-condensed font-stretch-expanded	font-stretch-expanded
+font-stretch-expanded font-stretch-ultra-condensed	font-stretch-ultra-condensed
+font-stretch-ultra-condensed font-stretch-[url(x)]	font-stretch-[url(x)]
+font-stretch-[url(x)] font-stretch-ultra-condensed	font-stretch-ultra-condensed
+font-[17px] font-[17px]	font-[17px]
+font-[17px] font-2	font-2
+font-2 font-[17px]	font-[17px]
+font-[17px] font-2/3	font-2/3
+font-2/3 font-[17px]	font-[17px]
+font-features-[17px] font-features-[17px]	font-features-[17px]
+font-features-[17px] font-features-[450]	font-features-[450]
+font-features-[450] font-features-[17px]	font-features-[17px]
+font-features-[17px] font-features-[url(x)]	font-features-[url(x)]
+font-features-[url(x)] font-features-[17px]	font-features-[17px]
+normal-nums normal-nums	normal-nums
+normal-nums ordinal	ordinal
+ordinal normal-nums	normal-nums
+normal-nums slashed-zero	slashed-zero
+slashed-zero normal-nums	normal-nums
+normal-nums lining-nums	lining-nums
+lining-nums normal-nums	normal-nums
+normal-nums proportional-nums	proportional-nums
+proportional-nums normal-nums	normal-nums
+normal-nums diagonal-fractions	diagonal-fractions
+diagonal-fractions normal-nums	normal-nums
+ordinal ordinal	ordinal
+slashed-zero slashed-zero	slashed-zero
+lining-nums lining-nums	lining-nums
+lining-nums oldstyle-nums	oldstyle-nums
+oldstyle-nums lining-nums	lining-nums
+proportional-nums proportional-nums	proportional-nums
+proportional-nums tabular-nums	tabular-nums
+tabular-nums proportional-nums	proportional-nums
+diagonal-fractions diagonal-fractions	diagonal-fractions
+diagonal-fractions stacked-fractions	stacked-fractions
+stacked-fractions diagonal-fractions	diagonal-fractions
+tracking-tighter tracking-tighter	tracking-tighter
+tracking-tighter tracking-widest	tracking-widest
+tracking-widest tracking-tighter	tracking-tighter
+tracking-tighter tracking-[url(x)]	tracking-[url(x)]
+tracking-[url(x)] tracking-tighter	tracking-tighter
+line-clamp-2 line-clamp-2	line-clamp-2
+line-clamp-2 line-clamp-none	line-clamp-none
+line-clamp-none line-clamp-2	line-clamp-2
+line-clamp-2 line-clamp-[450]	line-clamp-[450]
+line-clamp-[450] line-clamp-2	line-clamp-2
+line-clamp-2 block	line-clamp-2 block
+block line-clamp-2	line-clamp-2
+line-clamp-2 overflow-auto	line-clamp-2 overflow-auto
+overflow-auto line-clamp-2	line-clamp-2
+leading-none leading-none	leading-none
+leading-none leading-(--token)	leading-(--token)
+leading-(--token) leading-none	leading-none
+leading-none leading-3	leading-3
+leading-3 leading-none	leading-none
+list-image-none list-image-none	list-image-none
+list-image-none list-image-[17px]	list-image-[17px]
+list-image-[17px] list-image-none	list-image-none
+list-image-none list-image-[url(x)]	list-image-[url(x)]
+list-image-[url(x)] list-image-none	list-image-none
+list-inside list-inside	list-inside
+list-inside list-outside	list-outside
+list-outside list-inside	list-inside
+list-disc list-disc	list-disc
+list-disc list-(--token)	list-(--token)
+list-(--token) list-disc	list-disc
+list-disc list-[url(x)]	list-[url(x)]
+list-[url(x)] list-disc	list-disc
+text-left text-left	text-left
+text-left text-justify	text-justify
+text-justify text-left	text-left
+text-left text-end	text-end
+text-end text-left	text-left
+placeholder-2 placeholder-2	placeholder-2
+placeholder-2 placeholder-(--token)	placeholder-(--token)
+placeholder-(--token) placeholder-2	placeholder-2
+placeholder-2 placeholder-[url(x)]	placeholder-[url(x)]
+placeholder-[url(x)] placeholder-2	placeholder-2
+text-2 text-2	text-2
+text-2 text-(--token)	text-(--token)
+text-(--token) text-2	text-2
+text-2 text-[url(x)]	text-[url(x)]
+text-[url(x)] text-2	text-2
+underline underline	underline
+underline line-through	line-through
+line-through underline	underline
+underline no-underline	no-underline
+no-underline underline	underline
+decoration-solid decoration-solid	decoration-solid
+decoration-solid decoration-dotted	decoration-dotted
+decoration-dotted decoration-solid	decoration-solid
+decoration-solid decoration-wavy	decoration-wavy
+decoration-wavy decoration-solid	decoration-solid
+decoration-2 decoration-2	decoration-2
+decoration-2 decoration-auto	decoration-auto
+decoration-auto decoration-2	decoration-2
+decoration-2 decoration-[17px]	decoration-[17px]
+decoration-[17px] decoration-2	decoration-2
+decoration-2 decoration-(--token)	decoration-(--token)
+decoration-(--token) decoration-2	decoration-2
+decoration-2 decoration-[url(x)]	decoration-2 decoration-[url(x)]
+decoration-[url(x)] decoration-2	decoration-[url(x)] decoration-2
+underline-offset-2 underline-offset-2	underline-offset-2
+underline-offset-2 underline-offset-(--token)	underline-offset-(--token)
+underline-offset-(--token) underline-offset-2	underline-offset-2
+underline-offset-2 underline-offset-[url(x)]	underline-offset-[url(x)]
+underline-offset-[url(x)] underline-offset-2	underline-offset-2
+uppercase uppercase	uppercase
+uppercase capitalize	capitalize
+capitalize uppercase	uppercase
+uppercase normal-case	normal-case
+normal-case uppercase	uppercase
+truncate truncate	truncate
+truncate text-ellipsis	text-ellipsis
+text-ellipsis truncate	truncate
+truncate text-clip	text-clip
+text-clip truncate	truncate
+text-wrap text-wrap	text-wrap
+text-wrap text-balance	text-balance
+text-balance text-wrap	text-wrap
+text-wrap text-pretty	text-pretty
+text-pretty text-wrap	text-wrap
+indent-(--token) indent-(--token)	indent-(--token)
+indent-(--token) indent-[url(x)]	indent-[url(x)]
+indent-[url(x)] indent-(--token)	indent-(--token)
+indent-(--token) indent-3	indent-3
+indent-3 indent-(--token)	indent-(--token)
+tab-2 tab-2	tab-2
+tab-2 tab-[17px]	tab-[17px]
+tab-[17px] tab-2	tab-2
+tab-2 tab-[url(x)]	tab-[url(x)]
+tab-[url(x)] tab-2	tab-2
+align-baseline align-baseline	align-baseline
+align-baseline align-sub	align-sub
+align-sub align-baseline	align-baseline
+align-baseline align-[url(x)]	align-[url(x)]
+align-[url(x)] align-baseline	align-baseline
+whitespace-normal whitespace-normal	whitespace-normal
+whitespace-normal whitespace-pre-line	whitespace-pre-line
+whitespace-pre-line whitespace-normal	whitespace-normal
+whitespace-normal whitespace-break-spaces	whitespace-break-spaces
+whitespace-break-spaces whitespace-normal	whitespace-normal
+break-normal break-normal	break-normal
+break-normal break-all	break-all
+break-all break-normal	break-normal
+break-normal break-keep	break-keep
+break-keep break-normal	break-normal
+wrap-break-word wrap-break-word	wrap-break-word
+wrap-break-word wrap-anywhere	wrap-anywhere
+wrap-anywhere wrap-break-word	wrap-break-word
+wrap-break-word wrap-normal	wrap-normal
+wrap-normal wrap-break-word	wrap-break-word
+hyphens-none hyphens-none	hyphens-none
+hyphens-none hyphens-manual	hyphens-manual
+hyphens-manual hyphens-none	hyphens-none
+hyphens-none hyphens-auto	hyphens-auto
+hyphens-auto hyphens-none	hyphens-none
+content-none content-none	content-none
+content-none content-[17px]	content-[17px]
+content-[17px] content-none	content-none
+content-none content-[url(x)]	content-[url(x)]
+content-[url(x)] content-none	content-none
+bg-fixed bg-fixed	bg-fixed
+bg-fixed bg-local	bg-local
+bg-local bg-fixed	bg-fixed
+bg-fixed bg-scroll	bg-scroll
+bg-scroll bg-fixed	bg-fixed
+bg-clip-border bg-clip-border	bg-clip-border
+bg-clip-border bg-clip-content	bg-clip-content
+bg-clip-content bg-clip-border	bg-clip-border
+bg-clip-border bg-clip-text	bg-clip-text
+bg-clip-text bg-clip-border	bg-clip-border
+bg-origin-border bg-origin-border	bg-origin-border
+bg-origin-border bg-origin-padding	bg-origin-padding
+bg-origin-padding bg-origin-border	bg-origin-border
+bg-origin-border bg-origin-content	bg-origin-content
+bg-origin-content bg-origin-border	bg-origin-border
+bg-center bg-center	bg-center
+bg-center bg-right-top	bg-right-top
+bg-right-top bg-center	bg-center
+bg-center bg-position-[url(x)]	bg-position-[url(x)]
+bg-position-[url(x)] bg-center	bg-center
+bg-no-repeat bg-no-repeat	bg-no-repeat
+bg-no-repeat bg-repeat-y	bg-repeat-y
+bg-repeat-y bg-no-repeat	bg-no-repeat
+bg-no-repeat bg-repeat-round	bg-repeat-round
+bg-repeat-round bg-no-repeat	bg-no-repeat
+bg-auto bg-auto	bg-auto
+bg-auto bg-size-(--token)	bg-size-(--token)
+bg-size-(--token) bg-auto	bg-auto
+bg-auto bg-size-[url(x)]	bg-size-[url(x)]
+bg-size-[url(x)] bg-auto	bg-auto
+bg-none bg-none	bg-none
+bg-none bg-radial-[450]	bg-radial-[450]
+bg-radial-[450] bg-none	bg-none
+bg-none bg-conic	bg-conic
+bg-conic bg-none	bg-none
+bg-2 bg-2	bg-2
+bg-2 bg-(--token)	bg-(--token)
+bg-(--token) bg-2	bg-2
+bg-2 bg-[url(x)]	bg-2 bg-[url(x)]
+bg-[url(x)] bg-2	bg-[url(x)] bg-2
+from-75% from-75%	from-75%
+from-75% from-[17px]	from-[17px]
+from-[17px] from-75%	from-75%
+via-75% via-75%	via-75%
+via-75% via-[17px]	via-[17px]
+via-[17px] via-75%	via-75%
+to-75% to-75%	to-75%
+to-75% to-[17px]	to-[17px]
+to-[17px] to-75%	to-75%
+from-2 from-2	from-2
+from-2 from-(--token)	from-(--token)
+from-(--token) from-2	from-2
+from-2 from-[url(x)]	from-[url(x)]
+from-[url(x)] from-2	from-2
+via-2 via-2	via-2
+via-2 via-(--token)	via-(--token)
+via-(--token) via-2	via-2
+via-2 via-[url(x)]	via-[url(x)]
+via-[url(x)] via-2	via-2
+to-2 to-2	to-2
+to-2 to-(--token)	to-(--token)
+to-(--token) to-2	to-2
+to-2 to-[url(x)]	to-[url(x)]
+to-[url(x)] to-2	to-2
+rounded rounded	rounded
+rounded rounded-2xl	rounded-2xl
+rounded-2xl rounded	rounded
+rounded rounded-[url(x)]	rounded-[url(x)]
+rounded-[url(x)] rounded	rounded
+rounded rounded-s	rounded rounded-s
+rounded-s rounded	rounded
+rounded rounded-e	rounded rounded-e
+rounded-e rounded	rounded
+rounded rounded-t	rounded rounded-t
+rounded-t rounded	rounded
+rounded rounded-r	rounded rounded-r
+rounded-r rounded	rounded
+rounded rounded-b	rounded rounded-b
+rounded-b rounded	rounded
+rounded rounded-l	rounded rounded-l
+rounded-l rounded	rounded
+rounded rounded-ss	rounded rounded-ss
+rounded-ss rounded	rounded
+rounded rounded-se	rounded rounded-se
+rounded-se rounded	rounded
+rounded rounded-ee	rounded rounded-ee
+rounded-ee rounded	rounded
+rounded rounded-es	rounded rounded-es
+rounded-es rounded	rounded
+rounded rounded-tl	rounded rounded-tl
+rounded-tl rounded	rounded
+rounded rounded-tr	rounded rounded-tr
+rounded-tr rounded	rounded
+rounded rounded-br	rounded rounded-br
+rounded-br rounded	rounded
+rounded rounded-bl	rounded rounded-bl
+rounded-bl rounded	rounded
+rounded-s rounded-s	rounded-s
+rounded-s rounded-s-2xl	rounded-s-2xl
+rounded-s-2xl rounded-s	rounded-s
+rounded-s rounded-s-[url(x)]	rounded-s-[url(x)]
+rounded-s-[url(x)] rounded-s	rounded-s
+rounded-s rounded-ss	rounded-s rounded-ss
+rounded-ss rounded-s	rounded-s
+rounded-s rounded-es	rounded-s rounded-es
+rounded-es rounded-s	rounded-s
+rounded-e rounded-e	rounded-e
+rounded-e rounded-e-2xl	rounded-e-2xl
+rounded-e-2xl rounded-e	rounded-e
+rounded-e rounded-e-[url(x)]	rounded-e-[url(x)]
+rounded-e-[url(x)] rounded-e	rounded-e
+rounded-e rounded-se	rounded-e rounded-se
+rounded-se rounded-e	rounded-e
+rounded-e rounded-ee	rounded-e rounded-ee
+rounded-ee rounded-e	rounded-e
+rounded-t rounded-t	rounded-t
+rounded-t rounded-t-2xl	rounded-t-2xl
+rounded-t-2xl rounded-t	rounded-t
+rounded-t rounded-t-[url(x)]	rounded-t-[url(x)]
+rounded-t-[url(x)] rounded-t	rounded-t
+rounded-t rounded-tl	rounded-t rounded-tl
+rounded-tl rounded-t	rounded-t
+rounded-t rounded-tr	rounded-t rounded-tr
+rounded-tr rounded-t	rounded-t
+rounded-r rounded-r	rounded-r
+rounded-r rounded-r-2xl	rounded-r-2xl
+rounded-r-2xl rounded-r	rounded-r
+rounded-r rounded-r-[url(x)]	rounded-r-[url(x)]
+rounded-r-[url(x)] rounded-r	rounded-r
+rounded-r rounded-tr	rounded-r rounded-tr
+rounded-tr rounded-r	rounded-r
+rounded-r rounded-br	rounded-r rounded-br
+rounded-br rounded-r	rounded-r
+rounded-b rounded-b	rounded-b
+rounded-b rounded-b-2xl	rounded-b-2xl
+rounded-b-2xl rounded-b	rounded-b
+rounded-b rounded-b-[url(x)]	rounded-b-[url(x)]
+rounded-b-[url(x)] rounded-b	rounded-b
+rounded-b rounded-br	rounded-b rounded-br
+rounded-br rounded-b	rounded-b
+rounded-b rounded-bl	rounded-b rounded-bl
+rounded-bl rounded-b	rounded-b
+rounded-l rounded-l	rounded-l
+rounded-l rounded-l-2xl	rounded-l-2xl
+rounded-l-2xl rounded-l	rounded-l
+rounded-l rounded-l-[url(x)]	rounded-l-[url(x)]
+rounded-l-[url(x)] rounded-l	rounded-l
+rounded-l rounded-tl	rounded-l rounded-tl
+rounded-tl rounded-l	rounded-l
+rounded-l rounded-bl	rounded-l rounded-bl
+rounded-bl rounded-l	rounded-l
+rounded-ss rounded-ss	rounded-ss
+rounded-ss rounded-ss-2xl	rounded-ss-2xl
+rounded-ss-2xl rounded-ss	rounded-ss
+rounded-ss rounded-ss-[url(x)]	rounded-ss-[url(x)]
+rounded-ss-[url(x)] rounded-ss	rounded-ss
+rounded-se rounded-se	rounded-se
+rounded-se rounded-se-2xl	rounded-se-2xl
+rounded-se-2xl rounded-se	rounded-se
+rounded-se rounded-se-[url(x)]	rounded-se-[url(x)]
+rounded-se-[url(x)] rounded-se	rounded-se
+rounded-ee rounded-ee	rounded-ee
+rounded-ee rounded-ee-2xl	rounded-ee-2xl
+rounded-ee-2xl rounded-ee	rounded-ee
+rounded-ee rounded-ee-[url(x)]	rounded-ee-[url(x)]
+rounded-ee-[url(x)] rounded-ee	rounded-ee
+rounded-es rounded-es	rounded-es
+rounded-es rounded-es-2xl	rounded-es-2xl
+rounded-es-2xl rounded-es	rounded-es
+rounded-es rounded-es-[url(x)]	rounded-es-[url(x)]
+rounded-es-[url(x)] rounded-es	rounded-es
+rounded-tl rounded-tl	rounded-tl
+rounded-tl rounded-tl-2xl	rounded-tl-2xl
+rounded-tl-2xl rounded-tl	rounded-tl
+rounded-tl rounded-tl-[url(x)]	rounded-tl-[url(x)]
+rounded-tl-[url(x)] rounded-tl	rounded-tl
+rounded-tr rounded-tr	rounded-tr
+rounded-tr rounded-tr-2xl	rounded-tr-2xl
+rounded-tr-2xl rounded-tr	rounded-tr
+rounded-tr rounded-tr-[url(x)]	rounded-tr-[url(x)]
+rounded-tr-[url(x)] rounded-tr	rounded-tr
+rounded-br rounded-br	rounded-br
+rounded-br rounded-br-2xl	rounded-br-2xl
+rounded-br-2xl rounded-br	rounded-br
+rounded-br rounded-br-[url(x)]	rounded-br-[url(x)]
+rounded-br-[url(x)] rounded-br	rounded-br
+rounded-bl rounded-bl	rounded-bl
+rounded-bl rounded-bl-2xl	rounded-bl-2xl
+rounded-bl-2xl rounded-bl	rounded-bl
+rounded-bl rounded-bl-[url(x)]	rounded-bl-[url(x)]
+rounded-bl-[url(x)] rounded-bl	rounded-bl
+border border	border
+border border-3	border-3
+border-3 border	border
+border border-[17px]	border-[17px]
+border-[17px] border	border
+border border-x	border border-x
+border-x border	border
+border border-y	border border-y
+border-y border	border
+border border-s	border border-s
+border-s border	border
+border border-e	border border-e
+border-e border	border
+border border-bs	border border-bs
+border-bs border	border
+border border-be	border border-be
+border-be border	border
+border border-t	border border-t
+border-t border	border
+border border-r	border border-r
+border-r border	border
+border border-b	border border-b
+border-b border	border
+border border-l	border border-l
+border-l border	border
+border-x border-x	border-x
+border-x border-x-3	border-x-3
+border-x-3 border-x	border-x
+border-x border-x-[17px]	border-x-[17px]
+border-x-[17px] border-x	border-x
+border-x border-s	border-x border-s
+border-s border-x	border-x
+border-x border-e	border-x border-e
+border-e border-x	border-x
+border-x border-r	border-x border-r
+border-r border-x	border-x
+border-x border-l	border-x border-l
+border-l border-x	border-x
+border-y border-y	border-y
+border-y border-y-3	border-y-3
+border-y-3 border-y	border-y
+border-y border-y-[17px]	border-y-[17px]
+border-y-[17px] border-y	border-y
+border-y border-bs	border-y border-bs
+border-bs border-y	border-y
+border-y border-be	border-y border-be
+border-be border-y	border-y
+border-y border-t	border-y border-t
+border-t border-y	border-y
+border-y border-b	border-y border-b
+border-b border-y	border-y
+border-s border-s	border-s
+border-s border-s-3	border-s-3
+border-s-3 border-s	border-s
+border-s border-s-[17px]	border-s-[17px]
+border-s-[17px] border-s	border-s
+border-e border-e	border-e
+border-e border-e-3	border-e-3
+border-e-3 border-e	border-e
+border-e border-e-[17px]	border-e-[17px]
+border-e-[17px] border-e	border-e
+border-bs border-bs	border-bs
+border-bs border-bs-3	border-bs-3
+border-bs-3 border-bs	border-bs
+border-bs border-bs-[17px]	border-bs-[17px]
+border-bs-[17px] border-bs	border-bs
+border-be border-be	border-be
+border-be border-be-3	border-be-3
+border-be-3 border-be	border-be
+border-be border-be-[17px]	border-be-[17px]
+border-be-[17px] border-be	border-be
+border-t border-t	border-t
+border-t border-t-3	border-t-3
+border-t-3 border-t	border-t
+border-t border-t-[17px]	border-t-[17px]
+border-t-[17px] border-t	border-t
+border-r border-r	border-r
+border-r border-r-3	border-r-3
+border-r-3 border-r	border-r
+border-r border-r-[17px]	border-r-[17px]
+border-r-[17px] border-r	border-r
+border-b border-b	border-b
+border-b border-b-3	border-b-3
+border-b-3 border-b	border-b
+border-b border-b-[17px]	border-b-[17px]
+border-b-[17px] border-b	border-b
+border-l border-l	border-l
+border-l border-l-3	border-l-3
+border-l-3 border-l	border-l
+border-l border-l-[17px]	border-l-[17px]
+border-l-[17px] border-l	border-l
+divide-x divide-x	divide-x
+divide-x divide-x-3	divide-x-3
+divide-x-3 divide-x	divide-x
+divide-x divide-x-[17px]	divide-x-[17px]
+divide-x-[17px] divide-x	divide-x
+divide-x-reverse divide-x-reverse	divide-x-reverse
+divide-y divide-y	divide-y
+divide-y divide-y-3	divide-y-3
+divide-y-3 divide-y	divide-y
+divide-y divide-y-[17px]	divide-y-[17px]
+divide-y-[17px] divide-y	divide-y
+divide-y-reverse divide-y-reverse	divide-y-reverse
+border-solid border-solid	border-solid
+border-solid border-double	border-double
+border-double border-solid	border-solid
+border-solid border-none	border-none
+border-none border-solid	border-solid
+divide-solid divide-solid	divide-solid
+divide-solid divide-double	divide-double
+divide-double divide-solid	divide-solid
+divide-solid divide-none	divide-none
+divide-none divide-solid	divide-solid
+border-2 border-2	border-2
+border-2 border-(--token)	border-2 border-(--token)
+border-(--token) border-2	border-(--token) border-2
+border-2 border-[url(x)]	border-2 border-[url(x)]
+border-[url(x)] border-2	border-[url(x)] border-2
+border-2 border-x-2	border-2 border-x-2
+border-x-2 border-2	border-2
+border-2 border-y-2	border-2 border-y-2
+border-y-2 border-2	border-2
+border-2 border-s-2	border-2 border-s-2
+border-s-2 border-2	border-2
+border-2 border-e-2	border-2 border-e-2
+border-e-2 border-2	border-2
+border-2 border-bs-2	border-2 border-bs-2
+border-bs-2 border-2	border-2
+border-2 border-be-2	border-2 border-be-2
+border-be-2 border-2	border-2
+border-2 border-t-2	border-2 border-t-2
+border-t-2 border-2	border-2
+border-2 border-r-2	border-2 border-r-2
+border-r-2 border-2	border-2
+border-2 border-b-2	border-2 border-b-2
+border-b-2 border-2	border-2
+border-2 border-l-2	border-2 border-l-2
+border-l-2 border-2	border-2
+border-x-2 border-x-2	border-x-2
+border-x-2 border-x-(--token)	border-x-2 border-x-(--token)
+border-x-(--token) border-x-2	border-x-(--token) border-x-2
+border-x-2 border-x-[url(x)]	border-x-2 border-x-[url(x)]
+border-x-[url(x)] border-x-2	border-x-[url(x)] border-x-2
+border-x-2 border-s-2	border-x-2 border-s-2
+border-s-2 border-x-2	border-x-2
+border-x-2 border-e-2	border-x-2 border-e-2
+border-e-2 border-x-2	border-x-2
+border-x-2 border-r-2	border-x-2 border-r-2
+border-r-2 border-x-2	border-x-2
+border-x-2 border-l-2	border-x-2 border-l-2
+border-l-2 border-x-2	border-x-2
+border-y-2 border-y-2	border-y-2
+border-y-2 border-y-(--token)	border-y-2 border-y-(--token)
+border-y-(--token) border-y-2	border-y-(--token) border-y-2
+border-y-2 border-y-[url(x)]	border-y-2 border-y-[url(x)]
+border-y-[url(x)] border-y-2	border-y-[url(x)] border-y-2
+border-y-2 border-bs-2	border-y-2 border-bs-2
+border-bs-2 border-y-2	border-y-2
+border-y-2 border-be-2	border-y-2 border-be-2
+border-be-2 border-y-2	border-y-2
+border-y-2 border-t-2	border-y-2 border-t-2
+border-t-2 border-y-2	border-y-2
+border-y-2 border-b-2	border-y-2 border-b-2
+border-b-2 border-y-2	border-y-2
+border-s-2 border-s-2	border-s-2
+border-s-2 border-s-(--token)	border-s-2 border-s-(--token)
+border-s-(--token) border-s-2	border-s-(--token) border-s-2
+border-s-2 border-s-[url(x)]	border-s-2 border-s-[url(x)]
+border-s-[url(x)] border-s-2	border-s-[url(x)] border-s-2
+border-e-2 border-e-2	border-e-2
+border-e-2 border-e-(--token)	border-e-2 border-e-(--token)
+border-e-(--token) border-e-2	border-e-(--token) border-e-2
+border-e-2 border-e-[url(x)]	border-e-2 border-e-[url(x)]
+border-e-[url(x)] border-e-2	border-e-[url(x)] border-e-2
+border-bs-2 border-bs-2	border-bs-2
+border-bs-2 border-bs-(--token)	border-bs-2 border-bs-(--token)
+border-bs-(--token) border-bs-2	border-bs-(--token) border-bs-2
+border-bs-2 border-bs-[url(x)]	border-bs-2 border-bs-[url(x)]
+border-bs-[url(x)] border-bs-2	border-bs-[url(x)] border-bs-2
+border-be-2 border-be-2	border-be-2
+border-be-2 border-be-(--token)	border-be-2 border-be-(--token)
+border-be-(--token) border-be-2	border-be-(--token) border-be-2
+border-be-2 border-be-[url(x)]	border-be-2 border-be-[url(x)]
+border-be-[url(x)] border-be-2	border-be-[url(x)] border-be-2
+border-t-2 border-t-2	border-t-2
+border-t-2 border-t-(--token)	border-t-2 border-t-(--token)
+border-t-(--token) border-t-2	border-t-(--token) border-t-2
+border-t-2 border-t-[url(x)]	border-t-2 border-t-[url(x)]
+border-t-[url(x)] border-t-2	border-t-[url(x)] border-t-2
+border-r-2 border-r-2	border-r-2
+border-r-2 border-r-(--token)	border-r-2 border-r-(--token)
+border-r-(--token) border-r-2	border-r-(--token) border-r-2
+border-r-2 border-r-[url(x)]	border-r-2 border-r-[url(x)]
+border-r-[url(x)] border-r-2	border-r-[url(x)] border-r-2
+border-b-2 border-b-2	border-b-2
+border-b-2 border-b-(--token)	border-b-2 border-b-(--token)
+border-b-(--token) border-b-2	border-b-(--token) border-b-2
+border-b-2 border-b-[url(x)]	border-b-2 border-b-[url(x)]
+border-b-[url(x)] border-b-2	border-b-[url(x)] border-b-2
+border-l-2 border-l-2	border-l-2
+border-l-2 border-l-(--token)	border-l-2 border-l-(--token)
+border-l-(--token) border-l-2	border-l-(--token) border-l-2
+border-l-2 border-l-[url(x)]	border-l-2 border-l-[url(x)]
+border-l-[url(x)] border-l-2	border-l-[url(x)] border-l-2
+divide-2 divide-2	divide-2
+divide-2 divide-(--token)	divide-(--token)
+divide-(--token) divide-2	divide-2
+divide-2 divide-[url(x)]	divide-[url(x)]
+divide-[url(x)] divide-2	divide-2
+outline-solid outline-solid	outline-solid
+outline-solid outline-double	outline-double
+outline-double outline-solid	outline-solid
+outline-solid outline-hidden	outline-hidden
+outline-hidden outline-solid	outline-solid
+outline-offset-2 outline-offset-2	outline-offset-2
+outline-offset-2 outline-offset-[17px]	outline-offset-[17px]
+outline-offset-[17px] outline-offset-2	outline-offset-2
+outline-offset-2 outline-offset-[url(x)]	outline-offset-[url(x)]
+outline-offset-[url(x)] outline-offset-2	outline-offset-2
+outline outline	outline
+outline outline-3	outline-3
+outline-3 outline	outline
+outline outline-[17px]	outline-[17px]
+outline-[17px] outline	outline
+outline-2 outline-2	outline-2
+outline-2 outline-(--token)	outline-2 outline-(--token)
+outline-(--token) outline-2	outline-(--token) outline-2
+outline-2 outline-[url(x)]	outline-2 outline-[url(x)]
+outline-[url(x)] outline-2	outline-[url(x)] outline-2
+shadow shadow	shadow
+shadow shadow-sm	shadow-sm
+shadow-sm shadow	shadow
+shadow shadow-(--token)	shadow-(--token)
+shadow-(--token) shadow	shadow
+shadow-2 shadow-2	shadow-2
+shadow-2 shadow-(--token)	shadow-2 shadow-(--token)
+shadow-(--token) shadow-2	shadow-(--token) shadow-2
+shadow-2 shadow-[url(x)]	shadow-[url(x)]
+shadow-[url(x)] shadow-2	shadow-2
+inset-shadow-none inset-shadow-none	inset-shadow-none
+inset-shadow-none inset-shadow-2xl	inset-shadow-2xl
+inset-shadow-2xl inset-shadow-none	inset-shadow-none
+inset-shadow-none inset-shadow-(--token)	inset-shadow-(--token)
+inset-shadow-(--token) inset-shadow-none	inset-shadow-none
+inset-shadow-2 inset-shadow-2	inset-shadow-2
+inset-shadow-2 inset-shadow-(--token)	inset-shadow-2 inset-shadow-(--token)
+inset-shadow-(--token) inset-shadow-2	inset-shadow-(--token) inset-shadow-2
+inset-shadow-2 inset-shadow-[url(x)]	inset-shadow-[url(x)]
+inset-shadow-[url(x)] inset-shadow-2	inset-shadow-2
+ring ring	ring
+ring ring-3	ring-3
+ring-3 ring	ring
+ring ring-[17px]	ring-[17px]
+ring-[17px] ring	ring
+ring-inset ring-inset	ring-inset
+ring-2 ring-2	ring-2
+ring-2 ring-(--token)	ring-2 ring-(--token)
+ring-(--token) ring-2	ring-(--token) ring-2
+ring-2 ring-[url(x)]	ring-2 ring-[url(x)]
+ring-[url(x)] ring-2	ring-[url(x)] ring-2
+ring-offset-2 ring-offset-2	ring-offset-2
+ring-offset-2 ring-offset-3	ring-offset-3
+ring-offset-3 ring-offset-2	ring-offset-2
+ring-offset-2 ring-offset-[17px]	ring-offset-[17px]
+ring-offset-[17px] ring-offset-2	ring-offset-2
+ring-offset-2 ring-offset-(--token)	ring-offset-2 ring-offset-(--token)
+ring-offset-(--token) ring-offset-2	ring-offset-(--token) ring-offset-2
+ring-offset-2 ring-offset-[url(x)]	ring-offset-2 ring-offset-[url(x)]
+ring-offset-[url(x)] ring-offset-2	ring-offset-[url(x)] ring-offset-2
+inset-ring inset-ring	inset-ring
+inset-ring inset-ring-3	inset-ring-3
+inset-ring-3 inset-ring	inset-ring
+inset-ring inset-ring-[17px]	inset-ring-[17px]
+inset-ring-[17px] inset-ring	inset-ring
+inset-ring-2 inset-ring-2	inset-ring-2
+inset-ring-2 inset-ring-(--token)	inset-ring-2 inset-ring-(--token)
+inset-ring-(--token) inset-ring-2	inset-ring-(--token) inset-ring-2
+inset-ring-2 inset-ring-[url(x)]	inset-ring-2 inset-ring-[url(x)]
+inset-ring-[url(x)] inset-ring-2	inset-ring-[url(x)] inset-ring-2
+text-shadow-none text-shadow-none	text-shadow-none
+text-shadow-none text-shadow-2xl	text-shadow-2xl
+text-shadow-2xl text-shadow-none	text-shadow-none
+text-shadow-none text-shadow-(--token)	text-shadow-(--token)
+text-shadow-(--token) text-shadow-none	text-shadow-none
+text-shadow-2 text-shadow-2	text-shadow-2
+text-shadow-2 text-shadow-(--token)	text-shadow-2 text-shadow-(--token)
+text-shadow-(--token) text-shadow-2	text-shadow-(--token) text-shadow-2
+text-shadow-2 text-shadow-[url(x)]	text-shadow-[url(x)]
+text-shadow-[url(x)] text-shadow-2	text-shadow-2
+opacity-2 opacity-2	opacity-2
+opacity-2 opacity-[17px]	opacity-[17px]
+opacity-[17px] opacity-2	opacity-2
+opacity-2 opacity-[url(x)]	opacity-[url(x)]
+opacity-[url(x)] opacity-2	opacity-2
+mix-blend-normal mix-blend-normal	mix-blend-normal
+mix-blend-normal mix-blend-soft-light	mix-blend-soft-light
+mix-blend-soft-light mix-blend-normal	mix-blend-normal
+mix-blend-normal mix-blend-plus-lighter	mix-blend-plus-lighter
+mix-blend-plus-lighter mix-blend-normal	mix-blend-normal
+bg-blend-normal bg-blend-normal	bg-blend-normal
+bg-blend-normal bg-blend-hard-light	bg-blend-hard-light
+bg-blend-hard-light bg-blend-normal	bg-blend-normal
+bg-blend-normal bg-blend-luminosity	bg-blend-luminosity
+bg-blend-luminosity bg-blend-normal	bg-blend-normal
+mask-clip-border mask-clip-border	mask-clip-border
+mask-clip-border mask-clip-fill	mask-clip-fill
+mask-clip-fill mask-clip-border	mask-clip-border
+mask-clip-border mask-no-clip	mask-no-clip
+mask-no-clip mask-clip-border	mask-clip-border
+mask-add mask-add	mask-add
+mask-add mask-intersect	mask-intersect
+mask-intersect mask-add	mask-add
+mask-add mask-exclude	mask-exclude
+mask-exclude mask-add	mask-add
+mask-linear-2 mask-linear-2	mask-linear-2
+mask-linear-2 mask-linear-3	mask-linear-3
+mask-linear-3 mask-linear-2	mask-linear-2
+mask-linear-from-2 mask-linear-from-2	mask-linear-from-2
+mask-linear-from-2 mask-linear-from-3	mask-linear-from-3
+mask-linear-from-3 mask-linear-from-2	mask-linear-from-2
+mask-linear-from-2 mask-linear-from-75%	mask-linear-from-75%
+mask-linear-from-75% mask-linear-from-2	mask-linear-from-2
+mask-linear-to-2 mask-linear-to-2	mask-linear-to-2
+mask-linear-to-2 mask-linear-to-3	mask-linear-to-3
+mask-linear-to-3 mask-linear-to-2	mask-linear-to-2
+mask-linear-to-2 mask-linear-to-75%	mask-linear-to-75%
+mask-linear-to-75% mask-linear-to-2	mask-linear-to-2
+mask-linear-from-2 mask-linear-from-(--token)	mask-linear-from-2 mask-linear-from-(--token)
+mask-linear-from-(--token) mask-linear-from-2	mask-linear-from-(--token) mask-linear-from-2
+mask-linear-from-2 mask-linear-from-[url(x)]	mask-linear-from-2 mask-linear-from-[url(x)]
+mask-linear-from-[url(x)] mask-linear-from-2	mask-linear-from-[url(x)] mask-linear-from-2
+mask-linear-to-2 mask-linear-to-(--token)	mask-linear-to-2 mask-linear-to-(--token)
+mask-linear-to-(--token) mask-linear-to-2	mask-linear-to-(--token) mask-linear-to-2
+mask-linear-to-2 mask-linear-to-[url(x)]	mask-linear-to-2 mask-linear-to-[url(x)]
+mask-linear-to-[url(x)] mask-linear-to-2	mask-linear-to-[url(x)] mask-linear-to-2
+mask-t-from-2 mask-t-from-2	mask-t-from-2
+mask-t-from-2 mask-t-from-3	mask-t-from-3
+mask-t-from-3 mask-t-from-2	mask-t-from-2
+mask-t-from-2 mask-t-from-75%	mask-t-from-75%
+mask-t-from-75% mask-t-from-2	mask-t-from-2
+mask-t-to-2 mask-t-to-2	mask-t-to-2
+mask-t-to-2 mask-t-to-3	mask-t-to-3
+mask-t-to-3 mask-t-to-2	mask-t-to-2
+mask-t-to-2 mask-t-to-75%	mask-t-to-75%
+mask-t-to-75% mask-t-to-2	mask-t-to-2
+mask-t-from-2 mask-t-from-(--token)	mask-t-from-2 mask-t-from-(--token)
+mask-t-from-(--token) mask-t-from-2	mask-t-from-(--token) mask-t-from-2
+mask-t-from-2 mask-t-from-[url(x)]	mask-t-from-2 mask-t-from-[url(x)]
+mask-t-from-[url(x)] mask-t-from-2	mask-t-from-[url(x)] mask-t-from-2
+mask-t-to-2 mask-t-to-(--token)	mask-t-to-2 mask-t-to-(--token)
+mask-t-to-(--token) mask-t-to-2	mask-t-to-(--token) mask-t-to-2
+mask-t-to-2 mask-t-to-[url(x)]	mask-t-to-2 mask-t-to-[url(x)]
+mask-t-to-[url(x)] mask-t-to-2	mask-t-to-[url(x)] mask-t-to-2
+mask-r-from-2 mask-r-from-2	mask-r-from-2
+mask-r-from-2 mask-r-from-3	mask-r-from-3
+mask-r-from-3 mask-r-from-2	mask-r-from-2
+mask-r-from-2 mask-r-from-75%	mask-r-from-75%
+mask-r-from-75% mask-r-from-2	mask-r-from-2
+mask-r-to-2 mask-r-to-2	mask-r-to-2
+mask-r-to-2 mask-r-to-3	mask-r-to-3
+mask-r-to-3 mask-r-to-2	mask-r-to-2
+mask-r-to-2 mask-r-to-75%	mask-r-to-75%
+mask-r-to-75% mask-r-to-2	mask-r-to-2
+mask-r-from-2 mask-r-from-(--token)	mask-r-from-2 mask-r-from-(--token)
+mask-r-from-(--token) mask-r-from-2	mask-r-from-(--token) mask-r-from-2
+mask-r-from-2 mask-r-from-[url(x)]	mask-r-from-2 mask-r-from-[url(x)]
+mask-r-from-[url(x)] mask-r-from-2	mask-r-from-[url(x)] mask-r-from-2
+mask-r-to-2 mask-r-to-(--token)	mask-r-to-2 mask-r-to-(--token)
+mask-r-to-(--token) mask-r-to-2	mask-r-to-(--token) mask-r-to-2
+mask-r-to-2 mask-r-to-[url(x)]	mask-r-to-2 mask-r-to-[url(x)]
+mask-r-to-[url(x)] mask-r-to-2	mask-r-to-[url(x)] mask-r-to-2
+mask-b-from-2 mask-b-from-2	mask-b-from-2
+mask-b-from-2 mask-b-from-3	mask-b-from-3
+mask-b-from-3 mask-b-from-2	mask-b-from-2
+mask-b-from-2 mask-b-from-75%	mask-b-from-75%
+mask-b-from-75% mask-b-from-2	mask-b-from-2
+mask-b-to-2 mask-b-to-2	mask-b-to-2
+mask-b-to-2 mask-b-to-3	mask-b-to-3
+mask-b-to-3 mask-b-to-2	mask-b-to-2
+mask-b-to-2 mask-b-to-75%	mask-b-to-75%
+mask-b-to-75% mask-b-to-2	mask-b-to-2
+mask-b-from-2 mask-b-from-(--token)	mask-b-from-2 mask-b-from-(--token)
+mask-b-from-(--token) mask-b-from-2	mask-b-from-(--token) mask-b-from-2
+mask-b-from-2 mask-b-from-[url(x)]	mask-b-from-2 mask-b-from-[url(x)]
+mask-b-from-[url(x)] mask-b-from-2	mask-b-from-[url(x)] mask-b-from-2
+mask-b-to-2 mask-b-to-(--token)	mask-b-to-2 mask-b-to-(--token)
+mask-b-to-(--token) mask-b-to-2	mask-b-to-(--token) mask-b-to-2
+mask-b-to-2 mask-b-to-[url(x)]	mask-b-to-2 mask-b-to-[url(x)]
+mask-b-to-[url(x)] mask-b-to-2	mask-b-to-[url(x)] mask-b-to-2
+mask-l-from-2 mask-l-from-2	mask-l-from-2
+mask-l-from-2 mask-l-from-3	mask-l-from-3
+mask-l-from-3 mask-l-from-2	mask-l-from-2
+mask-l-from-2 mask-l-from-75%	mask-l-from-75%
+mask-l-from-75% mask-l-from-2	mask-l-from-2
+mask-l-to-2 mask-l-to-2	mask-l-to-2
+mask-l-to-2 mask-l-to-3	mask-l-to-3
+mask-l-to-3 mask-l-to-2	mask-l-to-2
+mask-l-to-2 mask-l-to-75%	mask-l-to-75%
+mask-l-to-75% mask-l-to-2	mask-l-to-2
+mask-l-from-2 mask-l-from-(--token)	mask-l-from-2 mask-l-from-(--token)
+mask-l-from-(--token) mask-l-from-2	mask-l-from-(--token) mask-l-from-2
+mask-l-from-2 mask-l-from-[url(x)]	mask-l-from-2 mask-l-from-[url(x)]
+mask-l-from-[url(x)] mask-l-from-2	mask-l-from-[url(x)] mask-l-from-2
+mask-l-to-2 mask-l-to-(--token)	mask-l-to-2 mask-l-to-(--token)
+mask-l-to-(--token) mask-l-to-2	mask-l-to-(--token) mask-l-to-2
+mask-l-to-2 mask-l-to-[url(x)]	mask-l-to-2 mask-l-to-[url(x)]
+mask-l-to-[url(x)] mask-l-to-2	mask-l-to-[url(x)] mask-l-to-2
+mask-x-from-2 mask-x-from-2	mask-x-from-2
+mask-x-from-2 mask-x-from-3	mask-x-from-3
+mask-x-from-3 mask-x-from-2	mask-x-from-2
+mask-x-from-2 mask-x-from-75%	mask-x-from-75%
+mask-x-from-75% mask-x-from-2	mask-x-from-2
+mask-x-to-2 mask-x-to-2	mask-x-to-2
+mask-x-to-2 mask-x-to-3	mask-x-to-3
+mask-x-to-3 mask-x-to-2	mask-x-to-2
+mask-x-to-2 mask-x-to-75%	mask-x-to-75%
+mask-x-to-75% mask-x-to-2	mask-x-to-2
+mask-x-from-2 mask-x-from-(--token)	mask-x-from-2 mask-x-from-(--token)
+mask-x-from-(--token) mask-x-from-2	mask-x-from-(--token) mask-x-from-2
+mask-x-from-2 mask-x-from-[url(x)]	mask-x-from-2 mask-x-from-[url(x)]
+mask-x-from-[url(x)] mask-x-from-2	mask-x-from-[url(x)] mask-x-from-2
+mask-x-to-2 mask-x-to-(--token)	mask-x-to-2 mask-x-to-(--token)
+mask-x-to-(--token) mask-x-to-2	mask-x-to-(--token) mask-x-to-2
+mask-x-to-2 mask-x-to-[url(x)]	mask-x-to-2 mask-x-to-[url(x)]
+mask-x-to-[url(x)] mask-x-to-2	mask-x-to-[url(x)] mask-x-to-2
+mask-y-from-2 mask-y-from-2	mask-y-from-2
+mask-y-from-2 mask-y-from-3	mask-y-from-3
+mask-y-from-3 mask-y-from-2	mask-y-from-2
+mask-y-from-2 mask-y-from-75%	mask-y-from-75%
+mask-y-from-75% mask-y-from-2	mask-y-from-2
+mask-y-to-2 mask-y-to-2	mask-y-to-2
+mask-y-to-2 mask-y-to-3	mask-y-to-3
+mask-y-to-3 mask-y-to-2	mask-y-to-2
+mask-y-to-2 mask-y-to-75%	mask-y-to-75%
+mask-y-to-75% mask-y-to-2	mask-y-to-2
+mask-y-from-2 mask-y-from-(--token)	mask-y-from-2 mask-y-from-(--token)
+mask-y-from-(--token) mask-y-from-2	mask-y-from-(--token) mask-y-from-2
+mask-y-from-2 mask-y-from-[url(x)]	mask-y-from-2 mask-y-from-[url(x)]
+mask-y-from-[url(x)] mask-y-from-2	mask-y-from-[url(x)] mask-y-from-2
+mask-y-to-2 mask-y-to-(--token)	mask-y-to-2 mask-y-to-(--token)
+mask-y-to-(--token) mask-y-to-2	mask-y-to-(--token) mask-y-to-2
+mask-y-to-2 mask-y-to-[url(x)]	mask-y-to-2 mask-y-to-[url(x)]
+mask-y-to-[url(x)] mask-y-to-2	mask-y-to-[url(x)] mask-y-to-2
+mask-radial-(--token) mask-radial-(--token)	mask-radial-(--token)
+mask-radial-(--token) mask-radial-[450]	mask-radial-[450]
+mask-radial-[450] mask-radial-(--token)	mask-radial-(--token)
+mask-radial-(--token) mask-radial-[url(x)]	mask-radial-[url(x)]
+mask-radial-[url(x)] mask-radial-(--token)	mask-radial-(--token)
+mask-radial-from-2 mask-radial-from-2	mask-radial-from-2
+mask-radial-from-2 mask-radial-from-3	mask-radial-from-3
+mask-radial-from-3 mask-radial-from-2	mask-radial-from-2
+mask-radial-from-2 mask-radial-from-75%	mask-radial-from-75%
+mask-radial-from-75% mask-radial-from-2	mask-radial-from-2
+mask-radial-to-2 mask-radial-to-2	mask-radial-to-2
+mask-radial-to-2 mask-radial-to-3	mask-radial-to-3
+mask-radial-to-3 mask-radial-to-2	mask-radial-to-2
+mask-radial-to-2 mask-radial-to-75%	mask-radial-to-75%
+mask-radial-to-75% mask-radial-to-2	mask-radial-to-2
+mask-radial-from-2 mask-radial-from-(--token)	mask-radial-from-2 mask-radial-from-(--token)
+mask-radial-from-(--token) mask-radial-from-2	mask-radial-from-(--token) mask-radial-from-2
+mask-radial-from-2 mask-radial-from-[url(x)]	mask-radial-from-2 mask-radial-from-[url(x)]
+mask-radial-from-[url(x)] mask-radial-from-2	mask-radial-from-[url(x)] mask-radial-from-2
+mask-radial-to-2 mask-radial-to-(--token)	mask-radial-to-2 mask-radial-to-(--token)
+mask-radial-to-(--token) mask-radial-to-2	mask-radial-to-(--token) mask-radial-to-2
+mask-radial-to-2 mask-radial-to-[url(x)]	mask-radial-to-2 mask-radial-to-[url(x)]
+mask-radial-to-[url(x)] mask-radial-to-2	mask-radial-to-[url(x)] mask-radial-to-2
+mask-radial-circle mask-radial-circle	mask-radial-circle
+mask-radial-circle mask-radial-ellipse	mask-radial-ellipse
+mask-radial-ellipse mask-radial-circle	mask-radial-circle
+mask-radial-closest-side mask-radial-closest-side	mask-radial-closest-side
+mask-radial-closest-side mask-radial-farthest-side	mask-radial-farthest-side
+mask-radial-farthest-side mask-radial-closest-side	mask-radial-closest-side
+mask-radial-closest-side mask-radial-farthest-corner	mask-radial-farthest-corner
+mask-radial-farthest-corner mask-radial-closest-side	mask-radial-closest-side
+mask-radial-at-center mask-radial-at-center	mask-radial-at-center
+mask-radial-at-center mask-radial-at-left-top	mask-radial-at-left-top
+mask-radial-at-left-top mask-radial-at-center	mask-radial-at-center
+mask-radial-at-center mask-radial-at-left-bottom	mask-radial-at-left-bottom
+mask-radial-at-left-bottom mask-radial-at-center	mask-radial-at-center
+mask-conic-2 mask-conic-2	mask-conic-2
+mask-conic-2 mask-conic-3	mask-conic-3
+mask-conic-3 mask-conic-2	mask-conic-2
+mask-conic-from-2 mask-conic-from-2	mask-conic-from-2
+mask-conic-from-2 mask-conic-from-3	mask-conic-from-3
+mask-conic-from-3 mask-conic-from-2	mask-conic-from-2
+mask-conic-from-2 mask-conic-from-75%	mask-conic-from-75%
+mask-conic-from-75% mask-conic-from-2	mask-conic-from-2
+mask-conic-to-2 mask-conic-to-2	mask-conic-to-2
+mask-conic-to-2 mask-conic-to-3	mask-conic-to-3
+mask-conic-to-3 mask-conic-to-2	mask-conic-to-2
+mask-conic-to-2 mask-conic-to-75%	mask-conic-to-75%
+mask-conic-to-75% mask-conic-to-2	mask-conic-to-2
+mask-conic-from-2 mask-conic-from-(--token)	mask-conic-from-2 mask-conic-from-(--token)
+mask-conic-from-(--token) mask-conic-from-2	mask-conic-from-(--token) mask-conic-from-2
+mask-conic-from-2 mask-conic-from-[url(x)]	mask-conic-from-2 mask-conic-from-[url(x)]
+mask-conic-from-[url(x)] mask-conic-from-2	mask-conic-from-[url(x)] mask-conic-from-2
+mask-conic-to-2 mask-conic-to-(--token)	mask-conic-to-2 mask-conic-to-(--token)
+mask-conic-to-(--token) mask-conic-to-2	mask-conic-to-(--token) mask-conic-to-2
+mask-conic-to-2 mask-conic-to-[url(x)]	mask-conic-to-2 mask-conic-to-[url(x)]
+mask-conic-to-[url(x)] mask-conic-to-2	mask-conic-to-[url(x)] mask-conic-to-2
+mask-alpha mask-alpha	mask-alpha
+mask-alpha mask-luminance	mask-luminance
+mask-luminance mask-alpha	mask-alpha
+mask-alpha mask-match	mask-match
+mask-match mask-alpha	mask-alpha
+mask-origin-border mask-origin-border	mask-origin-border
+mask-origin-border mask-origin-fill	mask-origin-fill
+mask-origin-fill mask-origin-border	mask-origin-border
+mask-origin-border mask-origin-view	mask-origin-view
+mask-origin-view mask-origin-border	mask-origin-border
+mask-center mask-center	mask-center
+mask-center mask-right-top	mask-right-top
+mask-right-top mask-center	mask-center
+mask-center mask-position-[url(x)]	mask-position-[url(x)]
+mask-position-[url(x)] mask-center	mask-center
+mask-no-repeat mask-no-repeat	mask-no-repeat
+mask-no-repeat mask-repeat-y	mask-repeat-y
+mask-repeat-y mask-no-repeat	mask-no-repeat
+mask-no-repeat mask-repeat-round	mask-repeat-round
+mask-repeat-round mask-no-repeat	mask-no-repeat
+mask-auto mask-auto	mask-auto
+mask-auto mask-size-(--token)	mask-size-(--token)
+mask-size-(--token) mask-auto	mask-auto
+mask-auto mask-size-[url(x)]	mask-size-[url(x)]
+mask-size-[url(x)] mask-auto	mask-auto
+mask-type-alpha mask-type-alpha	mask-type-alpha
+mask-type-alpha mask-type-luminance	mask-type-luminance
+mask-type-luminance mask-type-alpha	mask-type-alpha
+mask-none mask-none	mask-none
+mask-none mask-[17px]	mask-[17px]
+mask-[17px] mask-none	mask-none
+mask-none mask-[url(x)]	mask-[url(x)]
+mask-[url(x)] mask-none	mask-none
+filter filter	filter
+filter filter-[17px]	filter-[17px]
+filter-[17px] filter	filter
+filter filter-[url(x)]	filter-[url(x)]
+filter-[url(x)] filter	filter
+blur blur	blur
+blur blur-(--token)	blur-(--token)
+blur-(--token) blur	blur
+blur blur-[url(x)]	blur-[url(x)]
+blur-[url(x)] blur	blur
+brightness-2 brightness-2	brightness-2
+brightness-2 brightness-[17px]	brightness-[17px]
+brightness-[17px] brightness-2	brightness-2
+brightness-2 brightness-[url(x)]	brightness-[url(x)]
+brightness-[url(x)] brightness-2	brightness-2
+contrast-2 contrast-2	contrast-2
+contrast-2 contrast-[17px]	contrast-[17px]
+contrast-[17px] contrast-2	contrast-2
+contrast-2 contrast-[url(x)]	contrast-[url(x)]
+contrast-[url(x)] contrast-2	contrast-2
+drop-shadow drop-shadow	drop-shadow
+drop-shadow drop-shadow-sm	drop-shadow-sm
+drop-shadow-sm drop-shadow	drop-shadow
+drop-shadow drop-shadow-(--token)	drop-shadow-(--token)
+drop-shadow-(--token) drop-shadow	drop-shadow
+drop-shadow-2 drop-shadow-2	drop-shadow-2
+drop-shadow-2 drop-shadow-(--token)	drop-shadow-2 drop-shadow-(--token)
+drop-shadow-(--token) drop-shadow-2	drop-shadow-(--token) drop-shadow-2
+drop-shadow-2 drop-shadow-[url(x)]	drop-shadow-[url(x)]
+drop-shadow-[url(x)] drop-shadow-2	drop-shadow-2
+grayscale grayscale	grayscale
+grayscale grayscale-(--token)	grayscale-(--token)
+grayscale-(--token) grayscale	grayscale
+grayscale grayscale-[url(x)]	grayscale-[url(x)]
+grayscale-[url(x)] grayscale	grayscale
+hue-rotate-2 hue-rotate-2	hue-rotate-2
+hue-rotate-2 hue-rotate-[17px]	hue-rotate-[17px]
+hue-rotate-[17px] hue-rotate-2	hue-rotate-2
+hue-rotate-2 hue-rotate-[url(x)]	hue-rotate-[url(x)]
+hue-rotate-[url(x)] hue-rotate-2	hue-rotate-2
+invert invert	invert
+invert invert-(--token)	invert-(--token)
+invert-(--token) invert	invert
+invert invert-[url(x)]	invert-[url(x)]
+invert-[url(x)] invert	invert
+saturate-2 saturate-2	saturate-2
+saturate-2 saturate-[17px]	saturate-[17px]
+saturate-[17px] saturate-2	saturate-2
+saturate-2 saturate-[url(x)]	saturate-[url(x)]
+saturate-[url(x)] saturate-2	saturate-2
+sepia sepia	sepia
+sepia sepia-(--token)	sepia-(--token)
+sepia-(--token) sepia	sepia
+sepia sepia-[url(x)]	sepia-[url(x)]
+sepia-[url(x)] sepia	sepia
+backdrop-filter backdrop-filter	backdrop-filter
+backdrop-filter backdrop-filter-[17px]	backdrop-filter-[17px]
+backdrop-filter-[17px] backdrop-filter	backdrop-filter
+backdrop-filter backdrop-filter-[url(x)]	backdrop-filter-[url(x)]
+backdrop-filter-[url(x)] backdrop-filter	backdrop-filter
+backdrop-blur backdrop-blur	backdrop-blur
+backdrop-blur backdrop-blur-(--token)	backdrop-blur-(--token)
+backdrop-blur-(--token) backdrop-blur	backdrop-blur
+backdrop-blur backdrop-blur-[url(x)]	backdrop-blur-[url(x)]
+backdrop-blur-[url(x)] backdrop-blur	backdrop-blur
+backdrop-brightness-2 backdrop-brightness-2	backdrop-brightness-2
+backdrop-brightness-2 backdrop-brightness-[17px]	backdrop-brightness-[17px]
+backdrop-brightness-[17px] backdrop-brightness-2	backdrop-brightness-2
+backdrop-brightness-2 backdrop-brightness-[url(x)]	backdrop-brightness-[url(x)]
+backdrop-brightness-[url(x)] backdrop-brightness-2	backdrop-brightness-2
+backdrop-contrast-2 backdrop-contrast-2	backdrop-contrast-2
+backdrop-contrast-2 backdrop-contrast-[17px]	backdrop-contrast-[17px]
+backdrop-contrast-[17px] backdrop-contrast-2	backdrop-contrast-2
+backdrop-contrast-2 backdrop-contrast-[url(x)]	backdrop-contrast-[url(x)]
+backdrop-contrast-[url(x)] backdrop-contrast-2	backdrop-contrast-2
+backdrop-grayscale backdrop-grayscale	backdrop-grayscale
+backdrop-grayscale backdrop-grayscale-(--token)	backdrop-grayscale-(--token)
+backdrop-grayscale-(--token) backdrop-grayscale	backdrop-grayscale
+backdrop-grayscale backdrop-grayscale-[url(x)]	backdrop-grayscale-[url(x)]
+backdrop-grayscale-[url(x)] backdrop-grayscale	backdrop-grayscale
+backdrop-hue-rotate-2 backdrop-hue-rotate-2	backdrop-hue-rotate-2
+backdrop-hue-rotate-2 backdrop-hue-rotate-[17px]	backdrop-hue-rotate-[17px]
+backdrop-hue-rotate-[17px] backdrop-hue-rotate-2	backdrop-hue-rotate-2
+backdrop-hue-rotate-2 backdrop-hue-rotate-[url(x)]	backdrop-hue-rotate-[url(x)]
+backdrop-hue-rotate-[url(x)] backdrop-hue-rotate-2	backdrop-hue-rotate-2
+backdrop-invert backdrop-invert	backdrop-invert
+backdrop-invert backdrop-invert-(--token)	backdrop-invert-(--token)
+backdrop-invert-(--token) backdrop-invert	backdrop-invert
+backdrop-invert backdrop-invert-[url(x)]	backdrop-invert-[url(x)]
+backdrop-invert-[url(x)] backdrop-invert	backdrop-invert
+backdrop-opacity-2 backdrop-opacity-2	backdrop-opacity-2
+backdrop-opacity-2 backdrop-opacity-[17px]	backdrop-opacity-[17px]
+backdrop-opacity-[17px] backdrop-opacity-2	backdrop-opacity-2
+backdrop-opacity-2 backdrop-opacity-[url(x)]	backdrop-opacity-[url(x)]
+backdrop-opacity-[url(x)] backdrop-opacity-2	backdrop-opacity-2
+backdrop-saturate-2 backdrop-saturate-2	backdrop-saturate-2
+backdrop-saturate-2 backdrop-saturate-[17px]	backdrop-saturate-[17px]
+backdrop-saturate-[17px] backdrop-saturate-2	backdrop-saturate-2
+backdrop-saturate-2 backdrop-saturate-[url(x)]	backdrop-saturate-[url(x)]
+backdrop-saturate-[url(x)] backdrop-saturate-2	backdrop-saturate-2
+backdrop-sepia backdrop-sepia	backdrop-sepia
+backdrop-sepia backdrop-sepia-(--token)	backdrop-sepia-(--token)
+backdrop-sepia-(--token) backdrop-sepia	backdrop-sepia
+backdrop-sepia backdrop-sepia-[url(x)]	backdrop-sepia-[url(x)]
+backdrop-sepia-[url(x)] backdrop-sepia	backdrop-sepia
+border-collapse border-collapse	border-collapse
+border-collapse border-separate	border-separate
+border-separate border-collapse	border-collapse
+border-spacing-(--token) border-spacing-(--token)	border-spacing-(--token)
+border-spacing-(--token) border-spacing-[url(x)]	border-spacing-[url(x)]
+border-spacing-[url(x)] border-spacing-(--token)	border-spacing-(--token)
+border-spacing-(--token) border-spacing-3	border-spacing-3
+border-spacing-3 border-spacing-(--token)	border-spacing-(--token)
+border-spacing-(--token) border-spacing-x-(--token)	border-spacing-(--token) border-spacing-x-(--token)
+border-spacing-x-(--token) border-spacing-(--token)	border-spacing-(--token)
+border-spacing-(--token) border-spacing-y-(--token)	border-spacing-(--token) border-spacing-y-(--token)
+border-spacing-y-(--token) border-spacing-(--token)	border-spacing-(--token)
+border-spacing-x-(--token) border-spacing-x-(--token)	border-spacing-x-(--token)
+border-spacing-x-(--token) border-spacing-x-[url(x)]	border-spacing-x-[url(x)]
+border-spacing-x-[url(x)] border-spacing-x-(--token)	border-spacing-x-(--token)
+border-spacing-x-(--token) border-spacing-x-3	border-spacing-x-3
+border-spacing-x-3 border-spacing-x-(--token)	border-spacing-x-(--token)
+border-spacing-y-(--token) border-spacing-y-(--token)	border-spacing-y-(--token)
+border-spacing-y-(--token) border-spacing-y-[url(x)]	border-spacing-y-[url(x)]
+border-spacing-y-[url(x)] border-spacing-y-(--token)	border-spacing-y-(--token)
+border-spacing-y-(--token) border-spacing-y-3	border-spacing-y-3
+border-spacing-y-3 border-spacing-y-(--token)	border-spacing-y-(--token)
+table-auto table-auto	table-auto
+table-auto table-fixed	table-fixed
+table-fixed table-auto	table-auto
+caption-top caption-top	caption-top
+caption-top caption-bottom	caption-bottom
+caption-bottom caption-top	caption-top
+transition transition	transition
+transition transition-transform	transition-transform
+transition-transform transition	transition
+transition transition-[url(x)]	transition-[url(x)]
+transition-[url(x)] transition	transition
+transition-normal transition-normal	transition-normal
+transition-normal transition-discrete	transition-discrete
+transition-discrete transition-normal	transition-normal
+duration-2 duration-2	duration-2
+duration-2 duration-(--token)	duration-(--token)
+duration-(--token) duration-2	duration-2
+duration-2 duration-[url(x)]	duration-[url(x)]
+duration-[url(x)] duration-2	duration-2
+ease-linear ease-linear	ease-linear
+ease-linear ease-in-out	ease-in-out
+ease-in-out ease-linear	ease-linear
+ease-linear ease-[url(x)]	ease-[url(x)]
+ease-[url(x)] ease-linear	ease-linear
+delay-2 delay-2	delay-2
+delay-2 delay-[17px]	delay-[17px]
+delay-[17px] delay-2	delay-2
+delay-2 delay-[url(x)]	delay-[url(x)]
+delay-[url(x)] delay-2	delay-2
+animate-none animate-none	animate-none
+animate-none animate-bounce	animate-bounce
+animate-bounce animate-none	animate-none
+animate-none animate-[url(x)]	animate-[url(x)]
+animate-[url(x)] animate-none	animate-none
+backface-hidden backface-hidden	backface-hidden
+backface-hidden backface-visible	backface-visible
+backface-visible backface-hidden	backface-hidden
+perspective-dramatic perspective-dramatic	perspective-dramatic
+perspective-dramatic perspective-none	perspective-none
+perspective-none perspective-dramatic	perspective-dramatic
+perspective-dramatic perspective-[url(x)]	perspective-[url(x)]
+perspective-[url(x)] perspective-dramatic	perspective-dramatic
+perspective-origin-center perspective-origin-center	perspective-origin-center
+perspective-origin-center perspective-origin-right-top	perspective-origin-right-top
+perspective-origin-right-top perspective-origin-center	perspective-origin-center
+perspective-origin-center perspective-origin-[url(x)]	perspective-origin-[url(x)]
+perspective-origin-[url(x)] perspective-origin-center	perspective-origin-center
+rotate-none rotate-none	rotate-none
+rotate-none rotate-(--token)	rotate-(--token)
+rotate-(--token) rotate-none	rotate-none
+rotate-none rotate-[url(x)]	rotate-[url(x)]
+rotate-[url(x)] rotate-none	rotate-none
+rotate-x-none rotate-x-none	rotate-x-none
+rotate-x-none rotate-x-(--token)	rotate-x-(--token)
+rotate-x-(--token) rotate-x-none	rotate-x-none
+rotate-x-none rotate-x-[url(x)]	rotate-x-[url(x)]
+rotate-x-[url(x)] rotate-x-none	rotate-x-none
+rotate-y-none rotate-y-none	rotate-y-none
+rotate-y-none rotate-y-(--token)	rotate-y-(--token)
+rotate-y-(--token) rotate-y-none	rotate-y-none
+rotate-y-none rotate-y-[url(x)]	rotate-y-[url(x)]
+rotate-y-[url(x)] rotate-y-none	rotate-y-none
+rotate-z-none rotate-z-none	rotate-z-none
+rotate-z-none rotate-z-(--token)	rotate-z-(--token)
+rotate-z-(--token) rotate-z-none	rotate-z-none
+rotate-z-none rotate-z-[url(x)]	rotate-z-[url(x)]
+rotate-z-[url(x)] rotate-z-none	rotate-z-none
+scale-none scale-none	scale-none
+scale-none scale-(--token)	scale-(--token)
+scale-(--token) scale-none	scale-none
+scale-none scale-[url(x)]	scale-[url(x)]
+scale-[url(x)] scale-none	scale-none
+scale-x-none scale-x-none	scale-x-none
+scale-x-none scale-x-(--token)	scale-x-(--token)
+scale-x-(--token) scale-x-none	scale-x-none
+scale-x-none scale-x-[url(x)]	scale-x-[url(x)]
+scale-x-[url(x)] scale-x-none	scale-x-none
+scale-y-none scale-y-none	scale-y-none
+scale-y-none scale-y-(--token)	scale-y-(--token)
+scale-y-(--token) scale-y-none	scale-y-none
+scale-y-none scale-y-[url(x)]	scale-y-[url(x)]
+scale-y-[url(x)] scale-y-none	scale-y-none
+scale-z-none scale-z-none	scale-z-none
+scale-z-none scale-z-(--token)	scale-z-(--token)
+scale-z-(--token) scale-z-none	scale-z-none
+scale-z-none scale-z-[url(x)]	scale-z-[url(x)]
+scale-z-[url(x)] scale-z-none	scale-z-none
+scale-3d scale-3d	scale-3d
+skew-2 skew-2	skew-2
+skew-2 skew-[17px]	skew-[17px]
+skew-[17px] skew-2	skew-2
+skew-2 skew-[url(x)]	skew-[url(x)]
+skew-[url(x)] skew-2	skew-2
+skew-x-2 skew-x-2	skew-x-2
+skew-x-2 skew-x-[17px]	skew-x-[17px]
+skew-x-[17px] skew-x-2	skew-x-2
+skew-x-2 skew-x-[url(x)]	skew-x-[url(x)]
+skew-x-[url(x)] skew-x-2	skew-x-2
+skew-y-2 skew-y-2	skew-y-2
+skew-y-2 skew-y-[17px]	skew-y-[17px]
+skew-y-[17px] skew-y-2	skew-y-2
+skew-y-2 skew-y-[url(x)]	skew-y-[url(x)]
+skew-y-[url(x)] skew-y-2	skew-y-2
+transform-(--token) transform-(--token)	transform-(--token)
+transform-(--token) transform	transform
+transform transform-(--token)	transform-(--token)
+transform-(--token) transform-cpu	transform-cpu
+transform-cpu transform-(--token)	transform-(--token)
+origin-center origin-center	origin-center
+origin-center origin-right-top	origin-right-top
+origin-right-top origin-center	origin-center
+origin-center origin-[url(x)]	origin-[url(x)]
+origin-[url(x)] origin-center	origin-center
+transform-3d transform-3d	transform-3d
+transform-3d transform-flat	transform-flat
+transform-flat transform-3d	transform-3d
+translate-2/3 translate-2/3	translate-2/3
+translate-2/3 translate-[450]	translate-[450]
+translate-[450] translate-2/3	translate-2/3
+translate-2/3 translate-3	translate-3
+translate-3 translate-2/3	translate-2/3
+translate-2/3 translate-x-2/3	translate-2/3 translate-x-2/3
+translate-x-2/3 translate-2/3	translate-2/3
+translate-2/3 translate-y-2/3	translate-2/3 translate-y-2/3
+translate-y-2/3 translate-2/3	translate-2/3
+translate-2/3 translate-none	translate-none
+translate-none translate-2/3	translate-2/3
+translate-x-2/3 translate-x-2/3	translate-x-2/3
+translate-x-2/3 translate-x-[450]	translate-x-[450]
+translate-x-[450] translate-x-2/3	translate-x-2/3
+translate-x-2/3 translate-x-3	translate-x-3
+translate-x-3 translate-x-2/3	translate-x-2/3
+translate-y-2/3 translate-y-2/3	translate-y-2/3
+translate-y-2/3 translate-y-[450]	translate-y-[450]
+translate-y-[450] translate-y-2/3	translate-y-2/3
+translate-y-2/3 translate-y-3	translate-y-3
+translate-y-3 translate-y-2/3	translate-y-2/3
+translate-z-2/3 translate-z-2/3	translate-z-2/3
+translate-z-2/3 translate-z-[450]	translate-z-[450]
+translate-z-[450] translate-z-2/3	translate-z-2/3
+translate-z-2/3 translate-z-3	translate-z-3
+translate-z-3 translate-z-2/3	translate-z-2/3
+translate-none translate-none	translate-none
+translate-none translate-x-2/3	translate-none translate-x-2/3
+translate-x-2/3 translate-none	translate-none
+translate-none translate-y-2/3	translate-none translate-y-2/3
+translate-y-2/3 translate-none	translate-none
+translate-none translate-z-2/3	translate-none translate-z-2/3
+translate-z-2/3 translate-none	translate-none
+zoom-2 zoom-2	zoom-2
+zoom-2 zoom-[17px]	zoom-[17px]
+zoom-[17px] zoom-2	zoom-2
+zoom-2 zoom-[url(x)]	zoom-[url(x)]
+zoom-[url(x)] zoom-2	zoom-2
+accent-2 accent-2	accent-2
+accent-2 accent-(--token)	accent-(--token)
+accent-(--token) accent-2	accent-2
+accent-2 accent-[url(x)]	accent-[url(x)]
+accent-[url(x)] accent-2	accent-2
+appearance-none appearance-none	appearance-none
+appearance-none appearance-auto	appearance-auto
+appearance-auto appearance-none	appearance-none
+caret-2 caret-2	caret-2
+caret-2 caret-(--token)	caret-(--token)
+caret-(--token) caret-2	caret-2
+caret-2 caret-[url(x)]	caret-[url(x)]
+caret-[url(x)] caret-2	caret-2
+scheme-normal scheme-normal	scheme-normal
+scheme-normal scheme-light-dark	scheme-light-dark
+scheme-light-dark scheme-normal	scheme-normal
+scheme-normal scheme-only-light	scheme-only-light
+scheme-only-light scheme-normal	scheme-normal
+cursor-auto cursor-auto	cursor-auto
+cursor-auto cursor-col-resize	cursor-col-resize
+cursor-col-resize cursor-auto	cursor-auto
+cursor-auto cursor-[url(x)]	cursor-[url(x)]
+cursor-[url(x)] cursor-auto	cursor-auto
+field-sizing-fixed field-sizing-fixed	field-sizing-fixed
+field-sizing-fixed field-sizing-content	field-sizing-content
+field-sizing-content field-sizing-fixed	field-sizing-fixed
+pointer-events-auto pointer-events-auto	pointer-events-auto
+pointer-events-auto pointer-events-none	pointer-events-none
+pointer-events-none pointer-events-auto	pointer-events-auto
+resize-none resize-none	resize-none
+resize-none resize-y	resize-y
+resize-y resize-none	resize-none
+resize-none resize-x	resize-x
+resize-x resize-none	resize-none
+scroll-auto scroll-auto	scroll-auto
+scroll-auto scroll-smooth	scroll-smooth
+scroll-smooth scroll-auto	scroll-auto
+scrollbar-thumb-2 scrollbar-thumb-2	scrollbar-thumb-2
+scrollbar-thumb-2 scrollbar-thumb-(--token)	scrollbar-thumb-(--token)
+scrollbar-thumb-(--token) scrollbar-thumb-2	scrollbar-thumb-2
+scrollbar-thumb-2 scrollbar-thumb-[url(x)]	scrollbar-thumb-[url(x)]
+scrollbar-thumb-[url(x)] scrollbar-thumb-2	scrollbar-thumb-2
+scrollbar-track-2 scrollbar-track-2	scrollbar-track-2
+scrollbar-track-2 scrollbar-track-(--token)	scrollbar-track-(--token)
+scrollbar-track-(--token) scrollbar-track-2	scrollbar-track-2
+scrollbar-track-2 scrollbar-track-[url(x)]	scrollbar-track-[url(x)]
+scrollbar-track-[url(x)] scrollbar-track-2	scrollbar-track-2
+scrollbar-gutter-auto scrollbar-gutter-auto	scrollbar-gutter-auto
+scrollbar-gutter-auto scrollbar-gutter-stable	scrollbar-gutter-stable
+scrollbar-gutter-stable scrollbar-gutter-auto	scrollbar-gutter-auto
+scrollbar-gutter-auto scrollbar-gutter-both	scrollbar-gutter-both
+scrollbar-gutter-both scrollbar-gutter-auto	scrollbar-gutter-auto
+scrollbar-auto scrollbar-auto	scrollbar-auto
+scrollbar-auto scrollbar-thin	scrollbar-thin
+scrollbar-thin scrollbar-auto	scrollbar-auto
+scrollbar-auto scrollbar-none	scrollbar-none
+scrollbar-none scrollbar-auto	scrollbar-auto
+scroll-m-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-m-[url(x)]	scroll-m-[url(x)]
+scroll-m-[url(x)] scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-m-3	scroll-m-3
+scroll-m-3 scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mx-(--token)	scroll-m-(--token) scroll-mx-(--token)
+scroll-mx-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-my-(--token)	scroll-m-(--token) scroll-my-(--token)
+scroll-my-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-ms-(--token)	scroll-m-(--token) scroll-ms-(--token)
+scroll-ms-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-me-(--token)	scroll-m-(--token) scroll-me-(--token)
+scroll-me-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mbs-(--token)	scroll-m-(--token) scroll-mbs-(--token)
+scroll-mbs-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mbe-(--token)	scroll-m-(--token) scroll-mbe-(--token)
+scroll-mbe-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mt-(--token)	scroll-m-(--token) scroll-mt-(--token)
+scroll-mt-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mr-(--token)	scroll-m-(--token) scroll-mr-(--token)
+scroll-mr-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-mb-(--token)	scroll-m-(--token) scroll-mb-(--token)
+scroll-mb-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-m-(--token) scroll-ml-(--token)	scroll-m-(--token) scroll-ml-(--token)
+scroll-ml-(--token) scroll-m-(--token)	scroll-m-(--token)
+scroll-mx-(--token) scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-mx-[url(x)]	scroll-mx-[url(x)]
+scroll-mx-[url(x)] scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-mx-3	scroll-mx-3
+scroll-mx-3 scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-ms-(--token)	scroll-mx-(--token) scroll-ms-(--token)
+scroll-ms-(--token) scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-me-(--token)	scroll-mx-(--token) scroll-me-(--token)
+scroll-me-(--token) scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-mr-(--token)	scroll-mx-(--token) scroll-mr-(--token)
+scroll-mr-(--token) scroll-mx-(--token)	scroll-mx-(--token)
+scroll-mx-(--token) scroll-ml-(--token)	scroll-mx-(--token) scroll-ml-(--token)
+scroll-ml-(--token) scroll-mx-(--token)	scroll-mx-(--token)
+scroll-my-(--token) scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-my-[url(x)]	scroll-my-[url(x)]
+scroll-my-[url(x)] scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-my-3	scroll-my-3
+scroll-my-3 scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-mbs-(--token)	scroll-my-(--token) scroll-mbs-(--token)
+scroll-mbs-(--token) scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-mbe-(--token)	scroll-my-(--token) scroll-mbe-(--token)
+scroll-mbe-(--token) scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-mt-(--token)	scroll-my-(--token) scroll-mt-(--token)
+scroll-mt-(--token) scroll-my-(--token)	scroll-my-(--token)
+scroll-my-(--token) scroll-mb-(--token)	scroll-my-(--token) scroll-mb-(--token)
+scroll-mb-(--token) scroll-my-(--token)	scroll-my-(--token)
+scroll-ms-(--token) scroll-ms-(--token)	scroll-ms-(--token)
+scroll-ms-(--token) scroll-ms-[url(x)]	scroll-ms-[url(x)]
+scroll-ms-[url(x)] scroll-ms-(--token)	scroll-ms-(--token)
+scroll-ms-(--token) scroll-ms-3	scroll-ms-3
+scroll-ms-3 scroll-ms-(--token)	scroll-ms-(--token)
+scroll-me-(--token) scroll-me-(--token)	scroll-me-(--token)
+scroll-me-(--token) scroll-me-[url(x)]	scroll-me-[url(x)]
+scroll-me-[url(x)] scroll-me-(--token)	scroll-me-(--token)
+scroll-me-(--token) scroll-me-3	scroll-me-3
+scroll-me-3 scroll-me-(--token)	scroll-me-(--token)
+scroll-mbs-(--token) scroll-mbs-(--token)	scroll-mbs-(--token)
+scroll-mbs-(--token) scroll-mbs-[url(x)]	scroll-mbs-[url(x)]
+scroll-mbs-[url(x)] scroll-mbs-(--token)	scroll-mbs-(--token)
+scroll-mbs-(--token) scroll-mbs-3	scroll-mbs-3
+scroll-mbs-3 scroll-mbs-(--token)	scroll-mbs-(--token)
+scroll-mbe-(--token) scroll-mbe-(--token)	scroll-mbe-(--token)
+scroll-mbe-(--token) scroll-mbe-[url(x)]	scroll-mbe-[url(x)]
+scroll-mbe-[url(x)] scroll-mbe-(--token)	scroll-mbe-(--token)
+scroll-mbe-(--token) scroll-mbe-3	scroll-mbe-3
+scroll-mbe-3 scroll-mbe-(--token)	scroll-mbe-(--token)
+scroll-mt-(--token) scroll-mt-(--token)	scroll-mt-(--token)
+scroll-mt-(--token) scroll-mt-[url(x)]	scroll-mt-[url(x)]
+scroll-mt-[url(x)] scroll-mt-(--token)	scroll-mt-(--token)
+scroll-mt-(--token) scroll-mt-3	scroll-mt-3
+scroll-mt-3 scroll-mt-(--token)	scroll-mt-(--token)
+scroll-mr-(--token) scroll-mr-(--token)	scroll-mr-(--token)
+scroll-mr-(--token) scroll-mr-[url(x)]	scroll-mr-[url(x)]
+scroll-mr-[url(x)] scroll-mr-(--token)	scroll-mr-(--token)
+scroll-mr-(--token) scroll-mr-3	scroll-mr-3
+scroll-mr-3 scroll-mr-(--token)	scroll-mr-(--token)
+scroll-mb-(--token) scroll-mb-(--token)	scroll-mb-(--token)
+scroll-mb-(--token) scroll-mb-[url(x)]	scroll-mb-[url(x)]
+scroll-mb-[url(x)] scroll-mb-(--token)	scroll-mb-(--token)
+scroll-mb-(--token) scroll-mb-3	scroll-mb-3
+scroll-mb-3 scroll-mb-(--token)	scroll-mb-(--token)
+scroll-ml-(--token) scroll-ml-(--token)	scroll-ml-(--token)
+scroll-ml-(--token) scroll-ml-[url(x)]	scroll-ml-[url(x)]
+scroll-ml-[url(x)] scroll-ml-(--token)	scroll-ml-(--token)
+scroll-ml-(--token) scroll-ml-3	scroll-ml-3
+scroll-ml-3 scroll-ml-(--token)	scroll-ml-(--token)
+scroll-p-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-p-[url(x)]	scroll-p-[url(x)]
+scroll-p-[url(x)] scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-p-3	scroll-p-3
+scroll-p-3 scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-px-(--token)	scroll-p-(--token) scroll-px-(--token)
+scroll-px-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-py-(--token)	scroll-p-(--token) scroll-py-(--token)
+scroll-py-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-ps-(--token)	scroll-p-(--token) scroll-ps-(--token)
+scroll-ps-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pe-(--token)	scroll-p-(--token) scroll-pe-(--token)
+scroll-pe-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pbs-(--token)	scroll-p-(--token) scroll-pbs-(--token)
+scroll-pbs-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pbe-(--token)	scroll-p-(--token) scroll-pbe-(--token)
+scroll-pbe-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pt-(--token)	scroll-p-(--token) scroll-pt-(--token)
+scroll-pt-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pr-(--token)	scroll-p-(--token) scroll-pr-(--token)
+scroll-pr-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pb-(--token)	scroll-p-(--token) scroll-pb-(--token)
+scroll-pb-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-p-(--token) scroll-pl-(--token)	scroll-p-(--token) scroll-pl-(--token)
+scroll-pl-(--token) scroll-p-(--token)	scroll-p-(--token)
+scroll-px-(--token) scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-px-[url(x)]	scroll-px-[url(x)]
+scroll-px-[url(x)] scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-px-3	scroll-px-3
+scroll-px-3 scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-ps-(--token)	scroll-px-(--token) scroll-ps-(--token)
+scroll-ps-(--token) scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-pe-(--token)	scroll-px-(--token) scroll-pe-(--token)
+scroll-pe-(--token) scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-pr-(--token)	scroll-px-(--token) scroll-pr-(--token)
+scroll-pr-(--token) scroll-px-(--token)	scroll-px-(--token)
+scroll-px-(--token) scroll-pl-(--token)	scroll-px-(--token) scroll-pl-(--token)
+scroll-pl-(--token) scroll-px-(--token)	scroll-px-(--token)
+scroll-py-(--token) scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-py-[url(x)]	scroll-py-[url(x)]
+scroll-py-[url(x)] scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-py-3	scroll-py-3
+scroll-py-3 scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-pbs-(--token)	scroll-py-(--token) scroll-pbs-(--token)
+scroll-pbs-(--token) scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-pbe-(--token)	scroll-py-(--token) scroll-pbe-(--token)
+scroll-pbe-(--token) scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-pt-(--token)	scroll-py-(--token) scroll-pt-(--token)
+scroll-pt-(--token) scroll-py-(--token)	scroll-py-(--token)
+scroll-py-(--token) scroll-pb-(--token)	scroll-py-(--token) scroll-pb-(--token)
+scroll-pb-(--token) scroll-py-(--token)	scroll-py-(--token)
+scroll-ps-(--token) scroll-ps-(--token)	scroll-ps-(--token)
+scroll-ps-(--token) scroll-ps-[url(x)]	scroll-ps-[url(x)]
+scroll-ps-[url(x)] scroll-ps-(--token)	scroll-ps-(--token)
+scroll-ps-(--token) scroll-ps-3	scroll-ps-3
+scroll-ps-3 scroll-ps-(--token)	scroll-ps-(--token)
+scroll-pe-(--token) scroll-pe-(--token)	scroll-pe-(--token)
+scroll-pe-(--token) scroll-pe-[url(x)]	scroll-pe-[url(x)]
+scroll-pe-[url(x)] scroll-pe-(--token)	scroll-pe-(--token)
+scroll-pe-(--token) scroll-pe-3	scroll-pe-3
+scroll-pe-3 scroll-pe-(--token)	scroll-pe-(--token)
+scroll-pbs-(--token) scroll-pbs-(--token)	scroll-pbs-(--token)
+scroll-pbs-(--token) scroll-pbs-[url(x)]	scroll-pbs-[url(x)]
+scroll-pbs-[url(x)] scroll-pbs-(--token)	scroll-pbs-(--token)
+scroll-pbs-(--token) scroll-pbs-3	scroll-pbs-3
+scroll-pbs-3 scroll-pbs-(--token)	scroll-pbs-(--token)
+scroll-pbe-(--token) scroll-pbe-(--token)	scroll-pbe-(--token)
+scroll-pbe-(--token) scroll-pbe-[url(x)]	scroll-pbe-[url(x)]
+scroll-pbe-[url(x)] scroll-pbe-(--token)	scroll-pbe-(--token)
+scroll-pbe-(--token) scroll-pbe-3	scroll-pbe-3
+scroll-pbe-3 scroll-pbe-(--token)	scroll-pbe-(--token)
+scroll-pt-(--token) scroll-pt-(--token)	scroll-pt-(--token)
+scroll-pt-(--token) scroll-pt-[url(x)]	scroll-pt-[url(x)]
+scroll-pt-[url(x)] scroll-pt-(--token)	scroll-pt-(--token)
+scroll-pt-(--token) scroll-pt-3	scroll-pt-3
+scroll-pt-3 scroll-pt-(--token)	scroll-pt-(--token)
+scroll-pr-(--token) scroll-pr-(--token)	scroll-pr-(--token)
+scroll-pr-(--token) scroll-pr-[url(x)]	scroll-pr-[url(x)]
+scroll-pr-[url(x)] scroll-pr-(--token)	scroll-pr-(--token)
+scroll-pr-(--token) scroll-pr-3	scroll-pr-3
+scroll-pr-3 scroll-pr-(--token)	scroll-pr-(--token)
+scroll-pb-(--token) scroll-pb-(--token)	scroll-pb-(--token)
+scroll-pb-(--token) scroll-pb-[url(x)]	scroll-pb-[url(x)]
+scroll-pb-[url(x)] scroll-pb-(--token)	scroll-pb-(--token)
+scroll-pb-(--token) scroll-pb-3	scroll-pb-3
+scroll-pb-3 scroll-pb-(--token)	scroll-pb-(--token)
+scroll-pl-(--token) scroll-pl-(--token)	scroll-pl-(--token)
+scroll-pl-(--token) scroll-pl-[url(x)]	scroll-pl-[url(x)]
+scroll-pl-[url(x)] scroll-pl-(--token)	scroll-pl-(--token)
+scroll-pl-(--token) scroll-pl-3	scroll-pl-3
+scroll-pl-3 scroll-pl-(--token)	scroll-pl-(--token)
+snap-start snap-start	snap-start
+snap-start snap-center	snap-center
+snap-center snap-start	snap-start
+snap-start snap-align-none	snap-align-none
+snap-align-none snap-start	snap-start
+snap-normal snap-normal	snap-normal
+snap-normal snap-always	snap-always
+snap-always snap-normal	snap-normal
+snap-none snap-none	snap-none
+snap-none snap-y	snap-y
+snap-y snap-none	snap-none
+snap-none snap-both	snap-both
+snap-both snap-none	snap-none
+snap-mandatory snap-mandatory	snap-mandatory
+snap-mandatory snap-proximity	snap-proximity
+snap-proximity snap-mandatory	snap-mandatory
+touch-auto touch-auto	touch-auto
+touch-auto touch-none	touch-none
+touch-none touch-auto	touch-auto
+touch-auto touch-manipulation	touch-manipulation
+touch-manipulation touch-auto	touch-auto
+touch-auto touch-pan-x	touch-pan-x
+touch-pan-x touch-auto	touch-auto
+touch-auto touch-pan-y	touch-pan-y
+touch-pan-y touch-auto	touch-auto
+touch-auto touch-pinch-zoom	touch-pinch-zoom
+touch-pinch-zoom touch-auto	touch-auto
+touch-pan-x touch-pan-x	touch-pan-x
+touch-pan-x touch-pan-left	touch-pan-left
+touch-pan-left touch-pan-x	touch-pan-x
+touch-pan-x touch-pan-right	touch-pan-right
+touch-pan-right touch-pan-x	touch-pan-x
+touch-pan-y touch-pan-y	touch-pan-y
+touch-pan-y touch-pan-up	touch-pan-up
+touch-pan-up touch-pan-y	touch-pan-y
+touch-pan-y touch-pan-down	touch-pan-down
+touch-pan-down touch-pan-y	touch-pan-y
+touch-pinch-zoom touch-pinch-zoom	touch-pinch-zoom
+select-none select-none	select-none
+select-none select-all	select-all
+select-all select-none	select-none
+select-none select-auto	select-auto
+select-auto select-none	select-none
+will-change-auto will-change-auto	will-change-auto
+will-change-auto will-change-(--token)	will-change-(--token)
+will-change-(--token) will-change-auto	will-change-auto
+will-change-auto will-change-[url(x)]	will-change-[url(x)]
+will-change-[url(x)] will-change-auto	will-change-auto
+fill-none fill-none	fill-none
+fill-none fill-(--token)	fill-(--token)
+fill-(--token) fill-none	fill-none
+fill-none fill-[url(x)]	fill-[url(x)]
+fill-[url(x)] fill-none	fill-none
+stroke-2 stroke-2	stroke-2
+stroke-2 stroke-[17px]	stroke-[17px]
+stroke-[17px] stroke-2	stroke-2
+stroke-2 stroke-[450]	stroke-[450]
+stroke-[450] stroke-2	stroke-2
+stroke-none stroke-none	stroke-none
+stroke-none stroke-(--token)	stroke-(--token)
+stroke-(--token) stroke-none	stroke-none
+stroke-none stroke-[url(x)]	stroke-[url(x)]
+stroke-[url(x)] stroke-none	stroke-none
+forced-color-adjust-auto forced-color-adjust-auto	forced-color-adjust-auto
+forced-color-adjust-auto forced-color-adjust-none	forced-color-adjust-none
+forced-color-adjust-none forced-color-adjust-auto	forced-color-adjust-auto
+px-4 pr-2	px-4 pr-2
+pr-2 px-4	px-4
+sm:px-1 px-2 sm:px-4	px-2 sm:px-4
+-mt-3 mt-[2px]	mt-[2px]
+focus:hover:p-1 hover:focus:p-2	hover:focus:p-2
+[&:nth-child(2)]:p-2 [&:nth-child(2)]:p-4	[&:nth-child(2)]:p-4
+before:hover:p-2 hover:before:p-4	before:hover:p-2 hover:before:p-4
+p-2! !p-3 p-4	!p-3 p-4
+[--gap:2px] [--gap:4px]	[--gap:4px]
+leading-4 text-lg/8	text-lg/8
+text-lg/8 leading-4	text-lg/8 leading-4
+font-[Inter] font-sans font-[700] font-bold	font-sans font-bold
+text-[color:blue] text-[2rem]	text-[color:blue] text-[2rem]
+@container/sidebar @container-size/wide @container	@container-size/wide @container
+animate-in animate-spin animate-bounce	animate-in animate-bounce
+unknown unknown text-[calc(100%-2px)] text-sm	unknown unknown text-sm
+w-1/3 w-2/3	w-2/3
+contain-size contain-layout contain-none	contain-none
+text-(length:--a) text-lg	text-lg
+font-bold !text-xl/2 !leading-4	font-bold !text-xl/2 !leading-4
+md:bg-red-500/60 md:bg-white	md:bg-white
+bg-[url(https://x.y/a:b)] bg-[url(z)]	bg-[url(z)]
+ring-2 ring-ring ring-blue-500	ring-2 ring-blue-500

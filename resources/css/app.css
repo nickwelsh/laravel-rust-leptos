@@ -4,6 +4,7 @@
 
 @source '../views';
 @source '../leptos/src';
+@source not '../../crates/tailwind-variants';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -139,15 +140,21 @@
     body {
         @apply bg-background text-foreground;
     }
+
+    html:has(dialog[data-slot='dialog-content']:modal) {
+        overflow: hidden;
+    }
 }
 
-.starter-scrim,
 .sidebar-collapsed-icon {
     display: none;
 }
 @media (min-width: 768px) {
-    .sidebar-toggled .starter-sidebar {
-        width: 3.5rem;
+    .starter-app {
+        --sidebar-width: 16rem;
+    }
+    .starter-app.sidebar-toggled {
+        --sidebar-width: 3.5rem;
     }
     .sidebar-toggled .sidebar-copy {
         display: none;
@@ -155,26 +162,42 @@
     .sidebar-toggled .sidebar-collapsed-icon {
         display: flex;
     }
-    .sidebar-toggled .starter-menu summary {
+    .sidebar-toggled [data-slot='dropdown-menu-trigger'] {
         justify-content: center;
         padding-inline: 0;
     }
 }
-@media (max-width: 767px) {
-    .starter-sidebar {
-        display: none;
+
+@media (prefers-reduced-motion: no-preference) {
+    .auth-dialog,
+    .auth-dialog::backdrop {
+        transition:
+            opacity 300ms ease-out,
+            transform 300ms ease-out,
+            display 300ms allow-discrete,
+            overlay 300ms allow-discrete;
     }
-    .sidebar-toggled .starter-sidebar {
-        display: flex;
-        position: fixed;
-        inset: 0 auto 0 0;
-        z-index: 50;
+    .auth-dialog-pane {
+        transition:
+            opacity 300ms ease-out,
+            transform 300ms ease-out;
     }
-    .sidebar-toggled .starter-scrim {
-        display: block;
-        position: fixed;
-        inset: 0;
-        z-index: 49;
-        background: #0008;
+    .auth-dialog:not([open]),
+    .auth-dialog-pane[data-switching='true'] {
+        opacity: 0;
+        transform: translateY(10%);
+        transition-timing-function: ease-in;
+    }
+    .auth-dialog:not([open])::backdrop {
+        opacity: 0;
+    }
+    @starting-style {
+        .auth-dialog[open] {
+            opacity: 0;
+            transform: translateY(10%);
+        }
+        .auth-dialog[open]::backdrop {
+            opacity: 0;
+        }
     }
 }

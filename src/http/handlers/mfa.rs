@@ -166,7 +166,7 @@ pub async fn challenge(session: Session) -> Response {
     if !session.has("mfa.login") {
         return Redirect::to("/login").into_response();
     }
-    page("TwoFactorChallenge", json!({})).into_response()
+    super::accounts::welcome_page(Some("challenge"), None).into_response()
 }
 #[laravel::input]
 #[validate(anyone)]

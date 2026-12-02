@@ -1,14 +1,14 @@
+use super::dialogs::{AuthSwitch, PRIMARY};
+use crate::components::ui::dialog::DialogHeader;
 use crate::components::{
     prelude::*,
     team_invitation::{AuthProps, InvitationAlert},
 };
-pub fn render(props: Signal<AuthProps>) -> impl IntoView {
+pub fn form(props: Signal<AuthProps>) -> impl IntoView {
     view! {
-        <AuthLayout
-            title="Create an account"
-            description="Enter your details below to create your account"
-        >
-            <Form action="/register">
+        <DialogHeader id=PRIMARY.to_owned() title="Create an account" description="Enter your details below to create your account" />
+        <Form action="/register" class="contents" close_on_success=false>
+            <DialogBody>
                 <InvitationAlert invitation=props.get_untracked().invitation />
                 <Field name="name" label="Name" placeholder="Full name" autocomplete="name" />
                 <Field
@@ -32,12 +32,11 @@ pub fn render(props: Signal<AuthProps>) -> impl IntoView {
                     placeholder="Confirm password"
                     autocomplete="new-password"
                 />
-                <Button class="mt-2 w-full">"Create account"</Button>
-                <p class="text-center text-sm text-muted-foreground">
-                    "Already have an account? "
-                    <Link href=props.get_untracked().link("/login")>"Log in"</Link>
+                <p class="text-sm text-muted-foreground">
+                    "Already have an account? "<AuthSwitch href=props.get_untracked().link("/login")>"Log in"</AuthSwitch>
                 </p>
-            </Form>
-        </AuthLayout>
+            </DialogBody>
+            <DialogFooter><Button>"Create account"</Button></DialogFooter>
+        </Form>
     }
 }

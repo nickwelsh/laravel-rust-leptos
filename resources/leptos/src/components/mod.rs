@@ -61,7 +61,11 @@ pub mod prelude {
         icon::Icon,
         link::Link,
         shared, status,
-        ui::{button::Button, dialog::Dialog, input::Field},
+        ui::{
+            button::Button,
+            dialog::{Dialog, DialogBody, DialogFooter},
+            input::Field,
+        },
         user,
     };
     pub use crate::layouts::{AppLayout, AuthLayout, SettingsLayout};

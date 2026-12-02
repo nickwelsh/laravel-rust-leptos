@@ -1,0 +1,434 @@
+{"name":"flat","merge":false,"props":{},"result":"inline-flex px-4 bg-blue-500 gap-2 ready interactive"}
+{"name":"flat","merge":false,"props":{"tone":"outline"},"result":"inline-flex px-4 border gap-2 ready interactive"}
+{"name":"flat","merge":false,"props":{"busy":false},"result":"inline-flex px-4 bg-blue-500 gap-2 ready interactive"}
+{"name":"flat","merge":false,"props":{"busy":null},"result":"inline-flex px-4 bg-blue-500 gap-2 interactive"}
+{"name":"flat","merge":false,"props":{"gap":0,"tone":null},"result":"inline-flex px-4 gap-0 ready interactive"}
+{"name":"flat","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"result":"inline-flex px-4 bg-blue-500 gap-0 ready compact interactive px-6"}
+{"name":"flat","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"result":"inline-flex px-4 border gap-2 ready interactive px-5"}
+{"name":"flat","merge":true,"props":{},"result":"inline-flex px-4 bg-blue-500 gap-2 ready interactive"}
+{"name":"flat","merge":true,"props":{"tone":"outline"},"result":"inline-flex px-4 border gap-2 ready interactive"}
+{"name":"flat","merge":true,"props":{"busy":false},"result":"inline-flex px-4 bg-blue-500 gap-2 ready interactive"}
+{"name":"flat","merge":true,"props":{"busy":null},"result":"inline-flex px-4 bg-blue-500 gap-2 interactive"}
+{"name":"flat","merge":true,"props":{"gap":0,"tone":null},"result":"inline-flex px-4 gap-0 ready interactive"}
+{"name":"flat","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"result":"inline-flex bg-blue-500 gap-0 ready compact interactive px-6"}
+{"name":"flat","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"result":"inline-flex border gap-2 ready interactive px-5"}
+{"name":"parts","merge":false,"props":{},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":false,"props":{},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":false,"props":{},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":false,"props":{},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{},"slot":"title","local":{},"result":"text-sm text-blue-500 shared"}
+{"name":"parts","merge":false,"props":{},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 shared px-8"}
+{"name":"parts","merge":false,"props":{},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":false,"props":{},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":false,"props":{},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"base","local":{},"result":"flex border px-1"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"class":"px-8"},"result":"flex border px-1 px-8"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"busy":null},"result":"flex border px-1"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"title","local":{},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 ready interactive shared px-8"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":false},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"title","local":{},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 interactive shared px-8"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm interactive shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"busy":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{},"result":"text-sm"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{},"result":"size-4 spin"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"busy":null},"result":"size-4 spin"}
+{"name":"parts","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 ready interactive shared px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{},"result":"flex border px-1"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"class":"px-8"},"result":"flex border px-1 px-8"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"busy":null},"result":"flex border px-1"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-1 px-2 px-3"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"parts","merge":true,"props":{},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":true,"props":{},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":true,"props":{},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":true,"props":{},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{},"slot":"title","local":{},"result":"text-sm text-blue-500 shared"}
+{"name":"parts","merge":true,"props":{},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 shared px-8"}
+{"name":"parts","merge":true,"props":{},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":true,"props":{},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"parts","merge":true,"props":{},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":true,"props":{},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"base","local":{},"result":"flex border px-1"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"class":"px-8"},"result":"flex border px-8"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"busy":null},"result":"flex border px-1"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"title","local":{},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 ready interactive shared px-8"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-3"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":false},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"title","local":{},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 interactive shared px-8"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 interactive shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm interactive shared px-3"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"busy":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{},"result":"text-sm"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{},"result":"size-4 spin"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"busy":null},"result":"size-4 spin"}
+{"name":"parts","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"class":"px-8"},"result":"flex px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"busy":null},"result":"flex"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"class":"px-8"},"result":"text-sm text-blue-500 ready interactive shared px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"busy":null},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-3"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{},"result":"flex border px-1"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"class":"px-8"},"result":"flex border px-8"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"primary","busy":false},"result":"flex"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"busy":null},"result":"flex border px-1"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex border px-3"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"parts","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"composed","merge":false,"props":{},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2"}
+{"name":"composed","merge":false,"props":{},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 px-8"}
+{"name":"composed","merge":false,"props":{},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 interactive"}
+{"name":"composed","merge":false,"props":{},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 px-2 px-3"}
+{"name":"composed","merge":false,"props":{},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":false,"props":{},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":false,"props":{},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":false,"props":{},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":false,"props":{},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 px-8"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-2 px-2 px-3"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-2 interactive px-8"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-2 interactive px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"title","local":{},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"title","local":{"class":"px-8"},"result":"text-sm ready interactive shared px-8"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"title","local":{"busy":null},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":false},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title gap-2 interactive px-8"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title gap-2 interactive px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"title","local":{},"result":"text-sm interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm interactive shared px-8"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm interactive shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"busy":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg wait gap-0"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg wait gap-0 px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-0 compact interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg wait gap-0 interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title wait gap-0 compact px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{},"result":"text-sm"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{},"result":"size-4 spin"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"busy":null},"result":"size-4 spin"}
+{"name":"composed","merge":false,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-0 compact interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-0 compact interactive px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 ready gap-0 compact interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-0 compact interactive"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title ready gap-0 compact interactive px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"class":"px-8"},"result":"text-sm ready interactive shared px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"busy":null},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{},"result":"inline-flex px-4 flex rounded-lg border border px-1 title uppercase wait gap-2"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"class":"px-8"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title uppercase wait gap-2 px-8"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"primary","busy":false},"result":"inline-flex px-4 flex rounded-lg bg-blue-500 uppercase ready gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"busy":null},"result":"inline-flex px-4 flex rounded-lg border border px-1 title uppercase wait gap-2 interactive"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"inline-flex px-4 flex rounded-lg border border px-1 title uppercase wait gap-2 px-2 px-3"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-2 px-3"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":false,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-2 px-3"}
+{"name":"composed","merge":true,"props":{},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title wait gap-2"}
+{"name":"composed","merge":true,"props":{},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title wait gap-2 px-8"}
+{"name":"composed","merge":true,"props":{},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title wait gap-2 interactive"}
+{"name":"composed","merge":true,"props":{},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title wait gap-2 px-3"}
+{"name":"composed","merge":true,"props":{},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":true,"props":{},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":true,"props":{},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":true,"props":{},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"composed","merge":true,"props":{},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":true,"props":{},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title wait gap-2"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title wait gap-2 px-8"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title wait gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title wait gap-2 px-3"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{"tone":"outline"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title ready gap-2 interactive px-8"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title ready gap-2 interactive px-3"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"title","local":{},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"title","local":{"class":"px-8"},"result":"text-sm ready interactive shared px-8"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"title","local":{"busy":null},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-3"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":false},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title gap-2 interactive px-8"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title gap-2 interactive px-3"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"title","local":{},"result":"text-sm interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm interactive shared px-8"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm interactive shared px-3"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"busy":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{},"result":"px-4 flex rounded-lg wait gap-0"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg wait gap-0 px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-0 compact interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"busy":null},"result":"px-4 flex rounded-lg wait gap-0 interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title wait gap-0 compact px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{},"result":"text-sm"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"class":"px-8"},"result":"text-sm px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"busy":null},"result":"text-sm interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{},"result":"size-4 spin"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"busy":null},"result":"size-4 spin"}
+{"name":"composed","merge":true,"props":{"gap":0,"tone":null},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title ready gap-0 compact interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title ready gap-0 compact interactive px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 ready gap-0 compact interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title ready gap-0 compact interactive"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title ready gap-0 compact interactive px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"class":"px-8"},"result":"text-sm ready interactive shared px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"busy":null},"result":"text-sm ready interactive shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm ready interactive shared px-3"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 shared px-8"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"busy":null},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"gap":0,"busy":false,"class":"px-6"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 shared px-3"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{},"result":"flex rounded-lg border px-1 title uppercase wait gap-2"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"class":"px-8"},"result":"flex rounded-lg border title uppercase wait gap-2 px-8"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"primary","busy":false},"result":"px-4 flex rounded-lg bg-blue-500 uppercase ready gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"busy":null},"result":"flex rounded-lg border px-1 title uppercase wait gap-2 interactive"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"base","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"flex rounded-lg border title uppercase wait gap-2 px-3"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{},"result":"text-sm shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"class":"px-8"},"result":"text-sm shared px-8"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"primary","busy":false},"result":"text-sm text-blue-500 ready interactive shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"busy":null},"result":"text-sm interactive shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"title","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"text-sm shared px-3"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"class":"px-8"},"result":"size-4 spin shared px-8"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"primary","busy":false},"result":"size-4 shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"busy":null},"result":"size-4 spin shared"}
+{"name":"composed","merge":true,"props":{"loud":true,"tone":"outline","className":"px-5"},"slot":"icon","local":{"tone":"outline","class":"px-2","className":"px-3"},"result":"size-4 spin shared px-3"}

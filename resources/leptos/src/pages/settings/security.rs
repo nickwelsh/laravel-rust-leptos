@@ -86,41 +86,39 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                 description="To finish enabling two-factor authentication, scan the QR code or enter the setup key in your authenticator app."
                                 initially_open=true
                             >
-                                <div
-                                    class="grid justify-items-center gap-5"
-                                    class:hidden=move || verify.get()
-                                >
-                                    <div class="rounded-lg border bg-white p-5">
-                                        <img
-                                            class="size-48"
-                                            src=format!(
-                                                "data:image/png;base64,{}",
-                                                data.qr.unwrap_or_default(),
-                                            )
-                                            alt="Authenticator setup QR code"
-                                        />
-                                    </div>
-                                    <Button
-                                        kind="button"
-                                        class="w-full"
-                                        on:click=move |_| verify.set(true)
-                                    >
-                                        "Continue"
-                                    </Button>
-                                    <span class="text-sm text-muted-foreground">
-                                        "or, enter the code manually"
-                                    </span>
-                                    <code class="max-w-full break-all rounded-md bg-muted p-3 text-center text-sm">
-                                        {secret}
-                                    </code>
+                                <div class="contents" hidden=move || verify.get()>
+                                    <DialogBody>
+                                        <div class="grid justify-items-center gap-5">
+                                            <div class="rounded-lg border bg-white p-5">
+                                                <img
+                                                    class="size-48"
+                                                    src=format!("data:image/png;base64,{}", data.qr.unwrap_or_default())
+                                                    alt="Authenticator setup QR code"
+                                                />
+                                            </div>
+                                            <span class="text-sm text-muted-foreground">
+                                                "or, enter the code manually"
+                                            </span>
+                                            <code class="max-w-full break-all rounded-md bg-muted p-3 text-center text-sm">
+                                                {secret}
+                                            </code>
+                                        </div>
+                                    </DialogBody>
+                                    <DialogFooter>
+                                        <Button kind="button" on:click=move |_| verify.set(true)>
+                                            "Continue"
+                                        </Button>
+                                    </DialogFooter>
                                 </div>
-                                <div class:hidden=move || !verify.get()>
-                                    <Form action="/user/confirmed-two-factor-authentication">
-                                        <p class="text-sm text-muted-foreground">
-                                            "Enter the 6-digit code from your authenticator app."
-                                        </p>
-                                        <crate::components::ui::input_otp::InputOtp />
-                                        <div class="flex gap-2">
+                                <div class="contents" hidden=move || !verify.get()>
+                                    <Form action="/user/confirmed-two-factor-authentication" class="contents">
+                                        <DialogBody>
+                                            <p class="text-sm text-muted-foreground">
+                                                "Enter the 6-digit code from your authenticator app."
+                                            </p>
+                                            <crate::components::ui::input_otp::InputOtp />
+                                        </DialogBody>
+                                        <DialogFooter>
                                             <Button
                                                 kind="button"
                                                 variant="outline"
@@ -129,7 +127,7 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                 Back
                                             </Button>
                                             <Button>Confirm</Button>
-                                        </div>
+                                        </DialogFooter>
                                     </Form>
                                 </div>
                             </Dialog>
@@ -201,13 +199,15 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                             title="Remove passkey?"
                                             description="You will no longer be able to use this passkey to sign in."
                                         >
-                                            <Action
-                                                action=format!("/user/passkeys/{}", k.id)
-                                                method=Method::Delete
-                                                variant="destructive"
-                                            >
-                                                "Remove passkey"
-                                            </Action>
+                                            <DialogFooter dismiss="Cancel">
+                                                <Action
+                                                    action=format!("/user/passkeys/{}", k.id)
+                                                    method=Method::Delete
+                                                    variant="destructive"
+                                                >
+                                                    "Remove passkey"
+                                                </Action>
+                                            </DialogFooter>
                                         </Dialog>
                                     </div>
                                 }

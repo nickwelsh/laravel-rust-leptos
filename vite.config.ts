@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import laravel from 'laravel-vite-plugin';
 import { defineConfig, lazyPlugins } from 'vite-plus';
+import { wgslVitePlugin } from 'vgpu/client';
 import leptos from './scripts/leptos';
 
 export default defineConfig({
@@ -23,6 +24,7 @@ export default defineConfig({
         }),
         leptos(),
         tailwindcss(),
+        wgslVitePlugin(),
     ]),
     server: {
         host: 'localhost',

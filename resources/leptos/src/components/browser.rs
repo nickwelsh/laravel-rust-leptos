@@ -1,6 +1,8 @@
 use wasm_bindgen::prelude::*;
 #[wasm_bindgen]
 extern "C" {
+    #[wasm_bindgen(js_namespace=starterKit,js_name=waitForDialogExit)]
+    pub async fn wait_for_dialog_exit(dialog: &web_sys::HtmlDialogElement);
     #[wasm_bindgen(js_namespace=starterKit,js_name=passkeysSupported)]
     pub fn supported() -> bool;
     #[wasm_bindgen(catch,js_namespace=starterKit,js_name=usePasskey)]

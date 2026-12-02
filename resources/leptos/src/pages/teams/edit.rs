@@ -1,6 +1,10 @@
 use super::Invitation;
 use crate::components::ui::{alert::DestructiveAction, avatar::Avatar, select::Select};
-use crate::components::{Team, prelude::*, ui::badge::Badge};
+use crate::components::{
+    Team,
+    prelude::*,
+    ui::badge::{Badge, BadgeVariant},
+};
 use serde::Deserialize;
 #[derive(Clone, Deserialize)]
 pub struct Props {
@@ -18,14 +22,7 @@ struct Member {
 #[component]
 fn RoleSelect(#[prop(default="member".to_owned())] value: String) -> impl IntoView {
     view! {
-        <Select name="role" label="Role">
-            <option value="member" selected=value == "member">
-                Member
-            </option>
-            <option value="admin" selected=value == "admin">
-                Admin
-            </option>
-        </Select>
+        <Select name="role" label="Role" options=&[("member", "Member"), ("admin", "Admin")] value=value />
     }
 }
 pub fn render(p: Signal<Props>) -> impl IntoView {
@@ -78,15 +75,19 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                 title="Invite team member"
                                                 description="Invite someone to join this team by email."
                                             >
-                                                <Form action=invite_url>
-                                                    <Field
-                                                        name="email"
-                                                        label="Email address"
-                                                        kind="email"
-                                                        placeholder="email@example.com"
-                                                    />
-                                                    <RoleSelect />
-                                                    <Button>"Send invitation"</Button>
+                                                <Form action=invite_url class="contents">
+                                                    <DialogBody>
+                                                        <Field
+                                                            name="email"
+                                                            label="Email address"
+                                                            kind="email"
+                                                            placeholder="email@example.com"
+                                                        />
+                                                        <RoleSelect />
+                                                    </DialogBody>
+                                                    <DialogFooter>
+                                                        <Button>"Send invitation"</Button>
+                                                    </DialogFooter>
                                                 </Form>
                                             </Dialog>
                                         }
@@ -102,14 +103,14 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                     view! {
                                         <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border p-4">
                                             <div class="flex items-center gap-4">
-                                                <Avatar name=m.name.clone() />
+                                                <Avatar name=m.name.clone() class="size-10" />
                                                 <div>
                                                     <p class="font-medium">{m.name}</p>
                                                     <p class="text-sm text-muted-foreground">{m.email}</p>
                                                 </div>
                                             </div>
                                             <div class="flex items-center gap-2">
-                                                <Badge>{badge}</Badge>
+                                                <Badge variant=BadgeVariant::Secondary>{badge}</Badge>
                                                 {(owner && m.role != "owner")
                                                     .then(|| {
                                                         view! {
@@ -118,9 +119,13 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                                 title="Edit role"
                                                                 description="Choose a role for this team member."
                                                             >
-                                                                <Form action=edit method=Method::Patch>
-                                                                    <RoleSelect value=m.role />
-                                                                    <Button>Save</Button>
+                                                                <Form action=edit method=Method::Patch class="contents">
+                                                                    <DialogBody>
+                                                                        <RoleSelect value=m.role />
+                                                                    </DialogBody>
+                                                                    <DialogFooter>
+                                                                        <Button>Save</Button>
+                                                                    </DialogFooter>
                                                                 </Form>
                                                             </Dialog>
                                                             <Dialog
@@ -128,13 +133,15 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                                 title="Remove member?"
                                                                 description="This member will lose access to the team."
                                                             >
-                                                                <Action
-                                                                    action=member_url
-                                                                    method=Method::Delete
-                                                                    variant="destructive"
-                                                                >
-                                                                    "Remove member"
-                                                                </Action>
+                                                                <DialogFooter dismiss="Cancel">
+                                                                    <Action
+                                                                        action=member_url
+                                                                        method=Method::Delete
+                                                                        variant="destructive"
+                                                                    >
+                                                                        "Remove member"
+                                                                    </Action>
+                                                                </DialogFooter>
                                                             </Dialog>
                                                         }
                                                     })}
@@ -171,13 +178,15 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                             title="Cancel invitation?"
                                                             description="This invitation will no longer be available to the recipient."
                                                         >
-                                                            <Action
-                                                                action=cancel_url
-                                                                method=Method::Delete
-                                                                variant="destructive"
-                                                            >
-                                                                "Cancel invitation"
-                                                            </Action>
+                                                            <DialogFooter dismiss="Cancel">
+                                                                <Action
+                                                                    action=cancel_url
+                                                                    method=Method::Delete
+                                                                    variant="destructive"
+                                                                >
+                                                                    "Cancel invitation"
+                                                                </Action>
+                                                            </DialogFooter>
                                                         </Dialog>
                                                     </div>
                                                 }
@@ -201,13 +210,15 @@ pub fn render(p: Signal<Props>) -> impl IntoView {
                                                 title="Delete team?"
                                                 description="This permanently deletes the team and its invitations."
                                             >
-                                                <Action
-                                                    action=url
-                                                    method=Method::Delete
-                                                    variant="destructive"
-                                                >
-                                                    "Delete team"
-                                                </Action>
+                                                <DialogFooter dismiss="Cancel">
+                                                    <Action
+                                                        action=url
+                                                        method=Method::Delete
+                                                        variant="destructive"
+                                                    >
+                                                        "Delete team"
+                                                    </Action>
+                                                </DialogFooter>
                                             </Dialog>
                                         </DestructiveAction>
                                     </section>

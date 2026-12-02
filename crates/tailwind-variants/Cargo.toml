@@ -1,0 +1,18 @@
+[package]
+name = "tailwind-variants"
+version = "0.1.0"
+license-file = "../../LICENSE.md"
+edition = "2024"
+description = "Typed Tailwind CSS recipes, slots, composition, and class merging"
+
+[features]
+default = ["merge"]
+merge = ["dep:regex-lite"]
+
+[dependencies]
+indexmap = "2"
+regex-lite = { version = "0.1", optional = true }
+tailwind-variants-macros = { version = "0.1.0", path = "../tailwind-variants-macros" }
+
+[dev-dependencies]
+serde_json = "1"

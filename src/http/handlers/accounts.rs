@@ -11,13 +11,16 @@ use laravel::{
 use serde_json::json;
 
 pub async fn welcome() -> Page {
-    page("Welcome", json!({}))
+    welcome_page(None, None)
+}
+pub(super) fn welcome_page(dialog: Option<&str>, invitation: Option<teams::InviteContext>) -> Page {
+    page(
+        "Welcome",
+        json!({ "laravelVersion": laravel::VERSION, "dialog": dialog, "invitation": invitation }),
+    )
 }
 pub async fn register(Query(query): Query<teams::InvitationQuery>) -> laravel::Result<Page> {
-    Ok(page(
-        "Register",
-        json!({"invitation":teams::invitation_context(query).await?}),
-    ))
+    Ok(welcome_page(Some("register"), teams::invitation_context(query).await?))
 }
 #[laravel::input]
 #[validate(anyone)]
@@ -66,8 +69,8 @@ pub async fn verify(verification: EmailVerification<User>) -> laravel::Result<Re
     verification.verify().await?;
     Ok(Redirect::intended(teams::dashboard, ()))
 }
-pub async fn forgot() -> Page {
-    page("ForgotPassword", json!({}))
+pub async fn forgot(Query(query): Query<teams::InvitationQuery>) -> laravel::Result<Page> {
+    Ok(welcome_page(Some("forgot"), teams::invitation_context(query).await?))
 }
 #[laravel::input]
 #[validate(anyone)]
