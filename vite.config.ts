@@ -1,7 +1,4 @@
-import inertia from '@inertiajs/vite';
 import tailwindcss from '@tailwindcss/vite';
-import { wgslVitePlugin } from '@vgpu/wgsl/loader-vite';
-import react from '@vitejs/plugin-react';
 import laravel from 'laravel-vite-plugin';
 import { defineConfig, lazyPlugins } from 'vite-plus';
 import leptos from './scripts/leptos';
@@ -19,17 +16,13 @@ export default defineConfig({
     },
     plugins: lazyPlugins(() => [
         laravel({
-            input: ['resources/js/app.tsx', 'resources/js/leptos.ts'],
-            ssr: 'resources/js/app.tsx',
+            input: ['resources/js/leptos.ts'],
             refresh: ['resources/views/**'],
             // The Rust server uses HTTP by default.
             detectTls: false,
         }),
-        inertia(),
         leptos(),
-        react(),
         tailwindcss(),
-        wgslVitePlugin(),
     ]),
     server: {
         host: 'localhost',

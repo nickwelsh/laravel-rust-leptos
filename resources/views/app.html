@@ -1,18 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-
-        {% if page.component is startingwith("Leptos/") %}
-            {{ vite("resources/js/leptos.ts") }}
-        {% else %}
-            {{ vite_react_refresh() }}
-            {{ vite("resources/js/app.tsx", "resources/js/pages/" ~ page.component ~ ".tsx") }}
-        {% endif %}
+        <title>Laravel Starter Kit</title>
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <script>
+            try {
+                const mode = localStorage.getItem('appearance') ?? 'system';
+                const dark = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+                document.documentElement.classList.toggle('dark', dark);
+            } catch {}
+        </script>
+        {{ vite("resources/js/leptos.ts") }}
         {{ inertia_head }}
     </head>
-    <body class="antialiased">
-        {{ inertia }}
-    </body>
+    <body class="antialiased">{{ inertia }}</body>
 </html>

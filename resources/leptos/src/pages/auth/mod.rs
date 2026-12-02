@@ -1,5 +1,7 @@
+pub mod confirm_password;
+pub mod forgot_password;
 pub mod login;
 pub mod register;
-
-#[cfg(target_arch = "wasm32")]
-mod form;
+pub mod reset_password;
+pub mod two_factor_challenge;
+pub mod verify_email;

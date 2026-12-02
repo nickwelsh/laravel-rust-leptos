@@ -1,6 +1,6 @@
 # Laravel for Rust Application
 
-This is a full-stack Laravel for Rust application with an Inertia + React + TypeScript + Tailwind frontend.
+This is a full-stack Laravel for Rust application with a Leptos frontend, Inertia navigation, and Tailwind CSS.
 
 ## Project Layout
 
@@ -13,7 +13,9 @@ This is a full-stack Laravel for Rust application with an Inertia + React + Type
 - `src/console/` — Console commands.
 - `src/events/` & `src/listeners/` — Application events and listeners.
 - `database/migrations/` — SQL migrations.
-- `resources/js/pages/` — Inertia React page components.
+- `resources/leptos/src/pages/` — Leptos screens, one module per page, with page-specific props alongside each view.
+- `resources/leptos/src/components/ui/` — Shared UI components, one module per component family.
+- `crates/inertia-leptos/` — Local Inertia adapter.
 - `tests/` — Feature and direct component tests (`#[laravel::test]`).
 
 ## Commands
@@ -24,7 +26,8 @@ This is a full-stack Laravel for Rust application with an Inertia + React + Type
 - Format Rust: `cargo fmt`
 - Typecheck frontend: `npm run types:check`
 - Lint/format frontend: `npm run check` / `npm run check:fix`
-- Build frontend assets: `npm run build` (or `npm run build:ssr` for SSR)
+- Build frontend assets: `npm run build`
+- Browser tests: `npm run test:browser` (setup in `README.md`)
 
 ## Conventions
 
@@ -44,4 +47,4 @@ Load the relevant skill under `.agents/skills/` when working on these areas:
 - `auth-and-authorization` — Session/request authentication, auth pages, `#[policy]` structs, and permission checks.
 - `queues-and-workflows` — Queued jobs, durable workflows, events, listeners, and scheduled tasks.
 - `testing-laravel-rust-apps` — Writing feature tests, database/factory/seeder setup, faking subsystems, and testing jobs and scheduled code directly.
-- `inertia-frontend` — Building Inertia v3 + React + TypeScript pages, forms, shared props, and Vite Plus assets.
+- `inertia-frontend` — Inertia v3 protocol, forms, shared props, and Vite Plus assets. Implement views with the local Leptos adapter.

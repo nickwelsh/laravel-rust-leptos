@@ -1,24 +1,21 @@
-use serde::{Deserialize, Serialize};
-
-#[cfg(target_arch = "wasm32")]
-use {crate::components::layout, inertia_leptos::Navigation, leptos::prelude::*};
-
-pub const NAME: &str = "Error";
-
-#[derive(Deserialize, Serialize)]
+use crate::components::prelude::*;
+use serde::Deserialize;
+#[derive(Clone, Deserialize)]
 pub struct Props {
-    pub error: HttpError,
+    error: ErrorInfo,
 }
-
-#[derive(Deserialize, Serialize)]
-pub struct HttpError {
-    pub status: u16,
-    pub message: String,
+#[derive(Clone, Deserialize)]
+struct ErrorInfo {
+    status: u16,
+    message: String,
 }
-
-#[cfg(target_arch = "wasm32")]
-pub(crate) fn render(props: ReadSignal<Props>, _navigation: Navigation) -> impl IntoView {
-    layout("Request failed", move || {
-        props.with(|p| format!("{} · {}", p.error.status, p.error.message))
-    })
+pub fn render(p: Signal<Props>) -> impl IntoView {
+    let err = p.get_untracked().error;
+    view! {
+        <main class="mx-auto grid min-h-svh max-w-sm content-center gap-4">
+            <h1 class="text-2xl font-semibold">{err.status}</h1>
+            <p>{err.message}</p>
+            <Link href="/">"Return home"</Link>
+        </main>
+    }
 }
