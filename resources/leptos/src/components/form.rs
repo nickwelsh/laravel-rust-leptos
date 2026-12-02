@@ -47,7 +47,7 @@ pub fn Form(
                                     && let Ok(dialog) = dialog
                                         .dyn_into::<web_sys::HtmlDialogElement>()
                                 {
-                                    dialog.close();
+                                    super::browser::dismiss_dialog(&dialog);
                                 }
                             }
                         },

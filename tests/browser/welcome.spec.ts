@@ -101,7 +101,12 @@ test('auth dialogs enter with their fields and finish their reverse transition b
         const durations: number[] = [];
         document.addEventListener('transitionstart', (event) => {
             const dialog = event.target;
-            if (!(dialog instanceof HTMLDialogElement) || event.pseudoElement || event.propertyName !== 'transform')
+            if (
+                !(dialog instanceof HTMLDialogElement) ||
+                !dialog.matches(':modal') ||
+                event.pseudoElement ||
+                event.propertyName !== 'transform'
+            )
                 return;
             const slide = dialog
                 .getAnimations()
@@ -125,8 +130,6 @@ test('auth dialogs enter with their fields and finish their reverse transition b
             }
         }
         document.addEventListener('transitionend', recordDuration);
-        // Chromium cancels the transition when display flips to none on the final frame.
-        document.addEventListener('transitioncancel', recordDuration);
         return { slides, durations };
     });
     const login = page.getByRole('button', { name: 'Log in', exact: true });

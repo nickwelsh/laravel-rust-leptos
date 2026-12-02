@@ -133,8 +133,28 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     await page.goto('/settings/teams');
     const newTeam = page.getByRole('button', { name: 'New team' });
     await newTeam.click();
-    await page.getByRole('dialog').press('Escape');
+    const teamDialog = page.getByRole('dialog');
+    const exitMotion = await teamDialog.evaluateHandle(async (el) => {
+        await Promise.all(el.getAnimations().map((a) => a.finished));
+        const frames: Record<string, unknown[]> = {};
+        el.addEventListener(
+            'transitionstart',
+            (event) => {
+                if (event.target !== el || !el.matches(':modal')) return;
+                for (const animation of el.getAnimations()) {
+                    if (animation instanceof CSSTransition && animation.effect instanceof KeyframeEffect) {
+                        const property = animation.transitionProperty;
+                        frames[property] = animation.effect.getKeyframes().map((f) => f[property]);
+                    }
+                }
+            },
+            { once: true },
+        );
+        return frames;
+    });
+    await teamDialog.press('Escape');
     await expect(newTeam).toBeFocused();
+    expect(await exitMotion.jsonValue()).toMatchObject({ opacity: ['1', '0'], transform: ['none', 'translateY(10%)'] });
     await newTeam.press('Enter');
     await page.getByLabel('Team name').fill('Research');
     await page.getByRole('button', { name: 'Create team' }).click();
@@ -145,6 +165,9 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     const inviteFooter = inviteDialog.locator('[data-slot="dialog-footer"]');
     const sendInvitation = inviteFooter.getByRole('button', { name: 'Send invitation' });
     await expect(inviteDialog.getByRole('heading')).toBeFocused();
+    await inviteDialog.evaluate(async (el) => {
+        await Promise.all(el.getAnimations().map((a) => a.finished));
+    });
     const desktopFrame = (await inviteDialog.boundingBox())!;
     expect(desktopFrame.width).toBe(496);
     expect(desktopFrame.x + desktopFrame.width / 2).toBeCloseTo(viewport.width / 2);

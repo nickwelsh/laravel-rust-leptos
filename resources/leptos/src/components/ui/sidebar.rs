@@ -14,7 +14,7 @@ use tailwind_variants::tv;
 tv! {
     sidebar_style {
         slots: {
-            sheet: "fixed inset-y-0 left-0 m-0 h-svh max-h-none w-72 max-w-full overflow-auto border-r bg-sidebar p-0 text-sidebar-foreground shadow-lg backdrop:bg-black/80 motion-safe:-translate-x-full motion-safe:transition-[translate,display,overlay] motion-safe:transition-discrete motion-safe:duration-300 motion-safe:open:translate-x-0 motion-safe:starting:open:-translate-x-full",
+            sheet: "fixed inset-y-0 left-0 m-0 h-svh max-h-none w-72 max-w-full overflow-auto border-r bg-sidebar p-0 text-sidebar-foreground shadow-lg backdrop:bg-black/80 motion-safe:transition-[translate] motion-safe:duration-300 motion-safe:starting:open:-translate-x-full motion-safe:data-closing:-translate-x-full",
             sheet_close: "sr-only focus:not-sr-only focus:absolute focus:top-2 focus:right-2 focus:z-10 focus:rounded-md focus:bg-background focus:p-2",
             base: "flex h-svh w-full shrink-0 flex-col gap-2 bg-sidebar p-2 text-sidebar-foreground md:fixed md:inset-y-0 md:start-0 md:z-20 md:w-(--sidebar-width) md:motion-safe:transition-[width] md:motion-safe:duration-200 md:motion-safe:ease-linear",
             brand: "flex h-12 items-center gap-2 rounded-md px-2 hover:bg-sidebar-accent",
@@ -144,6 +144,7 @@ pub fn SidebarSheet(
         .attr("closedby", "any")
         .attr("data-slot", "sheet-content")
         .class(styles.sheet().classes())
+        .on(ev::Custom::new("cancel"), super::dialog::cancel_dialog)
         .on(ev::close, move |_| sheet_open.set(false))
         .child(Sidebar(SidebarProps::builder().active_team(active_team).build()))
         .child(
@@ -152,7 +153,7 @@ pub fn SidebarSheet(
                 .class(styles.sheet_close().classes())
                 .on(ev::click, move |_| {
                     if let Some(dialog) = sheet.get_untracked() {
-                        dialog.close();
+                        crate::components::browser::dismiss_dialog(&dialog);
                     }
                 })
                 .child("Close sidebar"),

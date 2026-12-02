@@ -1,6 +1,6 @@
 use super::{forgot_password, login, register, two_factor_challenge};
 use crate::{
-    components::{browser::wait_for_dialog_exit, form::navigation, prelude::*, ui::dialog::DialogContent},
+    components::{form::navigation, prelude::*, ui::dialog::DialogContent},
     pages::welcome::Props,
 };
 use leptos::{ev, html};
@@ -111,7 +111,7 @@ fn AuthDialogStack(screen: Memo<Option<Screen>>, props: Signal<Props>) -> impl I
     let on_close = move |event: ev::Event| {
         let dialog = event_target::<web_sys::HtmlDialogElement>(&event);
         let Some(step) = screen.get_untracked() else { return };
-        if (dialog.id() == NESTED) != step.nested() {
+        if dialog.open() || !dialog.is_connected() || (dialog.id() == NESTED) != step.nested() {
             return;
         }
         let destination = if step.nested() {
@@ -119,16 +119,11 @@ fn AuthDialogStack(screen: Memo<Option<Screen>>, props: Signal<Props>) -> impl I
         } else {
             "/".to_owned()
         };
-        wasm_bindgen_futures::spawn_local(async move {
-            wait_for_dialog_exit(&dialog).await;
-            if dialog.is_connected() && !dialog.open() && screen.try_get_untracked() == Some(Some(step)) {
-                nav.with_value(|n| n.get(&destination, true));
-            }
-        });
+        nav.with_value(|n| n.get(&destination, true));
     };
 
     view! {
-        <DialogContent dialog=primary id=PRIMARY.to_owned() class:auth-dialog=true on:close=on_close>
+        <DialogContent dialog=primary id=PRIMARY.to_owned() on:close=on_close>
             <div class="auth-dialog-pane flex min-h-0 flex-auto flex-col"
                 data-switching=move || switching().to_string()
                 inert=switching
@@ -141,7 +136,7 @@ fn AuthDialogStack(screen: Memo<Option<Screen>>, props: Signal<Props>) -> impl I
                     login::form(auth).into_any()
                 }}
             </div>
-            <DialogContent dialog=nested id=NESTED.to_owned() class:auth-dialog=true on:close=on_close>
+            <DialogContent dialog=nested id=NESTED.to_owned() on:close=on_close>
                 {move || match screen.get() {
                     Some(Screen::Forgot) => Some(forgot_password::form().into_any()),
                     Some(Screen::Challenge) => Some(two_factor_challenge::form().into_any()),

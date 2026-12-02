@@ -169,34 +169,33 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    .auth-dialog,
-    .auth-dialog::backdrop {
-        transition:
-            opacity 300ms ease-out,
-            transform 300ms ease-out,
-            display 300ms allow-discrete,
-            overlay 300ms allow-discrete;
+    [data-slot='sheet-content'][data-closing] {
+        /* Time-reverse Tailwind's default opening curve: cubic-bezier(.4, 0, .2, 1). */
+        transition-timing-function: cubic-bezier(0.8, 0, 0.6, 1);
     }
+    [data-slot='dialog-content'],
+    [data-slot='dialog-content']::backdrop,
     .auth-dialog-pane {
         transition:
             opacity 300ms ease-out,
             transform 300ms ease-out;
     }
-    .auth-dialog:not([open]),
+    [data-slot='dialog-content'][data-closing],
     .auth-dialog-pane[data-switching='true'] {
         opacity: 0;
         transform: translateY(10%);
         transition-timing-function: ease-in;
     }
-    .auth-dialog:not([open])::backdrop {
+    [data-slot='dialog-content'][data-closing]::backdrop {
         opacity: 0;
+        transition-timing-function: ease-in;
     }
     @starting-style {
-        .auth-dialog[open] {
+        [data-slot='dialog-content'][open] {
             opacity: 0;
             transform: translateY(10%);
         }
-        .auth-dialog[open]::backdrop {
+        [data-slot='dialog-content'][open]::backdrop {
             opacity: 0;
         }
     }

@@ -47,8 +47,13 @@ document.addEventListener('click', (event) => {
 
 Object.assign(window, {
     starterKit: {
-        async waitForDialogExit(dialog: HTMLDialogElement) {
+        async closeDialog(dialog: HTMLDialogElement) {
+            if (!dialog.open || dialog.hasAttribute('data-closing')) return;
+            // Keep the native modal and its backdrop painted until the exit finishes.
+            dialog.setAttribute('data-closing', '');
             await Promise.allSettled(dialog.getAnimations().map((animation) => animation.finished));
+            dialog.close();
+            dialog.removeAttribute('data-closing');
         },
         async renderWelcomeTerrain(canvas: HTMLCanvasElement, signal: AbortSignal) {
             const { renderTerrain } = await import('./welcome/terrain');

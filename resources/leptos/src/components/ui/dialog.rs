@@ -1,4 +1,5 @@
 use super::button::{Button, ButtonProps};
+use crate::components::browser::dismiss_dialog;
 use crate::components::icon::{Icon, IconProps};
 use leptos::{attr, ev, html, prelude::*};
 use leptos_aria_utils::use_id;
@@ -14,7 +15,6 @@ tv! {
                 "sm:top-[min(5rem,8dvh)] sm:h-auto sm:max-h-[calc(100dvh-min(5rem,8dvh)-1rem)] sm:max-w-[31rem]",
                 "sm:in-[dialog]:top-[min(6.5rem,12dvh)] sm:in-[dialog]:max-h-[calc(100dvh-min(6.5rem,12dvh)-1rem)]",
                 "sm:rounded-2xl sm:border sm:border-foreground/15 sm:shadow-xl sm:shadow-black/25 sm:ring-8 sm:ring-white/60 dark:sm:ring-white/10",
-                "motion-safe:transition-opacity motion-safe:duration-150 motion-safe:starting:open:opacity-0",
             ],
             header: "relative shrink-0 px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-5 text-left sm:px-5 sm:pt-5",
             title: "pr-10 text-base leading-6 font-semibold outline-none",
@@ -110,6 +110,7 @@ pub fn DialogContent(
         .attr("aria-describedby", format!("{id}-description"))
         .id(id)
         .class(dialog_style().list(list).base().classes())
+        .on(ev::Custom::new("cancel"), cancel_dialog)
         .child(children())
 }
 
@@ -187,6 +188,11 @@ fn close_dialog(event: ev::MouseEvent) {
     if let Ok(Some(dialog)) = target.closest("dialog")
         && let Some(dialog) = dialog.dyn_ref::<web_sys::HtmlDialogElement>()
     {
-        dialog.close();
+        dismiss_dialog(dialog);
     }
+}
+
+pub(super) fn cancel_dialog(event: ev::Event) {
+    event.prevent_default();
+    dismiss_dialog(&event_target::<web_sys::HtmlDialogElement>(&event));
 }
