@@ -1,4 +1,5 @@
 pub mod accounts;
+pub mod appearance;
 pub mod mfa;
 pub mod passkeys;
 pub mod sessions;

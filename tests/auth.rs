@@ -122,6 +122,31 @@ async fn editing_an_email_requires_verification_of_the_new_address(app: Applicat
 }
 
 #[laravel::test]
+async fn appearance_is_a_validated_account_preference(app: Application) -> laravel::Result<()> {
+    let path = "/settings/appearance";
+    let user = User::factory().unverified().create().await?;
+    let other = User::factory().create().await?;
+    app.patch(path)
+        .form([("appearance", "dark")])
+        .await
+        .assert_redirect_to("/login");
+    app.patch(path)
+        .acting_as(&user)
+        .form([("appearance", "dark"), ("user_id", &other.id.to_string())])
+        .await
+        .assert_redirect_to(path);
+    app.patch(path)
+        .acting_as(&user)
+        .from(path)
+        .form([("appearance", "sepia")])
+        .await
+        .assert_redirect_back_with_errors(&["appearance"]);
+    assert_eq!(User::find_or_fail(user.id).await?.appearance, "dark");
+    assert_eq!(User::find_or_fail(other.id).await?.appearance, "system");
+    Ok(())
+}
+
+#[laravel::test]
 async fn account_deletion_and_password_updates_require_the_current_password(app: Application) -> laravel::Result<()> {
     let user = User::factory().create().await?;
     let change = |current| {

@@ -110,9 +110,6 @@ pub async fn reset_password(passwords: Passwords<User>, Valid(form): Valid<Reset
 pub async fn profile() -> Page {
     page("Profile", json!({}))
 }
-pub async fn appearance() -> Page {
-    page("Appearance", json!({}))
-}
 #[laravel::input]
 #[validate(authenticated)]
 pub struct Profile {

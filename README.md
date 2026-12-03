@@ -22,7 +22,8 @@ Open [localhost:8000](http://localhost:8000). The development command starts Lar
 - `resources/leptos/src/pages/` contains one Rust module per screen. Page-specific props live beside their views.
 - `resources/leptos/src/components/ui/` contains one module per component family. For example, `card.rs` exports `Card`, `CardHeader`, `CardTitle`, `CardDescription`, `CardContent`, and `CardFooter`.
 - `resources/leptos/src/layouts.rs` assembles the authentication, sidebar, and settings layouts.
-- `resources/js/starter-kit.ts` connects the browser’s WebAuthn and appearance APIs. The local `crates/inertia-leptos` adapter handles navigation and form submissions.
+- Appearance follows the system unless the signed-in user chooses Light or Dark in Settings → Appearance. The choice is saved to their account and never applies to guests.
+- `resources/js/starter-kit.ts` connects the browser’s WebAuthn APIs. The local `crates/inertia-leptos` adapter handles navigation and form submissions.
 - `src/routes/web.rs` and `src/http/handlers/` contain the Laravel routes, team authorization, and account flows.
 
 ## Verification

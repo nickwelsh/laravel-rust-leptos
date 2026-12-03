@@ -19,7 +19,8 @@ impl inertia::Middleware for HandleInertiaRequests {
         let status = request.session().ok().and_then(|s| s.get::<String>("status"));
         let user = user.map(|u| {
             json!({
-                "id": u.id, "name": u.name, "email": u.email, "verified": u.email_verified_at.is_some()
+                "id": u.id, "name": u.name, "email": u.email, "verified": u.email_verified_at.is_some(),
+                "appearance": u.appearance
             })
         });
         Ok(props! {

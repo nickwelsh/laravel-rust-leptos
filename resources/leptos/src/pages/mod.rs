@@ -26,6 +26,10 @@ where
     page.render(move |p: ReadSignal<Envelope<T>>, nav| {
         provide_context(StoredValue::new_local(nav));
         provide_context(Signal::derive(move || p.with(|v| v.shared.clone())));
+        Effect::new(move |_| {
+            let root = document().document_element().expect("document root");
+            p.with(|v| root.set_attribute("data-appearance", v.shared.appearance()).unwrap());
+        });
         view(Signal::derive(move || p.with(|v| v.data.clone())))
     })
 }

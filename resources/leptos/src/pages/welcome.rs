@@ -38,7 +38,7 @@ pub fn render(props: Signal<Props>) -> impl IntoView {
 
     let nav = navigation();
     html::main()
-        .class("relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]")
+        .class("relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-background text-muted-foreground")
         .child(
             html::img()
                 .src("/images/sky.webp")
@@ -60,7 +60,7 @@ pub fn render(props: Signal<Props>) -> impl IntoView {
                         .src("/images/laravel.svg")
                         .alt("Laravel")
                         .title(move || props.with(|p| format!("Laravel for Rust v{}", p.laravel_version)))
-                        .class("h-6 w-auto opacity-65"),
+                        .class("h-6 w-auto opacity-65 dark:invert"),
                 )
                 .child(
                     [("/login", "Log in"), ("/register", "Register")]

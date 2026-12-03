@@ -1,4 +1,4 @@
-use crate::http::handlers::{accounts, mfa, passkeys, sessions, teams};
+use crate::http::handlers::{accounts, appearance, mfa, passkeys, sessions, teams};
 use laravel::{
     auth::{Authenticate, RedirectIfAuthenticated, RequireVerifiedEmail},
     http::middleware::Throttle,
@@ -47,6 +47,8 @@ pub fn routes(route: &mut Router) {
             .middleware(Throttle::per_minute(6).bucket("verification"));
         route.get("/settings/profile", accounts::profile);
         route.patch("/settings/profile", accounts::update);
+        route.get("/settings/appearance", appearance::edit);
+        route.patch("/settings/appearance", appearance::update);
         route
             .post("/user/confirm-passkey/options", passkeys::confirm_options)
             .middleware(Throttle::per_minute(6).bucket("confirm-key-options"));
@@ -65,7 +67,6 @@ pub fn routes(route: &mut Router) {
             route.get("/dashboard", teams::dashboard);
             route.get("/{current_team}/dashboard", teams::scoped_dashboard);
             route.get("/settings/security", mfa::security);
-            route.get("/settings/appearance", accounts::appearance);
             route.delete("/settings/profile", accounts::destroy);
             route
                 .put("/settings/password", accounts::password)

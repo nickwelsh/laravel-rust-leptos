@@ -22,18 +22,6 @@ async function request<T>(path: string, body?: unknown): Promise<T> {
     return result as T;
 }
 
-const media = matchMedia('(prefers-color-scheme: dark)');
-function appearance() {
-    try {
-        return localStorage.getItem('appearance') ?? 'system';
-    } catch {
-        return 'system';
-    }
-}
-function apply(mode: string) {
-    document.documentElement.classList.toggle('dark', mode === 'dark' || (mode === 'system' && media.matches));
-}
-media.addEventListener('change', () => apply(appearance()));
 document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape')
         document.querySelectorAll('details.starter-menu[open]').forEach((menu) => menu.removeAttribute('open'));
@@ -58,15 +46,6 @@ Object.assign(window, {
         async renderWelcomeTerrain(canvas: HTMLCanvasElement, signal: AbortSignal) {
             const { renderTerrain } = await import('./welcome/terrain');
             await renderTerrain(canvas, signal);
-        },
-        appearance,
-        setAppearance(mode: string) {
-            try {
-                localStorage.setItem('appearance', mode);
-            } catch {
-                /* session-only appearance */
-            }
-            apply(mode);
         },
         passkeysSupported: browserSupportsWebAuthn,
         async usePasskey(name: string | undefined, confirm: boolean) {

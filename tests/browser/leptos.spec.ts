@@ -254,11 +254,13 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     await page.getByRole('link', { name: 'Appearance', exact: true }).click();
     const appearance = page.getByRole('group', { name: 'Appearance' });
     const selected = appearance.getByRole('button', { pressed: true });
+    const root = page.locator('html');
     await expect(selected).toHaveText('System');
     await expect(selected).toHaveCSS('background-color', 'rgb(255, 255, 255)');
     await page.getByRole('button', { name: 'Dark', exact: true }).click();
+    await expect(selected).toHaveText('Dark');
     await page.reload();
-    await expect(page.locator('html')).toHaveClass(/dark/);
+    await expect(root).toHaveCSS('color-scheme', 'dark');
     await expect(selected).toHaveText('Dark');
     await expect(selected).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
     await expect(appearance.getByRole('button', { pressed: false })).toHaveCount(2);
@@ -272,8 +274,13 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     await expect(confirmation).toBeHidden();
     await expect(deleteAccount).toBeFocused();
     await page.getByRole('link', { name: 'Appearance', exact: true }).click();
+    await page.getByRole('button', { name: 'System', exact: true }).click();
+    await expect(root).toHaveCSS('color-scheme', 'light');
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await expect(root).toHaveCSS('color-scheme', 'dark');
     await page.getByRole('button', { name: 'Light', exact: true }).click();
     await expect(selected).toHaveText('Light');
+    await expect(root).toHaveCSS('color-scheme', 'light');
     await expect(selected).toHaveCSS('background-color', 'rgb(255, 255, 255)');
     await page.getByRole('link', { name: 'Security', exact: true }).click();
     await page.getByLabel('Password', { exact: true }).fill(password);
@@ -290,11 +297,13 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     await page.getByRole('button', { name: 'Confirm with passkey' }).click();
     await expect(page.getByRole('heading', { name: 'Passkeys', exact: true })).toBeVisible();
     await logout(page);
+    await expect(root).toHaveCSS('color-scheme', 'dark');
     await page.goto('/login');
     await expect(page.getByRole('dialog', { name: 'Log in to your account' })).toBeVisible();
     await page.screenshot({ path: testInfo.outputPath('login.png'), animations: 'disabled' });
     await page.getByRole('button', { name: 'Sign in with a passkey' }).click();
     await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeAttached();
+    await expect(root).toHaveCSS('color-scheme', 'light');
     await page.goto('/settings/security');
     await expect(page.getByRole('heading', { name: 'Two-factor authentication' })).toBeVisible();
     await page.getByRole('button', { name: 'Enable 2FA' }).click();
@@ -334,6 +343,17 @@ test('register, verify, manage teams, change appearance and sign in with a passk
     await page.getByRole('button', { name: 'Disable 2FA' }).click();
     await expect(page.getByRole('button', { name: 'Enable 2FA' })).toBeVisible();
     expect(errors).toEqual([]);
+});
+test('guests follow system changes even with a legacy saved appearance', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('appearance', 'light'));
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.goto('/');
+    const welcome = page.getByRole('main');
+    await expect(welcome).toHaveCSS('color-scheme', 'dark');
+    const darkBackground = await welcome.evaluate((el) => getComputedStyle(el).backgroundColor);
+    await page.emulateMedia({ colorScheme: 'light' });
+    await expect(welcome).toHaveCSS('color-scheme', 'light');
+    await expect(welcome).not.toHaveCSS('background-color', darkBackground);
 });
 test('showing and hiding the password preserves the typed value', async ({ page }) => {
     await page.goto('/login');

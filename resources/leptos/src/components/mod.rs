@@ -17,6 +17,7 @@ pub struct User {
     pub name: String,
     pub email: String,
     pub verified: bool,
+    pub appearance: String,
 }
 #[derive(Clone, Default, Deserialize)]
 #[serde(default)]
@@ -35,6 +36,11 @@ pub struct Shared {
     pub teams: Vec<Team>,
     pub errors: HashMap<String, String>,
     pub status: Option<String>,
+}
+impl Shared {
+    pub fn appearance(&self) -> &str {
+        self.user.as_ref().map_or("system", |user| user.appearance.as_str())
+    }
 }
 pub fn shared() -> Signal<Shared> {
     expect_context()
